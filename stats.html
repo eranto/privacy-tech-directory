@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Tech Startup Statistics: categories, countries, acquisitions | Privacy Tech Startups</title>
+<title>Privacy tech statistics: startups, products, categories, countries, acquisitions | Privacy Tech Directory</title>
 <meta name="description" content="Statistics on privacy tech startups worldwide: how many there are by category, country and status, and acquisitions by year.">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-companies/stats.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Privacy Tech Startups">
+<meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Privacy Tech Startup Statistics">
 <meta property="og:description" content="Privacy tech startups worldwide by category, country and status.">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-companies/stats.html">
@@ -75,6 +75,18 @@ main > .card{margin-bottom:40px}
 .heat thead tr{height:140px}
 .heat td{width:34px;height:26px;text-align:center;border-radius:3px;font-variant-numeric:tabular-nums}
 .heat td a{display:block;color:inherit;text-decoration:none;line-height:26px}
+.psec{margin:34px 0 6px;font-size:clamp(26px,4vw,38px);letter-spacing:-.03em}
+.psub{color:var(--muted);margin:0 0 4px}
+.yr{display:grid;grid-template-columns:62px 1fr 28px;align-items:center;gap:10px;padding:5px 0;border-top:1px solid var(--soft-line)}
+.yr:first-child{border-top:0}
+.yr .y{font:700 14px var(--head)} .yr .n{font-size:12px;color:var(--muted);text-align:right}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dot-l{width:15px;height:15px;border-radius:50%;border:2px solid var(--line);display:block}
+.dot-l.k-feature{border-radius:4px} .dot-l.k-open-source{border-radius:50% 50% 4px 50%}
+.dot-l:hover,.dot-l:focus-visible{transform:scale(1.35);outline:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted);margin:10px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border:2px solid var(--line);display:inline-block;border-radius:50%}
 .cols{display:flex;align-items:flex-end;gap:4px;height:160px;padding-top:16px;border-bottom:1px solid var(--line)}
 .cols a{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;color:inherit;text-decoration:none;min-width:0}
 .cols .c{width:100%;max-width:38px;background:var(--accent);border-radius:4px 4px 0 0}
@@ -87,12 +99,12 @@ footer{max-width:1200px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);f
 </head>
 <body>
 <div class="top">
-  <a class="brand" href="./"><img src="favicon.svg" alt="">Privacy Tech Startups</a>
+  <a class="brand" href="./"><img src="favicon.svg" alt="">Privacy Tech Directory</a>
   <nav><a href="./">Directory</a><a href="products/">Products</a><a class="here" href="stats.html">Statistics</a></nav>
 </div>
 <header>
   <h1>The <span class="mark">numbers</span></h1>
-  <p class="sub">Computed live from the directory data. <span id="gen"></span> Click any bar or cell to see those startups.</p>
+  <p class="sub">Computed live from the directory data. <span id="gen"></span> Click any bar or cell to see those startups. <a href="#products">Product statistics</a> are below.</p>
 </header>
 <main>
   <div class="controls">
@@ -117,6 +129,26 @@ footer{max-width:1200px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);f
     <section class="card"><h2>Top acquirers</h2><p class="note">Acquirers with the most deals in the directory</p><div id="c-acquirer"></div></section>
   </div>
   <section class="card"><h2>Category × country</h2><p class="note">Top countries by startup count; darker means more startups</p><div class="heat" id="c-heat"></div></section>
+
+  <h2 class="psec" id="products"><span class="mark">Products</span></h2>
+  <p class="psub">Named products, features and open-source libraries from the startups in the directory and from large vendors. The filters above do not apply here.</p>
+  <div class="controls" style="position:static;border-bottom:0;margin-top:8px;padding-bottom:0">
+    <select id="p-vtype" aria-label="Vendor type"><option value="">Startups and large vendors</option><option value="startup">Startups</option><option value="large">Large vendors</option></select>
+  </div>
+  <div class="tiles" id="p-tiles"></div>
+  <section class="card" style="margin-bottom:14px"><h2>Launches by year</h2><p class="note">One mark per product, in the year it became generally available (or entered public preview). Colour shows the category family. "No date" means the vendor's pages do not give one.</p><div id="p-years"></div><div class="legend" id="p-legend"></div></section>
+  <div class="grid">
+    <section class="card"><h2>Products by vendor</h2><p class="note">Vendors with the most entries</p><div id="p-vendor"></div></section>
+    <section class="card"><h2>Products by category</h2><p class="note">Primary category</p><div id="p-cat"></div></section>
+  </div>
+  <div class="grid">
+    <section class="card"><h2>Kind</h2><p class="note">Stand-alone product, feature inside a bigger product, or open-source library</p><div id="p-kind"></div></section>
+    <section class="card"><h2>Stage</h2><p class="note">As the vendor's pages state it</p><div id="p-stage"></div></section>
+  </div>
+  <div class="grid">
+    <section class="card"><h2>Techniques in products</h2><p class="note">A product can use several</p><div id="p-tech"></div></section>
+    <section class="card"><h2>Category: startups and large vendors</h2><p class="note">Share of each category's products that come from startups</p><div id="p-mix"></div></section>
+  </div>
 </main>
 <footer><b>About.</b> Compiled by the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a>, Tel Aviv University.<br>Counts reflect what the directory contains, not the whole market. Unverified startups (no matching website found) are excluded unless you tick “Include unverified”.</footer>
 <div id="tip" role="tooltip"></div>
@@ -213,6 +245,48 @@ function render(){
     }).join("")}</tr>`).join("")}</tbody></table>`;
 }
 
+// ---------- products ----------
+let PROD = [], PF = {vtype: ""};
+const KIND = {product:"Product", feature:"Feature", "open-source":"Open source"};
+const PSTAGE = {ga:"Available", preview:"Preview", "limited availability":"Limited availability", "closed to new customers":"Closed to new customers", discontinued:"Discontinued", unclear:"Status unclear"};
+const FAMC = {comply:"#ffe48a", datasec:"#c4e4ff", pets:"#ddd4ff", ai:"#c3f1d7", people:"#ffcdbf", other:"#ebe8e1"};
+const FAML = {comply:"Compliance", datasec:"Data security", pets:"Privacy-enhancing tech", ai:"AI privacy", people:"People and identity", other:"Other"};
+function plink(extra){
+  const p = new URLSearchParams();
+  if (PF.vtype) p.set("vtype", PF.vtype);
+  for (const [k,v] of Object.entries(extra)) if (v) p.set(k, v);
+  return "products/#" + p.toString();
+}
+function renderProducts(){
+  const list = PROD.filter(p => !PF.vtype || p.vendor_type === PF.vtype), n = list.length;
+  const dated = list.filter(p => p.since).length;
+  $("p-tiles").innerHTML = [
+    [n, "products"], [new Set(list.map(p => p.vendor)).size, "vendors"],
+    [list.filter(p => p.vendor_type === "startup").length, "from startups"],
+    [list.filter(p => p.vendor_type === "large").length, "from large vendors"],
+    [list.filter(p => p.kind === "open-source").length, "open source"],
+    [dated, `with a launch date (${n ? Math.round(100*dated/n) : 0}%)`]
+  ].map(([v,l]) => `<div class="tile"><div class="v">${v}</div><div class="l">${esc(l)}</div></div>`).join("");
+  const by = new Map();
+  for (const p of list) { const y = p.since ? p.since.slice(0,4) : "No date"; (by.get(y) || by.set(y, []).get(y)).push(p); }
+  $("p-years").innerHTML = [...by.keys()].sort((a,b) => (a === "No date") - (b === "No date") || b.localeCompare(a)).map(y =>
+    `<div class="yr"><span class="y">${esc(y)}</span><span class="dots">${by.get(y).sort((a,b) => a.since.localeCompare(b.since)).map(p =>
+      `<a class="dot-l k-${esc(p.kind)}" style="background:${FAMC[p.fam] || FAMC.other}" href="products/${esc(p.slug)}/" data-tip="${esc(p.name + " (" + p.vendor + ")")}" aria-label="${esc(p.name)}"></a>`).join("")}</span><span class="n">${by.get(y).length}</span></div>`).join("")
+    || `<p class="note">No products in this selection.</p>`;
+  $("p-legend").innerHTML = Object.keys(FAML).filter(f => list.some(p => p.fam === f)).map(f => `<span><i style="background:${FAMC[f]}"></i>${FAML[f]}</span>`).join("")
+    + `<span><i></i>Product</span><span><i style="border-radius:3px"></i>Feature</span><span><i style="border-radius:50% 50% 3px 50%"></i>Open source</span>`;
+  bars($("p-vendor"), count(list, p => p.vendor), {href: k => plink({vendor:k}), limit:12, total:n});
+  bars($("p-cat"), count(list, p => p.cat), {label: k => CATS[k] || k, href: k => plink({cat:k}), limit:18, total:n});
+  bars($("p-kind"), count(list, p => p.kind), {label: k => KIND[k] || k, href: k => plink({kind:k}), total:n});
+  bars($("p-stage"), count(list, p => p.stage), {label: k => PSTAGE[k] || k, total:n});
+  bars($("p-tech"), count(list, p => p.techniques.map(t => t.toLowerCase())), {href: k => plink({q:k}), limit:12});
+  const all = PROD, cats = count(all, p => p.cat).map(r => r[0]);
+  $("p-mix").innerHTML = `<div class="bars">${cats.map(c => {
+    const t = all.filter(p => p.cat === c), s = t.filter(p => p.vendor_type === "startup").length, pc = Math.round(100*s/t.length);
+    return `<a class="row" href="${esc("products/#cat=" + c)}" data-tip="${esc((CATS[c]||c) + ": " + s + " of " + t.length + " from startups")}"><span class="lab">${esc(CATS[c]||c)}</span><span class="track" style="background:var(--track)"><span class="fill" style="width:${pc}%;display:block"></span></span><span class="n">${pc}%</span></a>`;
+  }).join("")}</div>`;
+}
+
 // tooltip
 const tip = $("tip");
 document.addEventListener("mousemove", e => {
@@ -234,6 +308,12 @@ document.addEventListener("mousemove", e => {
     $(id).addEventListener("change", e => { F[key] = e.target.value; render(); });
   $("reset").onclick = () => { F = {country:"", rel:"", unv:false}; ["f-country","f-rel"].forEach(id => $(id).value = ""); $("f-unv").checked = false; render(); };
   render();
+  try {
+    PROD = (await (await fetch("products.json", {cache: "no-cache"})).json()).products;
+    $("p-vtype").addEventListener("change", e => { PF.vtype = e.target.value; renderProducts(); });
+    renderProducts();
+    if (location.hash === "#products") $("products").scrollIntoView();
+  } catch (err) { $("p-tiles").innerHTML = `<p>Could not load products.json (${esc(err.message)}).</p>`; }
 })().catch(err => { $("tiles").innerHTML = `<p>Could not load companies.json (${esc(err.message)}).</p>`; });
 </script>
 </body>
