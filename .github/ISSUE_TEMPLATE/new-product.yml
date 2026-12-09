@@ -1,0 +1,86 @@
+name: Suggest a product
+description: Propose a privacy product, a named feature or an open-source library from a large vendor or project.
+title: "[New product] "
+labels: ["new-product"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Each submission is checked against the vendor's own pages before it is added, so links help a lot.
+        Startups belong in the other form ("Suggest a startup"). Please do not include personal information about individuals.
+  - type: input
+    id: name
+    attributes:
+      label: Product name
+      description: As the vendor writes it.
+    validations:
+      required: true
+  - type: input
+    id: vendor
+    attributes:
+      label: Vendor or maintaining organisation
+      placeholder: e.g. AWS, Microsoft, OpenDP
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Product or documentation page
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Product
+        - Feature of a larger product
+        - Open-source library
+        - Not sure
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: One or two sentences on its privacy function.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Closest category
+      options:
+        - Not sure
+        - Privacy program management / compliance
+        - Consent management
+        - Data discovery / DSPM
+        - Access governance & masking
+        - De-identification & vaults
+        - Synthetic data
+        - Privacy-enhancing computation (FHE, MPC, TEE, federated, ZK)
+        - Clean rooms & collaboration
+        - Data subject rights & mapping
+        - Privacy engineering
+        - AI / LLM privacy
+        - Consumer privacy
+        - Privacy-preserving identity
+        - Health data sharing
+        - DLP / data security
+        - Privacy blockchains / ZK
+        - Services / consulting
+        - Other
+  - type: textarea
+    id: dates
+    attributes:
+      label: Launch dates and sources
+      description: Preview and general-availability dates if you know them, with links to the vendor's announcements.
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Your relationship to the vendor
+      options:
+        - No affiliation
+        - I work there
+        - Other
+    validations:
+      required: true

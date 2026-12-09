@@ -161,8 +161,9 @@ footer b{color:var(--ink);font-family:var(--head)}
   <a class="brand" href="./"><img src="favicon.svg" alt="">Privacy Tech Startups</a>
   <nav class="nav">
     <a href="./">Directory</a>
+    <a href="products/">Products</a>
     <a href="stats.html">Statistics</a>
-    <a class="pill-btn" id="suggest" href="#" target="_blank" rel="noopener">+ Suggest a startup</a>
+    <a class="pill-btn" id="suggest" href="https://github.com/eranto/privacy-tech-companies/issues/new/choose" target="_blank" rel="noopener">+ Suggest a product or startup</a>
   </nav>
 </div>
 
@@ -397,7 +398,6 @@ async function init(){
   const data = await (await fetch("companies.json", {cache: "no-cache"})).json();
   ALL = data.companies.map(c => ({...c, _hay: hay(c)}));
   $("gen").textContent = `Updated ${data.generated}.`;
-  $("suggest").href = issueUrl("new-company.yml", {title: "[New startup] "});
   const cc = {};
   ALL.filter(c => c.website_verified).forEach(c => cc[country(c)] = (cc[country(c)] || 0) + 1);
   $("f-isr").innerHTML += Object.keys(cc)
