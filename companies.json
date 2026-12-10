@@ -252,8 +252,8 @@
 "slug": "ageverif",
 "name": "AgeVerif",
 "website": "https://www.ageverif.com/",
-"hq": "France",
-"hq_country": "France",
+"hq": "Funchal, Portugal",
+"hq_country": "Portugal",
 "company_type": "startup",
 "description": "Age-verification service for adult platforms offering double-anonymity verification via third-party proof-of-age tokens.",
 "primary_category": "identity",
@@ -269,7 +269,8 @@
 "body": "## Summary\n\nAge-verification service for adult platforms offering double-anonymity verification via third-party proof-of-age tokens.",
 "sources": [
 "https://www.ageverif.com/",
-"https://www.ageverif.com/compliance-and-policies-framework (evidence, 2026-11-24)"
+"https://www.ageverif.com/compliance-and-policies-framework (evidence, 2026-11-24)",
+"https://www.ageverif.com/webmaster-terms-of-use (hq_country: owned, published and operated by PlanetSeason - Unipessoal Lda, whose registered, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -284,7 +285,7 @@
 "slug": "aiara-privacy-suite",
 "name": "Aiara Privacy Suite",
 "website": "https://www.aiara.ch/",
-"hq": "Switzerland",
+"hq": "Winterthur, Switzerland",
 "hq_country": "Switzerland",
 "company_type": "startup",
 "description": "Swiss cookie banner and privacy-compliance suite for websites.",
@@ -297,7 +298,8 @@
 "website_checked": "2026-11-24",
 "body": "## Summary\n\nSwiss cookie banner and privacy-compliance suite for websites.",
 "sources": [
-"https://www.aiara.ch/"
+"https://www.aiara.ch/",
+"https://www.aiara.ch/impressum (hq: Sidora AG Winterthur, 2026-12-10)"
 ]
 },
 {
@@ -1012,7 +1014,7 @@
 "slug": "axis-technology",
 "name": "Axis Technology",
 "website": "https://axistechnologyllc.com",
-"hq": "USA",
+"hq": "Boston, MA, USA",
 "hq_country": "USA",
 "company_type": "startup",
 "description": "Data privacy consulting plus DMsuite data masking software.",
@@ -1037,6 +1039,7 @@
 "website": "https://aztec.network",
 "hq": "London, UK",
 "hq_country": "UK",
+"founded_year": 2017,
 "company_type": "private",
 "description": "Privacy-first ZK rollup on Ethereum.",
 "primary_category": "privacy_chain",
@@ -1051,14 +1054,14 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nPrivacy-first ZK rollup on Ethereum.",
 "sources": [
-"Website: https://aztec.network"
+"Website: https://aztec.network",
+"https://www.aztec.network/blog/history-of-aztec-pioneering-privacy-in-web3 (founded_year: Aztec from 2017 to 2024 can be seen as a methodical journey., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2017",
 "kind": "founded",
-"text": "Founded",
-"source": "https://fintechfutures.com/?p=15264221"
+"text": "Founded"
 },
 {
 "date": "2021-12",
@@ -1272,8 +1275,8 @@
 "slug": "bigid",
 "name": "BigID",
 "website": "https://bigid.com",
-"hq": "Israel",
-"hq_country": "Israel",
+"hq": "New York, NY, USA",
+"hq_country": "USA",
 "description": "Data security, privacy and AI governance platform that discovers and classifies sensitive data across an organisation's systems.",
 "primary_category": "discovery_dspm",
 "privacy_relevance": "core",
@@ -1284,7 +1287,8 @@
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nRemains a private unicorn (>$1B valuation, ~$308M raised; $60M growth round led by Riverwood Capital in Feb 2024 at ~$100M ARR). Launched BigID Next, an AI-powered cloud-native data security/compliance platform, in Feb 2025, made its first acquisition (consent-management startup illow, Jan 2025), and had ~625 employees as of mid-2026.",
 "sources": [
-"Website: https://bigid.com"
+"Website: https://bigid.com",
+"https://siliconangle.com/2024/03/19/data-security-startup-bigid-valued-1b-following-60m-round/ (hq_country: New York-based BigID, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -1527,39 +1531,6 @@
 "date": "2025",
 "kind": "exit",
 "text": "Acquired by Atlassian"
-}
-]
-},
-{
-"slug": "bounty-media",
-"name": "Bounty Media",
-"hq": "Singapore",
-"hq_country": "Singapore",
-"company_type": "startup",
-"description": "Zero-party (consent-based) data platform; US$1.8M pre-A round.",
-"primary_category": "consent",
-"privacy_relevance": "adjacent",
-"status": "Active",
-"status_code": "active",
-"website_verified": false,
-"verification_note": "No official website found.",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nZero-party (consent-based) data platform; US$1.8M pre-A round.",
-"sources": [
-"https://technode.global/?p=26584"
-],
-"timeline": [
-{
-"date": "2019-11",
-"kind": "founded",
-"text": "Founded",
-"source": "https://technode.global/?p=26584"
-},
-{
-"date": "2022-08",
-"kind": "funding",
-"text": "Pre-Series A round of $1.8M, led by SOSV",
-"source": "https://technode.global/?p=26584"
 }
 ]
 },
@@ -1840,7 +1811,7 @@
 "slug": "captain-compliance",
 "name": "Captain Compliance",
 "website": "https://captaincompliance.com",
-"hq": "USA",
+"hq": "Fort Lauderdale, FL, USA",
 "hq_country": "USA",
 "company_type": "startup",
 "description": "Website privacy scanning, consent and compliance tooling.",
@@ -1853,7 +1824,8 @@
 "website_checked": "2026-11-23",
 "body": "",
 "sources": [
-"https://captaincompliance.com/education/gartners-first-magic-quadrant-for-privacy-ux-what-it-says-and-what-it-means-for-buyers/"
+"https://captaincompliance.com/education/gartners-first-magic-quadrant-for-privacy-ux-what-it-says-and-what-it-means-for-buyers/",
+"https://fortune.com/press-releases/captain-compliance-launches-patrol-ai-privacy-scanner-2026-09-22/ (hq: Captain Compliance is headquartered in Fort Lauderdale, Florida, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -2240,7 +2212,7 @@
 "slug": "cloaked",
 "name": "Cloaked",
 "website": "https://www.cloaked.com",
-"hq": "USA",
+"hq": "Lowell, MA, USA",
 "hq_country": "USA",
 "company_type": "startup",
 "description": "Consumer identity masking (aliases for email/phone) and data removal.",
@@ -2259,7 +2231,8 @@
 "body": "## Summary\n\nConsumer identity masking (aliases for email/phone) and data removal.\n\n## Update (2026-11-30)\n\nRaised a $375M Series B in March 2026, led by General Catalyst and Liberty City Ventures, bringing total funding to more than $400M.",
 "sources": [
 "https://www.cloaked.com",
-"https://www.securityweek.com/privacy-platform-cloaked-raises-375m-to-expand-consumer-tools-and-enterprise-reach/ (Series B and total, Mar 2026, 2026-11-30)"
+"https://www.securityweek.com/privacy-platform-cloaked-raises-375m-to-expand-consumer-tools-and-enterprise-reach/ (Series B and total, Mar 2026, 2026-11-30)",
+"https://www.cloaked.com/privacy-policy (hq: Cloaked, Inc., Attn: Privacy, 1075 Westford Street, Suite 305, Lowell, Massachus, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -2797,7 +2770,7 @@
 "slug": "consiva",
 "name": "Consiva",
 "website": "https://consiva.ai",
-"hq": "India",
+"hq": "Gurugram, India",
 "hq_country": "India",
 "company_type": "startup",
 "description": "India DPDP Act consent and cookie management platform, offered as SaaS or self-hosted on AWS.",
@@ -2810,7 +2783,8 @@
 "website_checked": "2026-11-24",
 "body": "## Summary\n\nIndia DPDP Act consent and cookie management platform, offered as SaaS or self-hosted on AWS.",
 "sources": [
-"https://consiva.ai"
+"https://consiva.ai",
+"https://consiva.ai/about (hq: We are headquartered in India., 2026-12-10)"
 ],
 "timeline": [
 {
@@ -2874,6 +2848,8 @@
 "slug": "cookiebeam",
 "name": "CookieBeam",
 "website": "https://cookiebeam.com/",
+"hq": "Rome, Italy",
+"hq_country": "Italy",
 "company_type": "startup",
 "description": "Google-certified cookie consent banners with Consent Mode support.",
 "primary_category": "consent",
@@ -2958,7 +2934,7 @@
 "slug": "cookiehub",
 "name": "CookieHub",
 "website": "https://www.cookiehub.com",
-"hq": "Iceland",
+"hq": "Reykjanesbær, Iceland",
 "hq_country": "Iceland",
 "company_type": "startup",
 "description": "Cookie consent management platform with automatic cookie scanning and Google Consent Mode support.",
@@ -2972,7 +2948,8 @@
 "body": "## Summary\n\nCookie consent management platform with automatic cookie scanning and Google Consent Mode support.",
 "sources": [
 "https://www.cookiehub.com",
-"https://www.cookiehub.com/ (evidence, 2026-11-24)"
+"https://www.cookiehub.com/ (evidence, 2026-11-24)",
+"https://www.cookiehub.com/about (hq: Hafnargata 51-55 230 Reykjanesbær Iceland, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -3070,7 +3047,7 @@
 "slug": "cookieyes",
 "name": "CookieYes",
 "website": "https://www.cookieyes.com",
-"hq": "UK",
+"hq": "Milton Keynes, UK",
 "hq_country": "UK",
 "company_type": "private",
 "description": "Cookie consent for SMB websites.",
@@ -3083,7 +3060,8 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nCookie consent for SMB websites.",
 "sources": [
-"Website: https://www.cookieyes.com"
+"Website: https://www.cookieyes.com",
+"https://www.cookieyes.com/privacy-policy/ (hq: CookieYes Limited of 3 Warren Yard Warren Park, Wolverton Mill, Milton Keynes, M, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -3257,7 +3235,7 @@
 "slug": "cryptee",
 "name": "Cryptee",
 "website": "https://crypt.ee",
-"hq": "Estonia",
+"hq": "Tallinn, Estonia",
 "hq_country": "Estonia",
 "company_type": "startup",
 "description": "Encrypted photo storage and document editor.",
@@ -3270,7 +3248,8 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nEncrypted photo storage and document editor.",
 "sources": [
-"https://crypt.ee"
+"https://crypt.ee",
+"https://crypt.ee/about (hq: Svartlab OÜ, Narva mnt 5 ... Tallinn, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -3531,6 +3510,7 @@
 "website": "https://www.cyera.com",
 "hq": "Tel-Aviv, Israel / San Francisco",
 "hq_country": "Israel",
+"founded_year": 2021,
 "description": "Offers a Data Security Posture Management (DSPM) solution to automatically discover, classify, and secure data across the cloud.",
 "primary_category": "discovery_dspm",
 "privacy_relevance": "core",
@@ -3541,14 +3521,14 @@
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nHyper-growth DSPM/AI-security leader: raised a $540M Series E at a $6B valuation (June 2025), a $400M Series F at $9B (Jan 2026), and another $600M at a $12B valuation (June 2026), positioning itself as a converged data security + AI security platform.",
 "sources": [
-"Website: https://www.cyera.com"
+"Website: https://www.cyera.com",
+"https://www.cyera.com/press-releases/cyera-launches-from-stealth-with-60m-to-identify-secure-and-remediate-cloud-data-security-risks (founded_year: Cyera was co-founded in 2021 by Yotam Segev, CEO, and Tamar Bar-Ilan, CTO., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2021",
 "kind": "founded",
-"text": "Founded",
-"source": "https://www.darkreading.com/cloud-security/cyera-launches-from-stealth-with-60m-to-identify-secure-and-remediate-cloud-data-security-risks"
+"text": "Founded"
 },
 {
 "date": "2021",
@@ -3666,44 +3646,6 @@
 "kind": "funding",
 "text": "Seed round of $3.5M",
 "source": "https://cytrio.com/cytrio-simplifies-ccpa-compliance/"
-}
-]
-},
-{
-"slug": "d-id",
-"name": "D-ID",
-"website": "https://www.d-id.com",
-"hq": "Tel Aviv, Israel",
-"hq_country": "Israel",
-"company_type": "startup",
-"description": "Started with face de-identification (removing biometric data from images); pivoted to generative AI video avatars.",
-"primary_category": "deid_vault",
-"privacy_relevance": "adjacent",
-"techniques": [
-"de-identification"
-],
-"status": "Merged/Pivoted",
-"status_code": "merged/pivoted",
-"website_verified": true,
-"verified_url": "https://www.d-id.com",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nStarted with face de-identification (removing biometric data from images); pivoted to generative AI video avatars.",
-"sources": [
-"https://coverager.com/d-id-raises-13-5-million/",
-"https://www.d-id.com"
-],
-"timeline": [
-{
-"date": "2020-05",
-"kind": "funding",
-"text": "Series A of $13.5M, led by AXA Venture Partners",
-"source": "https://techcrunch.com/?p=1993484"
-},
-{
-"date": "2022-03",
-"kind": "funding",
-"text": "Series B of $25M, led by Macquarie Capital",
-"source": "https://prnewswire.com/news-releases/d-id-closes-25-million-funding-round-bringing-total-funding-for-the-creative-reality-company-to-48-million-301507986.html"
 }
 ]
 },
@@ -4295,7 +4237,7 @@
 "slug": "deidentified",
 "name": "Deidentified",
 "website": "https://deidentified.com.au",
-"hq": "Australia",
+"hq": "Melbourne, Australia",
 "hq_country": "Australia",
 "company_type": "startup",
 "description": "AI governance and privacy tool: file de-identification, configurable privacy controls, AI response review.",
@@ -4926,8 +4868,9 @@
 "slug": "efilli",
 "name": "Efilli",
 "website": "https://efilli.com/",
-"hq": "Istanbul, Türkiye",
+"hq": "Izmir, Türkiye",
 "hq_country": "Türkiye",
+"founded_year": 2019,
 "company_type": "startup",
 "description": "Cookie consent management platform for KVKK and GDPR compliance.",
 "primary_category": "consent",
@@ -4939,14 +4882,14 @@
 "website_checked": "2026-11-24",
 "body": "## Summary\n\nCookie consent management platform for KVKK and GDPR compliance.",
 "sources": [
-"https://efilli.com/"
+"https://efilli.com/",
+"https://efilli.com/hakkimizda (hq: Şu anda Ege Teknopark'ta faaliyetlerini devam ettirmektedir., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2019",
 "kind": "founded",
-"text": "Founded",
-"source": "https://efilli.com/hakkimizda"
+"text": "Founded"
 },
 {
 "date": "2019",
@@ -5090,6 +5033,7 @@
 "slug": "ente",
 "name": "Ente",
 "website": "https://ente.com",
+"founded_year": 2020,
 "company_type": "startup",
 "description": "End-to-end encrypted photo storage and two-factor authentication app.",
 "primary_category": "consumer",
@@ -5101,14 +5045,14 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nEnd-to-end encrypted photo storage and two-factor authentication app.",
 "sources": [
-"https://ente.com"
+"https://ente.com",
+"https://ente.com/about (founded_year: So we started building an open source company in 2020., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2020",
 "kind": "founded",
-"text": "Founded",
-"source": "https://www.ente.io/press"
+"text": "Founded"
 }
 ]
 },
@@ -5411,6 +5355,7 @@
 "website": "https://facit.ai",
 "hq": "Milton Keynes, UK",
 "hq_country": "UK",
+"founded_year": 2014,
 "company_type": "startup",
 "description": "AI-driven video redaction software.",
 "primary_category": "deid_vault",
@@ -5425,14 +5370,14 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nAI-driven video redaction software.",
 "sources": [
-"https://facit.ai"
+"https://facit.ai",
+"https://facit.ai/about (founded_year: Founded in 2014, Facit Data Systems, or Facit, is the company behind a portfolio, 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2014",
 "kind": "founded",
-"text": "Founded",
-"source": "https://facit.ai/about"
+"text": "Founded"
 }
 ]
 },
@@ -6227,6 +6172,7 @@
 "website": "https://heydata.eu/en",
 "hq": "Berlin, Germany",
 "hq_country": "Germany",
+"founded_year": 2020,
 "company_type": "startup",
 "description": "GDPR compliance software for SMBs. €3.3M (2022).",
 "primary_category": "program_mgmt",
@@ -6239,14 +6185,14 @@
 "body": "## Summary\n\nGDPR compliance software for SMBs. €3.3M (2022).",
 "sources": [
 "https://www.eu-startups.com/2022/09/berlin-based-heydata-welcomes-e3-3-million-investment-to-scale-its-compliance-software-solution/",
-"https://heydata.eu/en"
+"https://heydata.eu/en",
+"https://heydata.eu/en/about-us (founded_year: Founded in Berlin in 2020., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2020",
 "kind": "founded",
-"text": "Founded",
-"source": "https://heydata.eu/en/about-us"
+"text": "Founded"
 },
 {
 "date": "2022-09",
@@ -6322,7 +6268,7 @@
 "slug": "hu-manity-co",
 "name": "Hu-manity.co (Cookie Compliance)",
 "website": "https://hu-manity.co",
-"hq": "Princeton, USA",
+"hq": "Sparta, NJ, USA",
 "hq_country": "USA",
 "company_type": "startup",
 "description": "Consent management platform (Cookie Compliance, formerly Cookie Notice) from a company focused on individuals' data rights.",
@@ -6706,7 +6652,7 @@
 "slug": "immuta",
 "name": "Immuta",
 "website": "https://www.immuta.com/",
-"hq": "College Park, Maryland / Boston",
+"hq": "Boston, MA, USA",
 "hq_country": "USA",
 "description": "Provides a cloud-native data governance platform to automate data access control, security, and privacy compliance.",
 "primary_category": "access_governance",
@@ -6718,7 +6664,8 @@
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nRemains independent (last raise: $100M Series E, 2022); launched Immuta AI and an AI Copilot for governance (March 2025) and new automated data provisioning capabilities plus Immuta Marketplace GA (Oct 2025).",
 "sources": [
-"Website: https://www.immuta.com/"
+"Website: https://www.immuta.com/",
+"https://techcrunch.com/2022/06/08/data-governance-startup-immuta-lands-100m-to-pursue-acquisitions/ (hq: Boston, Massachusetts-based Immuta, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -7550,8 +7497,9 @@
 "slug": "komplyza",
 "name": "KomplyZA",
 "website": "https://www.komplyza.com",
-"hq": "South Africa",
+"hq": "Johannesburg, South Africa",
 "hq_country": "South Africa",
+"founded_year": 2026,
 "company_type": "startup",
 "description": "POPIA compliance platform that shows organisations where they stand and what is missing.",
 "primary_category": "program_mgmt",
@@ -7563,14 +7511,14 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nPOPIA compliance platform that shows organisations where they stand and what is missing.",
 "sources": [
-"https://www.komplyza.com"
+"https://www.komplyza.com",
+"https://www.komplyza.com/legal/privacy (hq: 25 Bertha Street Triomf, Johannesburg, 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2026",
 "kind": "founded",
-"text": "Incorporated",
-"source": "https://www.komplyza.com/legal/privacy"
+"text": "Founded"
 }
 ]
 },
@@ -8042,7 +7990,7 @@
 "slug": "lissi",
 "name": "Lissi",
 "website": "https://www.lissi.id/",
-"hq": "Germany",
+"hq": "Frankfurt am Main, Germany",
 "hq_country": "Germany",
 "company_type": "startup",
 "description": "EUDI wallet connector software letting businesses request and verify credentials from EU digital identity wallets.",
@@ -8058,7 +8006,8 @@
 "website_checked": "2026-11-24",
 "body": "## Summary\n\nEUDI wallet connector software letting businesses request and verify credentials from EU digital identity wallets.",
 "sources": [
-"https://www.lissi.id/"
+"https://www.lissi.id/",
+"https://ventechvc.com/stories/independence-for-europes-financial-sector-lissi-gmbh-secures-3-5-million-euros-led-by-ventech-for-european-amlr-compliant-eudi-wallet-integration (hq: Frankfurt am Main, July 9, 2026 - Lissi GmbH, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -9224,6 +9173,8 @@
 "slug": "notesnook",
 "name": "Notesnook",
 "website": "https://notesnook.com",
+"hq": "Khushab, Pakistan",
+"hq_country": "Pakistan",
 "company_type": "startup",
 "description": "Open-source, zero-knowledge private note-taking app.",
 "primary_category": "consumer",
@@ -9235,7 +9186,8 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nOpen-source, zero-knowledge private note-taking app.",
 "sources": [
-"https://notesnook.com"
+"https://notesnook.com",
+"https://notesnook.com/about (hq: Address: 1st Floor, Valley Plaza, Mardowal Chowk, Tehsil Naushera Khushab, 41100, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -9390,7 +9342,7 @@
 "slug": "obiguard",
 "name": "Obiguard",
 "website": "https://obiguard.ai",
-"hq": "Malaysia",
+"hq": "Kuala Lumpur, Malaysia",
 "hq_country": "Malaysia",
 "company_type": "startup",
 "description": "AI compliance risk platform; Antler-backed (Jun 2025).",
@@ -9404,7 +9356,8 @@
 "body": "## Summary\n\nAI compliance risk platform; Antler-backed (Jun 2025).",
 "sources": [
 "https://e27.co/malaysias-obiguard-gets-antler-backing-to-tackle-ai-compliance-risks-20250611/",
-"https://obiguard.ai"
+"https://obiguard.ai",
+"https://obiguard.ai/contact (hq: Obiguard Sdn Bhd Kuala Lumpur, Malaysia, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -9548,7 +9501,7 @@
 "slug": "onesecondbefore",
 "name": "Onesecondbefore",
 "website": "https://www.onesecondbefore.com/",
-"hq": "Netherlands",
+"hq": "Amsterdam, Netherlands",
 "hq_country": "Netherlands",
 "company_type": "startup",
 "description": "First-party data collection and consent management platform.",
@@ -9562,7 +9515,8 @@
 "body": "## Summary\n\nFirst-party data collection and consent management platform.",
 "sources": [
 "https://www.onesecondbefore.com/",
-"https://www.onesecondbefore.com/about/ (evidence, 2026-11-24)"
+"https://www.onesecondbefore.com/about/ (evidence, 2026-11-24)",
+"https://www.onesecondbefore.com/contact (hq: Capital C Singel 542 1017 AZ Amsterdam The Netherlands, 2026-12-10)"
 ]
 },
 {
@@ -10068,6 +10022,7 @@
 "website": "https://permutive.com",
 "hq": "London, UK",
 "hq_country": "UK",
+"founded_year": 2014,
 "company_type": "private",
 "description": "Privacy-safe publisher audience platform.",
 "primary_category": "clean_room",
@@ -10079,14 +10034,14 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nPrivacy-safe publisher audience platform.",
 "sources": [
-"Website: https://permutive.com"
+"Website: https://permutive.com",
+"https://permutive.com/about/ (founded_year: Permutive was founded in 2014 by Joe Root and Tim Spratt., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2014",
 "kind": "founded",
-"text": "Founded",
-"source": "https://permutive.com/about/"
+"text": "Founded"
 }
 ]
 },
@@ -11089,8 +11044,9 @@
 "slug": "protecto",
 "name": "Protecto",
 "website": "https://www.protecto.ai",
-"hq": "USA",
+"hq": "San Jose, CA, USA",
 "hq_country": "USA",
+"founded_year": 2021,
 "company_type": "private",
 "description": "PII masking for LLM/AI apps.",
 "primary_category": "ai_privacy",
@@ -11105,14 +11061,14 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nPII masking for LLM/AI apps.",
 "sources": [
-"Website: https://www.protecto.ai"
+"Website: https://www.protecto.ai",
+"https://www.protecto.ai/about/ (hq: 5576 Oakhurst Ct, San Jose, California, 95129, US, 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2021",
 "kind": "founded",
-"text": "Founded",
-"source": "https://www.protecto.ai/about/"
+"text": "Founded"
 },
 {
 "date": "2023-11",
@@ -11274,6 +11230,7 @@
 "website": "https://www.pyte.ai/",
 "hq": "Los Angeles, USA",
 "hq_country": "USA",
+"founded_year": 2020,
 "company_type": "startup",
 "description": "Secure multiparty computation platform (SecureMatch) for running analytics and ML on encrypted data across organizations.",
 "primary_category": "pec",
@@ -11294,8 +11251,7 @@
 {
 "date": "2020",
 "kind": "founded",
-"text": "Founded",
-"source": "https://siliconangle.com/2024/06/12/pyte-secures-5m-expand-secure-computation-regulated-industries/"
+"text": "Founded"
 },
 {
 "date": "2024-06",
@@ -11621,6 +11577,7 @@
 "name": "rhinofcp",
 "website": "https://www.rhinofcp.com/",
 "hq_country": "USA",
+"founded_year": 2020,
 "description": "The Rhino Federated Computing Platform (Rhino FCP) is a secure, scalable software solution for federated learning and collaborative data processing.",
 "primary_category": "pec",
 "privacy_relevance": "core",
@@ -11634,14 +11591,14 @@
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nRaised an oversubscribed $15M Series A led by AlleyCorp (May 2025), bringing total funding to $30M+, plus a ~$11.3M round (Jan 2026); expanding federated AI beyond healthcare into life sciences and financial services, with 60+ partner organizations.",
 "sources": [
-"Website: https://www.rhinofcp.com/"
+"Website: https://www.rhinofcp.com/",
+"https://www.calcalistech.com/ctechnews/article/syeu3o2wle (founded_year: Founded in 2020 by Dr. Ittai Dayan ... and serial entrepreneur Yuval Baror., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2020",
 "kind": "founded",
-"text": "Founded",
-"source": "https://www.calcalistech.com/ctechnews/article/syeu3o2wle"
+"text": "Founded"
 },
 {
 "date": "2021-02",
@@ -11786,6 +11743,7 @@
 "website": "https://www.safetica.com",
 "hq": "Brno, Czech Republic",
 "hq_country": "Czech Republic",
+"founded_year": 2007,
 "company_type": "private",
 "description": "Data loss prevention and insider-risk software; publishes compliance guidance incl. Israel's Amendment 13.",
 "primary_category": "dlp",
@@ -11798,14 +11756,14 @@
 "body": "",
 "sources": [
 "https://www.safetica.com/resources/guides/israel-s-amendment-13-what-the-new-data-protection-law-means-for-your-business",
-"https://safetica.com/"
+"https://safetica.com/",
+"https://safetica.com/blog/safetica-investment-ai-data-security-expansion-ai-powered-security (founded_year: Jakub Mahdal, founder of Safetica in 2007., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2007",
 "kind": "founded",
-"text": "Founded",
-"source": "https://safetica.com/blog/safetica-investment-ai-data-security-expansion-ai-powered-security"
+"text": "Founded"
 },
 {
 "date": "2016-02",
@@ -11918,7 +11876,7 @@
 "slug": "savira",
 "name": "Savira",
 "website": "https://savira.com",
-"hq": "Australia",
+"hq": "Sydney, Australia",
 "hq_country": "Australia",
 "company_type": "startup",
 "description": "Privacy and consent management platform for Australian SMBs, with a free starter tier.",
@@ -11932,7 +11890,8 @@
 "body": "## Summary\n\nPrivacy and consent management platform for Australian SMBs, with a free starter tier.",
 "sources": [
 "https://itwire.com/guest-articles/company-news/savira-launches-free-privacy-and-consent-platform-for-australian-small-businesses",
-"https://savira.com"
+"https://savira.com",
+"https://securitybrief.com.au/story/savira-launches-free-privacy-tools-for-small-firms (hq: The Sydney-based company built the platform for businesses that collect personal, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -12113,8 +12072,8 @@
 "slug": "secupi",
 "name": "SecuPi",
 "website": "https://secupi.com",
-"hq": "Ramat Gan, Israel",
-"hq_country": "Israel",
+"hq": "Goshen, NY, USA",
+"hq_country": "USA",
 "description": "Offers data-centric security and compliance solutions with real-time monitoring and behavior analytics.",
 "primary_category": "access_governance",
 "privacy_relevance": "core",
@@ -12128,7 +12087,8 @@
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nReleased SecuPi Data Security Platform Version 8 in Feb 2026 with expanded Kafka protection, and was named an Overall Leader in the 2025 KuppingerCole Leadership Compass for Data Security Platforms for the second consecutive year (~$40M raised to date).",
 "sources": [
-"Website: https://secupi.com"
+"Website: https://secupi.com",
+"https://secupi.com/about/ (hq: 168 Main St. Goshen, NY 10924, USA, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -12228,7 +12188,7 @@
 "slug": "seers",
 "name": "Seers",
 "website": "https://seers.ai",
-"hq": "UK",
+"hq": "London, UK",
 "hq_country": "UK",
 "company_type": "startup",
 "description": "Consent and privacy management platform (cookie consent, DSAR, policies) that took part in the UK ICO regulatory sandbox.",
@@ -12242,7 +12202,8 @@
 "body": "## Summary\n\nConsent and privacy management platform (cookie consent, DSAR, policies) that took part in the UK ICO regulatory sandbox.",
 "sources": [
 "https://seers.ai",
-"https://cy.ico.org.uk/media2/migrated/4018590/seers-regulatory-sandbox-final-report-final.pdf (evidence, 2026-11-24)"
+"https://cy.ico.org.uk/media2/migrated/4018590/seers-regulatory-sandbox-final-report-final.pdf (evidence, 2026-11-24)",
+"https://seers.ai/about-us/ (hq: 24 Holborn Viaduct London, EC1A 2BN, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -12714,6 +12675,7 @@
 "website": "https://sourcedefense.com",
 "hq": "Tel Aviv, Israel",
 "hq_country": "Israel",
+"founded_year": 2014,
 "company_type": "startup",
 "description": "Client-side web security that controls third-party scripts to stop skimming and unauthorised collection of customer data on websites.",
 "primary_category": "privacy_eng",
@@ -12726,9 +12688,15 @@
 "body": "## Summary\n\nClient-side web security that controls third-party scripts to stop skimming and unauthorised collection of customer data on websites.",
 "sources": [
 "https://sourcedefense.com",
-"https://sourcedefense.com/ (evidence, 2026-11-24)"
+"https://sourcedefense.com/ (evidence, 2026-11-24)",
+"https://siliconangle.com/2022/04/26/client-side-security-startup-source-defense-raises-27m-accelerate-growth (founded_year: Founded in 2014, Source Defense offers client-side security for websites., 2026-12-10)"
 ],
 "timeline": [
+{
+"date": "2014",
+"kind": "founded",
+"text": "Founded"
+},
 {
 "date": "2018-09",
 "kind": "funding",
@@ -12957,8 +12925,9 @@
 "slug": "starkware",
 "name": "StarkWare",
 "website": "https://starkware.co",
-"hq": "Israel",
+"hq": "Netanya, Israel",
 "hq_country": "Israel",
+"founded_year": 2018,
 "description": "StarkWare solves the two most pressing problems of permissionless blockchains: scalability and privacy. StarkWare’s cryptographic proofs are zero-knowledge, succinct, transparent and post-quantum secure",
 "primary_category": "privacy_chain",
 "privacy_relevance": "adjacent",
@@ -12972,14 +12941,15 @@
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nStill developing STARK/ZK tech (Starknet L2, S-two next-gen prover, a trust-minimized Bitcoin-Starknet bridge targeted for 2026), but underwent layoffs and reorganization in April 2026 as Starknet revenue fell sharply from its peak; last raise was $100M at an $8B valuation (May 2022), with ~198 employees as of April 2026.",
 "sources": [
-"Website: https://starkware.co"
+"Website: https://starkware.co",
+"https://starkware.co/about-us/ (hq: StarkWare Industries Ltd. 32 Ha'melacha St. Netanya Israel, 4250567, 2026-12-10)",
+"https://www.calcalistech.com/ctechnews/article/hyms9oiw5 (founded_year: StarkWare was founded in 2018., 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2018",
 "kind": "founded",
-"text": "Founded",
-"source": "https://www.calcalistech.com/ctechnews/article/hyms9oiw5"
+"text": "Founded"
 },
 {
 "date": "2018-10",
@@ -14844,7 +14814,7 @@
 "slug": "ydata",
 "name": "YData",
 "website": "https://ydata.ai",
-"hq": "Portugal",
+"hq": "Seattle, WA, USA",
 "hq_country": "Portugal",
 "company_type": "startup",
 "description": "Synthetic data and data-quality tooling (ydata-synthetic, ydata-profiling).",
@@ -14863,7 +14833,8 @@
 "sources": [
 "https://ydata.ai",
 "https://kpmg.com/us/en/media/news/kpmg-accelerates-ai-strategy-with-ydata.html (KPMG press release, 2025-10-16, 2026-12-10)",
-"https://ydata.ai/ (banner: 'YData has been acquired by KPMG', 2026-12-10)"
+"https://ydata.ai/ (banner: 'YData has been acquired by KPMG', 2026-12-10)",
+"https://ydata.ai/company.html (hq: Seattle, USA, 2026-12-10)"
 ],
 "timeline": [
 {
