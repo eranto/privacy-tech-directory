@@ -45,6 +45,8 @@ h1,h2,h3{font-family:var(--head)}
 .nav{display:flex;align-items:center;gap:18px;font-weight:600;font-size:15px}
 .nav a{text-decoration:none}
 .nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.nav a[aria-current="page"]{background:var(--hi);color:#141414;border-radius:999px;padding:4px 11px;margin:0 -11px}
+.nav a[aria-current="page"]:hover{text-decoration:none}
 .pill-btn{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:var(--bg)!important;border-radius:999px;
   padding:9px 16px;text-decoration:none!important;font-weight:600;border:2px solid var(--ink)}
 .pill-btn:hover{background:var(--hi);color:#141414!important}
