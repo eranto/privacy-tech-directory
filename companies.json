@@ -288,6 +288,7 @@
 "hq": "Winterthur, Switzerland",
 "hq_country": "Switzerland",
 "company_type": "startup",
+"parent": "Sidora AG",
 "description": "Swiss cookie banner and privacy-compliance suite for websites.",
 "primary_category": "consent",
 "privacy_relevance": "core",
@@ -299,7 +300,8 @@
 "body": "## Summary\n\nSwiss cookie banner and privacy-compliance suite for websites.",
 "sources": [
 "https://www.aiara.ch/",
-"https://www.aiara.ch/impressum (hq: Sidora AG Winterthur, 2026-12-10)"
+"https://www.aiara.ch/impressum (hq: Sidora AG Winterthur, 2026-12-10)",
+"https://sidora.ch/ (parent check 2026-12-10, 2026-12-10)"
 ]
 },
 {
@@ -922,6 +924,7 @@
 "hq": "Hod Hasharon, Israel",
 "hq_country": "Israel",
 "company_type": "private",
+"parent": "ICTS International N.V.",
 "description": "Identity verification and KYC automation.",
 "primary_category": "identity",
 "privacy_relevance": "adjacent",
@@ -930,9 +933,10 @@
 "website_verified": true,
 "verified_url": "https://www.au10tix.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nIdentity verification and KYC automation.",
+"body": "## Summary\n\nIdentity verification and KYC automation.\n\n## Update (2026-12-10)\n\nICTS International N.V. holds a majority stake (66.3%) in AU10TIX, per its 2025 annual report.",
 "sources": [
-"Website: https://www.au10tix.com"
+"Website: https://www.au10tix.com",
+"https://www.sec.gov/Archives/edgar/data/0001010134/000117891326002313/zk2635115.htm (parent check 2026-12-10, 2026-12-10)"
 ]
 },
 {
@@ -1016,7 +1020,7 @@
 "website": "https://axistechnologyllc.com",
 "hq": "Boston, MA, USA",
 "hq_country": "USA",
-"company_type": "startup",
+"company_type": "private",
 "description": "Data privacy consulting plus DMsuite data masking software.",
 "primary_category": "services",
 "privacy_relevance": "core",
@@ -1205,7 +1209,7 @@
 },
 {
 "slug": "bedrock-security",
-"name": "Bedrock Security",
+"name": "Bedrock Data",
 "website": "https://www.bedrockdata.ai",
 "hq": "USA",
 "hq_country": "USA",
@@ -1218,7 +1222,7 @@
 "website_verified": true,
 "verified_url": "https://bedrockdata.ai/",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nData discovery and classification at scale.",
+"body": "## Summary\n\nData discovery and classification at scale.\n\n## Update (2026-12-10)\n\nThe company now operates as Bedrock Data (legal entity Bedrock Labs, Inc.).",
 "sources": [
 "Website: https://www.bedrockdata.ai",
 "https://bedrockdata.ai/"
@@ -2384,7 +2388,7 @@
 "website": "https://www.comforte.com",
 "hq": "Wiesbaden, Germany",
 "hq_country": "Germany",
-"company_type": "startup",
+"company_type": "private",
 "description": "Data-centric protection platform that tokenizes and encrypts sensitive data across on-prem, cloud and analytics systems.",
 "primary_category": "deid_vault",
 "privacy_relevance": "core",
@@ -2399,7 +2403,8 @@
 "website_checked": "2026-11-24",
 "body": "## Summary\n\nData-centric protection platform that tokenizes and encrypts sensitive data across on-prem, cloud and analytics systems.",
 "sources": [
-"https://www.comforte.com"
+"https://www.comforte.com",
+"https://www.comforte.com/company (company_type check 2026-12-10, 2026-12-10)"
 ]
 },
 {
@@ -2773,6 +2778,7 @@
 "hq": "Gurugram, India",
 "hq_country": "India",
 "company_type": "startup",
+"parent": "Swaran Soft Support Solutions Pvt. Ltd.",
 "description": "India DPDP Act consent and cookie management platform, offered as SaaS or self-hosted on AWS.",
 "primary_category": "consent",
 "privacy_relevance": "core",
@@ -2987,7 +2993,7 @@
 "website": "https://cookieman.net/",
 "hq": "Lecco, Italy",
 "hq_country": "Italy",
-"company_type": "startup",
+"company_type": "product-line",
 "description": "Consent management platform for websites.",
 "primary_category": "consent",
 "privacy_relevance": "core",
@@ -2998,7 +3004,8 @@
 "website_checked": "2026-11-24",
 "body": "## Summary\n\nConsent management platform for websites.",
 "sources": [
-"https://cookieman.net/"
+"https://cookieman.net/",
+"https://www.mlinformaticasrl.it/ (company_type check 2026-12-10, 2026-12-10)"
 ]
 },
 {
@@ -3050,6 +3057,7 @@
 "hq": "Milton Keynes, UK",
 "hq_country": "UK",
 "company_type": "private",
+"parent": "Mozilor",
 "description": "Cookie consent for SMB websites.",
 "primary_category": "consent",
 "privacy_relevance": "core",
@@ -3061,7 +3069,8 @@
 "body": "## Summary\n\nCookie consent for SMB websites.",
 "sources": [
 "Website: https://www.cookieyes.com",
-"https://www.cookieyes.com/privacy-policy/ (hq: CookieYes Limited of 3 Warren Yard Warren Park, Wolverton Mill, Milton Keynes, M, 2026-12-10)"
+"https://www.cookieyes.com/privacy-policy/ (hq: CookieYes Limited of 3 Warren Yard Warren Park, Wolverton Mill, Milton Keynes, M, 2026-12-10)",
+"https://www.mozilor.com/ (parent check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -3139,10 +3148,11 @@
 {
 "slug": "cromodata",
 "name": "Cromodata",
+"website": "https://www.cromodata.com",
 "hq": "Buenos Aires, Argentina",
 "hq_country": "Argentina",
 "company_type": "startup",
-"description": "Real-world health data platform built on de-identified hospital data across Latin America; US$12M pre-seed (Oct 2025).",
+"description": "Real-world health data platform built on de-identified hospital data across Latin America; raised a US$1.2M pre-seed round in October 2025.",
 "primary_category": "health_data",
 "privacy_relevance": "core",
 "techniques": [
@@ -3150,11 +3160,16 @@
 ],
 "status": "Active",
 "status_code": "active",
-"website_verified": false,
-"verification_note": "No official website found.",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nReal-world health data platform built on de-identified hospital data across Latin America; US$12M pre-seed (Oct 2025).",
-"sources": [],
+"total_funding_usd": 1200000,
+"website_verified": true,
+"verified_url": "https://www.cromodata.com",
+"verification_note": "Site describes anonymised Latin American clinical data (checked 2026-12-10).",
+"website_checked": "2026-12-10",
+"body": "## Summary\n\nReal-world health data platform built on de-identified hospital data across Latin America; US$12M pre-seed (Oct 2025).\n\n## Update (2026-12-10)\n\nCromodata's pre-seed round was US$1.2 million (October 2025).",
+"sources": [
+"https://www.iprofesional.com/management/440773-healthtech-argentina-se-asegura-ronda-de-12-millones-de-dolares (description check 2026-12-10, 2026-12-10)",
+"https://www.cromodata.com (website check 2026-12-10, 2026-12-10)"
+],
 "timeline": [
 {
 "date": "2025-01",
@@ -3516,13 +3531,15 @@
 "privacy_relevance": "core",
 "status": "Active",
 "status_code": "active",
+"total_funding_usd": 2700000000,
 "website_verified": true,
 "verified_url": "https://www.cyera.com",
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nHyper-growth DSPM/AI-security leader: raised a $540M Series E at a $6B valuation (June 2025), a $400M Series F at $9B (Jan 2026), and another $600M at a $12B valuation (June 2026), positioning itself as a converged data security + AI security platform.",
 "sources": [
 "Website: https://www.cyera.com",
-"https://www.cyera.com/press-releases/cyera-launches-from-stealth-with-60m-to-identify-secure-and-remediate-cloud-data-security-risks (founded_year: Cyera was co-founded in 2021 by Yotam Segev, CEO, and Tamar Bar-Ilan, CTO., 2026-12-10)"
+"https://www.cyera.com/press-releases/cyera-launches-from-stealth-with-60m-to-identify-secure-and-remediate-cloud-data-security-risks (founded_year: Cyera was co-founded in 2021 by Yotam Segev, CEO, and Tamar Bar-Ilan, CTO., 2026-12-10)",
+"https://www.securityweek.com/cyera-raises-400-million-at-12-billion-valuation/ (total_funding_usd check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -3833,7 +3850,7 @@
 "website": "https://data443.com",
 "hq": "Research Triangle Park, USA",
 "hq_country": "USA",
-"company_type": "startup",
+"company_type": "public",
 "description": "Data security and privacy software including data classification, archiving and a GDPR compliance framework plugin.",
 "primary_category": "dlp",
 "privacy_relevance": "adjacent",
@@ -4425,8 +4442,8 @@
 "slug": "didit",
 "name": "Didit",
 "website": "https://didit.me",
-"hq": "Barcelona, Spain",
-"hq_country": "Spain",
+"hq": "San Francisco, CA, USA",
+"hq_country": "USA",
 "company_type": "startup",
 "description": "Identity verification platform; publishes MENA data-privacy law guides.",
 "primary_category": "identity",
@@ -4436,9 +4453,10 @@
 "website_verified": true,
 "verified_url": "https://didit.me",
 "website_checked": "2026-11-23",
-"body": "",
+"body": "## Update (2026-12-10)\n\nDidit was founded in Barcelona in 2023 and is now headquartered in San Francisco.",
 "sources": [
-"https://didit.me/blog/mena-data-privacy-laws-guide-ar/"
+"https://didit.me/blog/mena-data-privacy-laws-guide-ar/",
+"https://didit.me/about-us (hq check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -4530,6 +4548,7 @@
 "hq": "India",
 "hq_country": "India",
 "company_type": "startup",
+"parent": "AbyM Technology Pvt. Ltd.",
 "description": "Consent management platform for the DPDP Act (from AbyM Technology). No funding information found.",
 "primary_category": "consent",
 "privacy_relevance": "core",
@@ -4541,7 +4560,8 @@
 "body": "## Summary\n\nConsent management platform for the DPDP Act (from AbyM Technology). No funding information found.",
 "sources": [
 "https://yourstory.com/companies/digital-anumati",
-"https://digitalanumati.com"
+"https://digitalanumati.com",
+"https://news.webindia123.com/news/Articles/Business/20260713/4474190.html (parent check 2026-12-10, 2026-12-10)"
 ]
 },
 {
@@ -4664,8 +4684,8 @@
 "slug": "duality",
 "name": "Duality",
 "website": "https://dualitytech.com",
-"hq": "Israel",
-"hq_country": "Israel",
+"hq": "Hoboken, NJ, USA",
+"hq_country": "USA",
 "description": "Secure data collaboration platform that lets organisations query and analyse data without exposing it, using homomorphic encryption and other privacy-enhancing technologies.",
 "primary_category": "pec",
 "privacy_relevance": "core",
@@ -4681,7 +4701,8 @@
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nStill operating and expanding: after the LG Technology Ventures-led $30M Series B (2021, ~$63M total raised), it won a $6M ARPA-H health-equity award (2024), partnered with Optalysys on FHE acceleration (Jan 2026), and added NVIDIA/Google Cloud collaborations plus native Flower federated-learning support for privacy-preserving enterprise AI.",
 "sources": [
-"Website: https://dualitytech.com"
+"Website: https://dualitytech.com",
+"https://dualitytech.com/contact-duality/ (hq check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -5779,8 +5800,9 @@
 "website": "https://www.gdprregister.eu",
 "hq": "Tallinn, Estonia",
 "hq_country": "Estonia",
+"founded_year": 2017,
 "company_type": "startup",
-"description": "Data compliance software for GDPR and privacy management. Founded 2018.",
+"description": "Data compliance software for GDPR and privacy management. Founded 2017.",
 "primary_category": "program_mgmt",
 "privacy_relevance": "core",
 "status": "Active",
@@ -5790,14 +5812,14 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nData compliance software for GDPR and privacy management. Founded 2018.",
 "sources": [
-"https://www.gdprregister.eu"
+"https://www.gdprregister.eu",
+"https://www.gdprregister.eu/about/ (description check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2017",
 "kind": "founded",
-"text": "Founded",
-"source": "https://www.gdprregister.eu/about/"
+"text": "Founded"
 }
 ]
 },
@@ -6132,6 +6154,9 @@
 {
 "slug": "hexatier",
 "name": "HexaTier (GreenSQL)",
+"former_names": [
+"GreenSQL"
+],
 "hq": "Tel Aviv, Israel",
 "hq_country": "Israel",
 "company_type": "startup",
@@ -6565,10 +6590,13 @@
 {
 "slug": "idx",
 "name": "IDX",
+"former_names": [
+"ID Experts"
+],
 "website": "https://idx.us",
 "hq": "Portland, USA",
 "hq_country": "USA",
-"company_type": "startup",
+"company_type": "private",
 "description": "Consumer identity theft protection, privacy and data-breach response services.",
 "primary_category": "consumer",
 "privacy_relevance": "adjacent",
@@ -6578,10 +6606,11 @@
 "website_verified": true,
 "verified_url": "https://idx.us",
 "website_checked": "2026-11-24",
-"body": "## Summary\n\nConsumer identity theft protection, privacy and data-breach response services.\n\n## Update (2026-12-10)\n\nZeroFox, which acquired IDX in 2022, sold it to Kingswood Capital Management; Kingswood announced the acquisition on 25 November 2024.",
+"body": "## Summary\n\nConsumer identity theft protection, privacy and data-breach response services.\n\n## Update (2026-12-10)\n\nZeroFox, which acquired IDX in 2022, sold it to Kingswood Capital Management; Kingswood announced the acquisition on 25 November 2024.\n\n## Update (2026-12-10)\n\nIDX was known as ID Experts until October 2020.",
 "sources": [
 "https://idx.us",
-"https://www.kingswood-capital.com/kingswood-capital-management-acquires-idx-a-leading-provider-of-data-breach-response-services-and-digital-privacy-protection/ (Kingswood press release, 2024-11-25, 2026-12-10)"
+"https://www.kingswood-capital.com/kingswood-capital-management-acquires-idx-a-leading-provider-of-data-breach-response-services-and-digital-privacy-protection/ (Kingswood press release, 2024-11-25, 2026-12-10)",
+"https://prnewswire.com/news-releases/idx-industry-leading-identity-protection-and-privacy-company-id-experts-announces-new-corporate-identity-301153531.html (former_names check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -6780,6 +6809,8 @@
 "website": "https://incogni.com/",
 "hq": "Amsterdam, Netherlands",
 "hq_country": "Netherlands",
+"company_type": "subsidiary",
+"parent": "Surfshark",
 "description": "Personal data removal service that sends deletion requests to data brokers on users' behalf.",
 "primary_category": "consumer",
 "privacy_relevance": "core",
@@ -6790,7 +6821,8 @@
 "website_checked": "2026-11-23",
 "body": "## Notes\n\nSurfshark-built data removal service (Nord Security family) now covering 420+ data brokers; added Custom Removals in 2025 and passed an independent Deloitte audit (Aug 2025) verifying 245M+ successful removals.",
 "sources": [
-"Website: https://incogni.com/"
+"Website: https://incogni.com/",
+"https://incogni.com/about-us (parent check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -7014,6 +7046,9 @@
 {
 "slug": "integral",
 "name": "Integral",
+"former_names": [
+"Promeed"
+],
 "website": "https://www.useintegral.com",
 "hq": "USA",
 "hq_country": "USA",
@@ -7032,7 +7067,8 @@
 "body": "## Summary\n\nAutomated de-identification and compliance certification for life-sciences datasets. Founded 2022; $6.9M seed (2023); $18M Series A.",
 "sources": [
 "https://hitconsultant.net/2023/09/05/integral-real-time-compliance-life-sciences-funding",
-"https://www.useintegral.com"
+"https://www.useintegral.com",
+"https://siliconangle.com/2023/09/05/digital-workflow-management-startup-integral-raises-6-9m/ (former_names check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -8140,7 +8176,10 @@
 },
 {
 "slug": "lunal",
-"name": "Lunal",
+"name": "Confidential AI",
+"former_names": [
+"Lunal"
+],
 "website": "https://confidential.ai",
 "hq": "San Francisco, CA, USA",
 "hq_country": "USA",
@@ -8157,9 +8196,10 @@
 "verified_url": "https://confidential.ai",
 "verification_note": "lunal.dev redirects to confidential.ai.",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nConfidential computing for AI: code deployment and inference inside trusted execution environments. Its website now operates under the name Confidential AI.",
+"body": "## Summary\n\nConfidential computing for AI: code deployment and inference inside trusted execution environments. Its website now operates under the name Confidential AI.\n\n## Update (2026-12-10)\n\nLunal renamed itself Confidential AI in March 2026.",
 "sources": [
-"https://confidential.ai"
+"https://confidential.ai",
+"https://confidential.ai/blog/lunal-becomes-confidential (name check 2026-12-10, 2026-12-10)"
 ]
 },
 {
@@ -8197,6 +8237,7 @@
 "hq": "Brussels, Belgium",
 "hq_country": "Belgium",
 "company_type": "private",
+"parent": "ContactOffice Group",
 "description": "Encrypted email (OpenPGP).",
 "primary_category": "consumer",
 "privacy_relevance": "core",
@@ -8207,7 +8248,8 @@
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nEncrypted email (OpenPGP).",
 "sources": [
-"https://mailfence.com/"
+"https://mailfence.com/",
+"https://kb.mailfence.com/kb/who-are-we/ (parent check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -10029,10 +10071,17 @@
 "privacy_relevance": "adjacent",
 "status": "Active",
 "status_code": "active",
+"total_funding_usd": 103500000,
+"key_investors": [
+"EQT Ventures",
+"Octopus Ventures",
+"ACE & Company",
+"SoftBank Vision Fund 2"
+],
 "website_verified": true,
 "verified_url": "https://permutive.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nPrivacy-safe publisher audience platform.",
+"body": "## Summary\n\nPrivacy-safe publisher audience platform.\n\n## Update (2026-12-10)\n\nAnnounced rounds: a $10M Series A, an $18.5M Series B (July 2020) and a $75M Series C (November 2021); the company states about $105M raised in total.",
 "sources": [
 "Website: https://permutive.com",
 "https://permutive.com/about/ (founded_year: Permutive was founded in 2014 by Joe Root and Tim Spratt., 2026-12-10)"
@@ -10157,7 +10206,7 @@
 "hq": "Israel",
 "hq_country": "Israel",
 "company_type": "startup",
-"description": "Security for AI systems across the AI lifecycle. $9M seed.",
+"description": "Security for AI systems across the AI lifecycle. Raised a $9M seed round in April 2025, led by Shield Capital.",
 "primary_category": "ai_privacy",
 "privacy_relevance": "adjacent",
 "status": "Pending acquisition by Vanta (2026)",
@@ -10170,7 +10219,8 @@
 "sources": [
 "https://www.timesofisrael.com/israeli-startup-nabs-funds-to-build-defense-layer-against-evolving-ai-cyber-threats",
 "https://www.pillar.security",
-"https://www.pillar.security/blog/vanta-to-acquire-pillar-security-building-trust-in-ai-together (Pillar Security blog, 2026-11-09, 2026-12-10)"
+"https://www.pillar.security/blog/vanta-to-acquire-pillar-security-building-trust-in-ai-together (Pillar Security blog, 2026-11-09, 2026-12-10)",
+"https://www.calcalistech.com/ctechnews/article/hklv8g6cje (description check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -10642,7 +10692,7 @@
 "name": "PrivacyCloud",
 "website": "https://privacycloud.com",
 "company_type": "startup",
-"description": "Data privacy between consumers and businesses. Founded 2018; first round led by BBVA (2019).",
+"description": "Self-serve SaaS for running a privacy and AI governance program: records of processing, GDPR and US state privacy laws, the EU AI Act and ISO/IEC 42001.",
 "primary_category": "consumer",
 "privacy_relevance": "core",
 "status": "Active",
@@ -11052,13 +11102,15 @@
 ],
 "status": "Active",
 "status_code": "active",
+"total_funding_usd": 5000000,
 "website_verified": true,
 "verified_url": "https://www.protecto.ai",
 "website_checked": "2026-11-23",
 "body": "## Summary\n\nPII masking for LLM/AI apps.",
 "sources": [
 "Website: https://www.protecto.ai",
-"https://www.protecto.ai/about/ (hq: 5576 Oakhurst Ct, San Jose, California, 95129, US, 2026-12-10)"
+"https://www.protecto.ai/about/ (hq: 5576 Oakhurst Ct, San Jose, California, 95129, US, 2026-12-10)",
+"https://techcrunch.com/2024/03/22/sample-seed-pitch-deck-protecto/ (total_funding_usd check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -11571,6 +11623,9 @@
 {
 "slug": "rhinofcp",
 "name": "rhinofcp",
+"former_names": [
+"Rhino Health"
+],
 "website": "https://www.rhinofcp.com/",
 "hq_country": "USA",
 "founded_year": 2020,
@@ -11588,7 +11643,8 @@
 "body": "## Notes\n\nRaised an oversubscribed $15M Series A led by AlleyCorp (May 2025), bringing total funding to $30M+, plus a ~$11.3M round (Jan 2026); expanding federated AI beyond healthcare into life sciences and financial services, with 60+ partner organizations.",
 "sources": [
 "Website: https://www.rhinofcp.com/",
-"https://www.calcalistech.com/ctechnews/article/syeu3o2wle (founded_year: Founded in 2020 by Dr. Ittai Dayan ... and serial entrepreneur Yuval Baror., 2026-12-10)"
+"https://www.calcalistech.com/ctechnews/article/syeu3o2wle (founded_year: Founded in 2020 by Dr. Ittai Dayan ... and serial entrepreneur Yuval Baror., 2026-12-10)",
+"https://www.rhinohealth.com/ (former_names check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -12616,7 +12672,7 @@
 "hq": "Costa Rica",
 "hq_country": "Costa Rica",
 "company_type": "startup",
-"description": "Compliance-tech startup operating in Costa Rica and Chile; closed a US$2M round 4 Jun 2026.",
+"description": "Costa Rican compliance-tech startup with clients in Costa Rica, Chile and other Latin American countries; in June 2026 it set out to raise a US$2M pre-Series A round.",
 "primary_category": "program_mgmt",
 "privacy_relevance": "adjacent",
 "status": "Active",
@@ -12627,7 +12683,8 @@
 "body": "## Summary\n\nCompliance-tech startup operating in Costa Rica and Chile; closed a US$2M round 4 Jun 2026.",
 "sources": [
 "https://ecosistemastartup.com/?p=85050",
-"https://www.snap-compliance.com"
+"https://www.snap-compliance.com",
+"https://www.elfinancierocr.com/tecnologia/startup-tica-acelera-proceso-en-silicon-valley-con/KLO7DCNBURCAPHHOXEVTK6GIJU/story/ (description check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -12676,6 +12733,7 @@
 "privacy_relevance": "adjacent",
 "status": "Active",
 "status_code": "active",
+"total_funding_usd": 47500000,
 "website_verified": true,
 "verified_url": "https://sourcedefense.com",
 "website_checked": "2026-11-24",
@@ -13815,7 +13873,7 @@
 "website": "https://truststamp.ai",
 "hq": "Atlanta, USA",
 "hq_country": "USA",
-"company_type": "startup",
+"company_type": "public",
 "description": "Identity verification and biometric authentication that converts biometrics into irreversible tokens to protect privacy.",
 "primary_category": "identity",
 "privacy_relevance": "adjacent",
@@ -13829,7 +13887,8 @@
 "website_checked": "2026-11-24",
 "body": "## Summary\n\nIdentity verification and biometric authentication that converts biometrics into irreversible tokens to protect privacy.",
 "sources": [
-"https://truststamp.ai"
+"https://truststamp.ai",
+"https://investors.truststamp.ai/ (company_type check 2026-12-10, 2026-12-10)"
 ],
 "timeline": [
 {
