@@ -77,16 +77,6 @@ main > .card{margin-bottom:40px}
 .heat td a{display:block;color:inherit;text-decoration:none;line-height:26px}
 .psec{margin:34px 0 6px;font-size:clamp(26px,4vw,38px);letter-spacing:-.03em}
 .psub{color:var(--muted);margin:0 0 4px}
-.yr{display:grid;grid-template-columns:62px 1fr 28px;align-items:center;gap:10px;padding:5px 0;border-top:1px solid var(--soft-line)}
-.yr:first-child{border-top:0}
-.yr .y{font:700 14px var(--head)} .yr .n{font-size:12px;color:var(--muted);text-align:right}
-.dots{display:flex;flex-wrap:wrap;gap:5px}
-.dot-l{width:15px;height:15px;border-radius:50%;border:2px solid var(--line);display:block}
-.dot-l.k-feature{border-radius:4px} .dot-l.k-open-source{border-radius:50% 50% 4px 50%}
-.dot-l:hover,.dot-l:focus-visible{transform:scale(1.35);outline:0}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted);margin:10px 0 0}
-.legend span{display:inline-flex;align-items:center;gap:6px}
-.legend i{width:12px;height:12px;border:2px solid var(--line);display:inline-block;border-radius:50%}
 .cols{display:flex;align-items:flex-end;gap:4px;height:160px;padding-top:16px;border-bottom:1px solid var(--line)}
 .cols a{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;color:inherit;text-decoration:none;min-width:0}
 .cols .c{width:100%;max-width:38px;background:var(--accent);border-radius:4px 4px 0 0}
@@ -136,7 +126,6 @@ footer{max-width:1200px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);f
     <select id="p-vtype" aria-label="Vendor type"><option value="">Startups and large vendors</option><option value="startup">Startups</option><option value="large">Large vendors</option></select>
   </div>
   <div class="tiles" id="p-tiles"></div>
-  <section class="card" style="margin-bottom:14px"><h2>Launches by year</h2><p class="note">One mark per product, in the year it became generally available (or entered public preview). Colour shows the category family. "No date" means the vendor's pages do not give one.</p><div id="p-years"></div><div class="legend" id="p-legend"></div></section>
   <div class="grid">
     <section class="card"><h2>Products by vendor</h2><p class="note">Vendors with the most entries</p><div id="p-vendor"></div></section>
     <section class="card"><h2>Products by category</h2><p class="note">Primary category</p><div id="p-cat"></div></section>
@@ -249,8 +238,6 @@ function render(){
 let PROD = [], PF = {vtype: ""};
 const KIND = {product:"Product", feature:"Feature", "open-source":"Open source"};
 const PSTAGE = {ga:"Available", preview:"Preview", "limited availability":"Limited availability", "closed to new customers":"Closed to new customers", discontinued:"Discontinued", unclear:"Status unclear"};
-const FAMC = {comply:"#ffe48a", datasec:"#c4e4ff", pets:"#ddd4ff", ai:"#c3f1d7", people:"#ffcdbf", other:"#ebe8e1"};
-const FAML = {comply:"Compliance", datasec:"Data security", pets:"Privacy-enhancing tech", ai:"AI privacy", people:"People and identity", other:"Other"};
 function plink(extra){
   const p = new URLSearchParams();
   if (PF.vtype) p.set("vtype", PF.vtype);
@@ -259,22 +246,13 @@ function plink(extra){
 }
 function renderProducts(){
   const list = PROD.filter(p => !PF.vtype || p.vendor_type === PF.vtype), n = list.length;
-  const dated = list.filter(p => p.since).length;
   $("p-tiles").innerHTML = [
     [n, "products"], [new Set(list.map(p => p.vendor)).size, "vendors"],
     [list.filter(p => p.vendor_type === "startup").length, "from startups"],
     [list.filter(p => p.vendor_type === "large").length, "from large vendors"],
     [list.filter(p => p.kind === "open-source").length, "open source"],
-    [dated, `with a launch date (${n ? Math.round(100*dated/n) : 0}%)`]
+    [new Set(list.map(p => p.cat)).size, "categories"]
   ].map(([v,l]) => `<div class="tile"><div class="v">${v}</div><div class="l">${esc(l)}</div></div>`).join("");
-  const by = new Map();
-  for (const p of list) { const y = p.since ? p.since.slice(0,4) : "No date"; (by.get(y) || by.set(y, []).get(y)).push(p); }
-  $("p-years").innerHTML = [...by.keys()].sort((a,b) => (a === "No date") - (b === "No date") || b.localeCompare(a)).map(y =>
-    `<div class="yr"><span class="y">${esc(y)}</span><span class="dots">${by.get(y).sort((a,b) => a.since.localeCompare(b.since)).map(p =>
-      `<a class="dot-l k-${esc(p.kind)}" style="background:${FAMC[p.fam] || FAMC.other}" href="products/${esc(p.slug)}/" data-tip="${esc(p.name + " (" + p.vendor + ")")}" aria-label="${esc(p.name)}"></a>`).join("")}</span><span class="n">${by.get(y).length}</span></div>`).join("")
-    || `<p class="note">No products in this selection.</p>`;
-  $("p-legend").innerHTML = Object.keys(FAML).filter(f => list.some(p => p.fam === f)).map(f => `<span><i style="background:${FAMC[f]}"></i>${FAML[f]}</span>`).join("")
-    + `<span><i></i>Product</span><span><i style="border-radius:3px"></i>Feature</span><span><i style="border-radius:50% 50% 3px 50%"></i>Open source</span>`;
   bars($("p-vendor"), count(list, p => p.vendor), {href: k => plink({vendor:k}), limit:12, total:n});
   bars($("p-cat"), count(list, p => p.cat), {label: k => CATS[k] || k, href: k => plink({cat:k}), limit:18, total:n});
   bars($("p-kind"), count(list, p => p.kind), {label: k => KIND[k] || k, href: k => plink({kind:k}), total:n});

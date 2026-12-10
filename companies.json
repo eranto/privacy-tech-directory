@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-09",
+"generated": "2026-12-10",
 "companies": [
 {
 "slug": "0xbow",
@@ -1455,15 +1455,25 @@
 "description": "Content security for GenAI that detects oversharing, privacy breaches and non-compliant content in AI and human communications.",
 "primary_category": "dlp",
 "privacy_relevance": "adjacent",
-"status": "Active",
-"status_code": "active",
+"status": "Acquired by Kiteworks (2026)",
+"status_code": "acquired",
+"acquirer": "Kiteworks",
 "website_verified": true,
 "verified_url": "https://www.bonfy.ai",
 "website_checked": "2026-11-24",
-"body": "## Summary\n\nContent security for GenAI that detects oversharing, privacy breaches and non-compliant content in AI and human communications.",
+"body": "## Summary\n\nContent security for GenAI that detects oversharing, privacy breaches and non-compliant content in AI and human communications.\n\n## Update (2026-12-10)\n\nKiteworks announced on 8 September 2026 that it had acquired Bonfy.AI. Bonfy.AI's website states that it is now part of Kiteworks.",
 "sources": [
 "https://www.bonfy.ai",
-"https://www.securityweek.com/bonfy-ai-raises-9-5-million-for-adaptive-content-security-platform/ (evidence, 2026-11-24)"
+"https://www.securityweek.com/bonfy-ai-raises-9-5-million-for-adaptive-content-security-platform/ (evidence, 2026-11-24)",
+"https://www.kiteworks.com/company/press-releases/kiteworks-acquires-bonfy-ai/ (Kiteworks press release, 2026-09-08, 2026-12-10)"
+],
+"timeline": [
+{
+"date": "2026-09",
+"kind": "exit",
+"text": "Acquired by Kiteworks",
+"source": "https://www.kiteworks.com/company/press-releases/kiteworks-acquires-bonfy-ai/"
+}
 ]
 },
 {
@@ -6084,13 +6094,13 @@
 "description": "Secure data exchange / collaboration platform; raised $38.5M.",
 "primary_category": "clean_room",
 "privacy_relevance": "adjacent",
-"status": "Active",
-"status_code": "active",
-"website_verified": true,
+"status": "Unclear",
+"status_code": "unclear",
+"website_verified": false,
 "verified_url": "https://web.harbr.com",
-"verification_note": "Website now presents credit-onboarding software; pivot from secure data exchange.",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nSecure data exchange / collaboration platform; raised $38.5M.\n\n## Update (2026-11-23)\n\nHarbr began as a secure data-exchange platform; its website now presents credit-onboarding software for lenders.",
+"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://web.harbr.com/).",
+"website_checked": "2026-12-10",
+"body": "## Summary\n\nSecure data exchange / collaboration platform; raised $38.5M.\n\n## Update (2026-11-23)\n\nHarbr began as a secure data-exchange platform; its website now presents credit-onboarding software for lenders.\n\n## Update (2026-12-10)\n\nThe company's website now carries the title 'Credit Onboarding Orchestration'. The privacy product described above is no longer shown there.",
 "sources": [
 "https://techcrunch.com/?p=2038421",
 "https://web.harbr.com"
@@ -7220,12 +7230,13 @@
 "description": "Decentralized biometric authentication and anonymized PII. $23M seed led by Accomplice.",
 "primary_category": "identity",
 "privacy_relevance": "adjacent",
-"status": "Active",
-"status_code": "active",
-"website_verified": true,
+"status": "Unclear",
+"status_code": "unclear",
+"website_verified": false,
 "verified_url": "https://ironvest.com",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nDecentralized biometric authentication and anonymized PII. $23M seed led by Accomplice.",
+"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://ironvest.com/).",
+"website_checked": "2026-12-10",
+"body": "## Summary\n\nDecentralized biometric authentication and anonymized PII. $23M seed led by Accomplice.\n\n## Update (2026-12-10)\n\nThe company's website now presents fraud prevention for banks and fintechs. The privacy product described above is no longer shown there.",
 "sources": [
 "https://en.globes.co.il/en/article-israeli-biometric-security-co-ironvest-raises-23m-1001426713",
 "https://ironvest.com"
@@ -7604,12 +7615,13 @@
 "description": "Need-to-know access control layer for enterprise AI (Microsoft 365 Copilot, Glean, Gemini) that prevents LLM oversharing and inference-based leakage of sensitive data.",
 "primary_category": "ai_privacy",
 "privacy_relevance": "core",
-"status": "Active",
-"status_code": "active",
-"website_verified": true,
+"status": "Unclear",
+"status_code": "unclear",
+"website_verified": false,
 "verified_url": "https://www.knostic.ai",
-"website_checked": "2026-11-23",
-"body": "## Notes\n\nFounded 2023 by Gadi Evron and Sounil Yu; ~$19.3M raised incl. $11M (Mar 2025) and $5M after RSAC Innovation Sandbox top-10 finish (Apr 2025).",
+"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://www.knostic.ai/).",
+"website_checked": "2026-12-10",
+"body": "## Notes\n\nFounded 2023 by Gadi Evron and Sounil Yu; ~$19.3M raised incl. $11M (Mar 2025) and $5M after RSAC Innovation Sandbox top-10 finish (Apr 2025).\n\n## Update (2026-12-10)\n\nThe company's website now presents security products for AI coding agents (Kirin and AgentMesh). The privacy product described above is no longer shown there.",
 "sources": [
 "Website: https://www.knostic.ai"
 ],
@@ -9523,12 +9535,13 @@
 "differential privacy",
 "TEE"
 ],
-"status": "Active",
-"status_code": "active",
-"website_verified": true,
+"status": "Unclear",
+"status_code": "unclear",
+"website_verified": false,
 "verified_url": "https://www.oblivious.com",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nDifferential privacy and secure enclaves; featured at FPF PETs workshop (Apr 2025).",
+"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://blatent.ai/).",
+"website_checked": "2026-12-10",
+"body": "## Summary\n\nDifferential privacy and secure enclaves; featured at FPF PETs workshop (Apr 2025).\n\n## Update (2026-12-10)\n\nThe company's former address, oblivious.com, now redirects to blatent.ai, which presents Blatent, a tool for structured AI output. The privacy product described above is no longer shown there.",
 "sources": [
 "https://fpf.org/resource/privacy-enhancing-technologies-workshop-proceedings/",
 "https://www.oblivious.com"
@@ -9600,12 +9613,13 @@
 "description": "Private AI workspace with encrypted chats across open-source models.",
 "primary_category": "ai_privacy",
 "privacy_relevance": "core",
-"status": "Active",
-"status_code": "active",
-"website_verified": true,
+"status": "Unclear",
+"status_code": "unclear",
+"website_verified": false,
 "verified_url": "https://okara.ai",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nPrivate AI workspace with encrypted chats across open-source models.",
+"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://okara.ai/).",
+"website_checked": "2026-12-10",
+"body": "## Summary\n\nPrivate AI workspace with encrypted chats across open-source models.\n\n## Update (2026-12-10)\n\nThe company's website now presents AI marketing agents. The privacy product described above is no longer shown there.",
 "sources": [
 "https://okara.ai"
 ]
@@ -9839,12 +9853,13 @@
 "techniques": [
 "FHE"
 ],
-"status": "Active",
-"status_code": "active",
-"website_verified": true,
+"status": "Unclear",
+"status_code": "unclear",
+"website_verified": false,
 "verified_url": "https://optalysys.com",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nOptical computing for FHE acceleration.",
+"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://optalysys.com/).",
+"website_checked": "2026-12-10",
+"body": "## Summary\n\nOptical computing for FHE acceleration.\n\n## Update (2026-12-10)\n\nThe company's website now presents photonic computing for AI data paths and no longer mentions homomorphic encryption. The privacy product described above is no longer shown there.",
 "sources": [
 "Website: https://optalysys.com"
 ],
@@ -10374,15 +10389,17 @@
 "description": "Security for AI systems across the AI lifecycle. $9M seed.",
 "primary_category": "ai_privacy",
 "privacy_relevance": "adjacent",
-"status": "Active",
-"status_code": "active",
+"status": "Pending acquisition by Vanta (2026)",
+"status_code": "pending",
+"acquirer": "Vanta",
 "website_verified": true,
 "verified_url": "https://www.pillar.security",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nSecurity for AI systems across the AI lifecycle. $9M seed.",
+"body": "## Summary\n\nSecurity for AI systems across the AI lifecycle. $9M seed.\n\n## Update (2026-12-10)\n\nOn 9 November 2026 Pillar Security announced that Vanta had signed a definitive agreement to acquire it.",
 "sources": [
 "https://www.timesofisrael.com/israeli-startup-nabs-funds-to-build-defense-layer-against-evolving-ai-cyber-threats",
-"https://www.pillar.security"
+"https://www.pillar.security",
+"https://www.pillar.security/blog/vanta-to-acquire-pillar-security-building-trust-in-ai-together (Pillar Security blog, 2026-11-09, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -10396,6 +10413,12 @@
 "kind": "funding",
 "text": "Seed round of $9M, led by Shield Capital",
 "source": "https://www.calcalistech.com/ctechnews/article/hklv8g6cje"
+},
+{
+"date": "2026-11",
+"kind": "exit",
+"text": "Acquired by Vanta",
+"source": "https://www.pillar.security/blog/vanta-to-acquire-pillar-security-building-trust-in-ai-together"
 }
 ]
 },
@@ -13251,14 +13274,24 @@
 "description": "Data security posture management.",
 "primary_category": "discovery_dspm",
 "privacy_relevance": "core",
-"status": "Active",
-"status_code": "active",
+"status": "Pending acquisition by Zscaler (2026)",
+"status_code": "pending",
+"acquirer": "Zscaler",
 "website_verified": true,
 "verified_url": "https://www.symmetry-systems.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nData security posture management.",
+"body": "## Summary\n\nData security posture management.\n\n## Update (2026-12-10)\n\nZscaler announced on 21 May 2026 its intent to acquire Symmetry Systems.",
 "sources": [
-"Website: https://www.symmetry-systems.com"
+"Website: https://www.symmetry-systems.com",
+"https://www.zscaler.com/press/ai-announcement (Zscaler press release, 2026-05-21, 2026-12-10)"
+],
+"timeline": [
+{
+"date": "2026-05",
+"kind": "exit",
+"text": "Acquired by Zscaler",
+"source": "https://www.zscaler.com/press/ai-announcement"
+}
 ]
 },
 {
@@ -14978,20 +15011,29 @@
 "techniques": [
 "synthetic data"
 ],
-"status": "Active",
-"status_code": "active",
+"status": "Acquired by KPMG (2025)",
+"status_code": "acquired",
+"acquirer": "KPMG",
 "website_verified": true,
 "verified_url": "https://ydata.ai",
 "website_checked": "2026-11-23",
-"body": "",
+"body": "## Update (2026-12-10)\n\nOn 16 October 2025 KPMG announced a definitive agreement to acquire the intellectual property and technology assets of YData Labs Inc. YData's website states that it has been acquired by KPMG.",
 "sources": [
-"https://ydata.ai"
+"https://ydata.ai",
+"https://kpmg.com/us/en/media/news/kpmg-accelerates-ai-strategy-with-ydata.html (KPMG press release, 2025-10-16, 2026-12-10)",
+"https://ydata.ai/ (banner: 'YData has been acquired by KPMG', 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2019",
 "kind": "founded",
 "text": "Founded",
+"source": "https://kpmg.com/us/en/media/news/kpmg-accelerates-ai-strategy-with-ydata.html"
+},
+{
+"date": "2025-10",
+"kind": "exit",
+"text": "Acquired by KPMG",
 "source": "https://kpmg.com/us/en/media/news/kpmg-accelerates-ai-strategy-with-ydata.html"
 }
 ]
@@ -15132,14 +15174,16 @@
 "description": "Security and governance for AI agents and low-code apps.",
 "primary_category": "ai_privacy",
 "privacy_relevance": "adjacent",
-"status": "Active",
-"status_code": "active",
+"status": "Pending acquisition by F5 (2026)",
+"status_code": "pending",
+"acquirer": "F5",
 "website_verified": true,
 "verified_url": "https://www.zenity.io",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nSecurity and governance for AI agents and low-code apps.",
+"body": "## Summary\n\nSecurity and governance for AI agents and low-code apps.\n\n## Update (2026-12-10)\n\nIn December 2026 Zenity announced that F5 is to acquire it.",
 "sources": [
-"Website: https://www.zenity.io"
+"Website: https://www.zenity.io",
+"https://zenity.io/blog/zenity-joins-f5-securing-ai-everywhere (Zenity blog, 2026-12-04: 'Zenity and F5 will be joining forces'; home page: 'F5 to Acquire Zenity', 2026-12-10)"
 ],
 "timeline": [
 {
@@ -15165,6 +15209,11 @@
 "kind": "funding",
 "text": "Series B of $38M, led by Third Point Ventures and DTCP",
 "source": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-38m-series-b-funding-round-to-secure-agentic-ai"
+},
+{
+"date": "2026",
+"kind": "exit",
+"text": "Pending acquisition by F5"
 },
 {
 "date": "2026-08",
