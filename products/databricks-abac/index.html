@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attribute-based access control (ABAC): access governance &amp; masking feature by Databricks | Privacy Tech Directory</title>
+<meta name="description" content="Attribute-based access control (ABAC): Unity Catalog policies, attached at catalog, schema or table level, that apply row filters and column masks…">
+<link rel="canonical" href="https://eranto.github.io/privacy-tech-companies/products/databricks-abac/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Privacy Tech Directory">
+<meta property="og:title" content="Attribute-based access control (ABAC): access governance &amp; masking feature by Databricks | Privacy Tech Directory">
+<meta property="og:description" content="Attribute-based access control (ABAC): Unity Catalog policies, attached at catalog, schema or table level, that apply row filters and column masks…">
+<meta property="og:url" content="https://eranto.github.io/privacy-tech-companies/products/databricks-abac/">
+<meta property="og:image" content="https://eranto.github.io/privacy-tech-companies/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=bricolage-grotesque:500,700,800|inter:400,500,600" rel="stylesheet">
+<link rel="stylesheet" href="../../page.css">
+<style>
+.pr-cover{font-size:13px;color:var(--muted);margin:6px 0 0}
+.pr-filters{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.pr-filters input,.pr-filters select{font:inherit;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}
+.pr-filters input{flex:1;min-width:180px}
+.pr-count{font-size:13px;color:var(--muted);margin:0 0 14px}
+.pr-h{font-size:20px;margin:30px 0 4px}
+.pr-note{font-size:13px;color:var(--muted);margin:0 0 12px}
+.years{border:2px solid var(--line);border-radius:14px;background:var(--panel);padding:10px 14px}
+.yr{display:grid;grid-template-columns:62px 1fr 28px;align-items:center;gap:10px;padding:5px 0;border-top:1px solid var(--soft-line)}
+.yr:first-child{border-top:0}
+.yr .y{font:700 14px var(--head)}
+.yr .n{font-size:12px;color:var(--muted);text-align:right}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dot-l{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);display:block}
+.dot-l.k-feature{border-radius:4px}
+.dot-l.k-open-source{border-radius:50% 50% 4px 50%}
+.dot-l:hover,.dot-l:focus-visible{transform:scale(1.35);outline:0}
+.dot-l[hidden]{display:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted);margin:10px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border:2px solid var(--line);display:inline-block;border-radius:50%}
+.tblwrap{overflow-x:auto;border:2px solid var(--line);border-radius:14px;background:var(--panel)}
+table.pr{border-collapse:collapse;width:100%;font-size:14px}
+table.pr th{font:700 12px var(--head);text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:10px 12px;border-bottom:2px solid var(--line);white-space:nowrap}
+table.pr td{padding:9px 12px;border-top:1px solid var(--soft-line);vertical-align:top}
+table.pr tr[hidden]{display:none}
+table.pr td.nm a{font-weight:600;text-decoration:none}
+table.pr td.nm a:hover{text-decoration:underline}
+table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
+table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
+.pr-empty{padding:18px;color:var(--muted)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Attribute-based access control (ABAC)", "description": "Unity Catalog policies, attached at catalog, schema or table level, that apply row filters and column masks automatically to every data asset carrying matching governed tags.", "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/", "applicationCategory": "Access governance & masking", "publisher": {"@type": "Organization", "name": "Databricks"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-companies/products/databricks-abac/", "datePublished": "2026-04-28"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Directory", "item": "https://eranto.github.io/privacy-tech-companies/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-companies/products/"}, {"@type": "ListItem", "position": 3, "name": "Attribute-based access control (ABAC)"}]}</script>
+</head>
+<body>
+<div class="top">
+  <a class="brand" href="../../"><img src="../../favicon.svg" alt="">Privacy Tech Directory</a>
+  <nav class="nav">
+    <a href="../../">Directory</a>
+    <a href="../../products/">Products</a>
+    <a href="../../stats.html">Statistics</a>
+    <a class="pill-btn" href="https://github.com/eranto/privacy-tech-companies/issues/new/choose" target="_blank" rel="noopener">+ Suggest a product or startup</a>
+  </nav>
+</div>
+<main class="page">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Directory</a></li><li><a href="../../products/">Products</a></li><li aria-current="page">Attribute-based access control (ABAC)</li></ol></nav>
+<header class="phead" style="background:var(--f-datasec)">
+  <span class="mono" aria-hidden="true">AB</span>
+  <div class="where">Databricks · Feature</div>
+  <h1>Attribute-based access control (ABAC)</h1>
+  <p class="lede">Unity Catalog policies, attached at catalog, schema or table level, that apply row filters and column masks automatically to every data asset carrying matching governed tags.</p>
+  <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Access governance &amp; masking</span></div>
+</header>
+<div class="pcontent">
+<dl class="facts"><dt>Vendor</dt><dd>Databricks</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Unity Catalog</dd><dt>Category</dt><dd>Access governance &amp; masking</dd><dt>Techniques</dt><dd>access control, masking, attribute-based access control</dd><dt>Stage</dt><dd>Available</dd><dt>Public preview</dt><dd>Jun 2025</dd><dt>Generally available</dt><dd>Apr 2026</dd><dt>Dates</dt><dd>The preview date is the Beta, which Databricks documents as available to most customers.</dd><dt>Product page</dt><dd><a href="https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/" target="_blank" rel="noopener">docs.databricks.com</a></dd></dl>
+<h2>Sources</h2><ul class="src"><li> <a href="https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/" target="_blank" rel="noopener nofollow">https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/</a> (product page, 2026-12-10)</li><li> <a href="https://docs.databricks.com/aws/en/release-notes/product/2025/june" target="_blank" rel="noopener nofollow">https://docs.databricks.com/aws/en/release-notes/product/2025/june</a> (Release note &#x27;Attribute-based access control (ABAC) in Unity Catalog is in Beta&#x27;, June 12, 2025, 2026-12-10)</li><li> <a href="https://docs.databricks.com/aws/en/release-notes/product/2025/november" target="_blank" rel="noopener nofollow">https://docs.databricks.com/aws/en/release-notes/product/2025/november</a> (Release note &#x27;Attribute-based access control (ABAC) now in Public Preview&#x27;, November 3, 2025, 2026-12-10)</li><li> <a href="https://docs.databricks.com/aws/en/release-notes/product/2026/april" target="_blank" rel="noopener nofollow">https://docs.databricks.com/aws/en/release-notes/product/2026/april</a> (Release note &#x27;Attribute-based access control (ABAC) is now generally available&#x27;, April 28, 2026, 2026-12-10)</li></ul>
+</div>
+<section class="related"><h2>More from Databricks</h2><ul class="src"><li><a href="../../products/databricks-row-filters-column-masks/">Row filters and column masks</a> · Access governance &amp; masking</li><li><a href="../../products/databricks-ai-mask/">ai_mask function</a> · De-identification &amp; vaults</li><li><a href="../../products/databricks-data-classification/">Data Classification</a> · Data discovery / DSPM</li><li><a href="../../products/databricks-clean-rooms/">Databricks Clean Rooms</a> · Clean rooms &amp; collaboration</li><li><a href="../../products/databricks-genie-clean-room/">Genie Clean Room</a> · Clean rooms &amp; collaboration</li><li><a href="../../products/databricks-packaged-clean-rooms/">Packaged clean rooms</a> · Clean rooms &amp; collaboration</li><li><a href="../../products/databricks-sensitive-data-detection/">Sensitive Data Detection guardrail</a> · AI / LLM privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
+</main>
+<footer><div class="in">
+  <div><b>About.</b> Compiled by the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a>, Tel Aviv University. Statuses change: check the listed sources before citing.</div>
+</div></footer>
+</body>
+</html>

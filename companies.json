@@ -495,7 +495,7 @@
 {
 "slug": "alien",
 "name": "Alien",
-"website": "https://alien.id",
+"website": "https://alien.org",
 "hq": "San Francisco, CA, USA",
 "hq_country": "USA",
 "company_type": "startup",
@@ -505,11 +505,12 @@
 "status": "Active",
 "status_code": "active",
 "website_verified": true,
-"verified_url": "https://alien.id",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nDecentralized identity verification for humans and AI agents.",
+"verified_url": "https://alien.org/",
+"website_checked": "2026-12-10",
+"body": "## Summary\n\nDecentralized identity verification for humans and AI agents.\n\n## Update (2026-12-10)\n\nAlien's proof-of-humanity network is presented at alien.org; alien.id now hosts its separate Alien Agent ID product.",
 "sources": [
-"https://alien.id"
+"https://alien.id",
+"https://alien.org/ (home page: proof of humanity, 2026-12-10)"
 ]
 },
 {
@@ -2510,15 +2511,17 @@
 "description": "Cloud GDPR compliance platform ('digital software lawyer'). €4.5M round (2022) from Seed Capital.",
 "primary_category": "program_mgmt",
 "privacy_relevance": "core",
-"status": "Active",
-"status_code": "active",
+"status": "Acquired by Triple Private Equity (2025)",
+"status_code": "acquired",
+"acquirer": "Triple Private Equity",
 "website_verified": true,
 "verified_url": "https://www.complycloud.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nCloud GDPR compliance platform ('digital software lawyer'). €4.5M round (2022) from Seed Capital.",
+"body": "## Summary\n\nCloud GDPR compliance platform ('digital software lawyer'). €4.5M round (2022) from Seed Capital.\n\n## Update (2026-12-10)\n\nOn 2 July 2025 Triple Private Equity announced the acquisition of three Danish GRC software companies: RISMA Systems, ComplyCloud and Wired Relations.",
 "sources": [
 "https://siliconcanals.com/complycloud-raises-4-5m/",
-"https://www.complycloud.com"
+"https://www.complycloud.com",
+"https://storage.googleapis.com/inderes-widgets-prod-assets/rismasystems/attachments/7b5d40a4-06d5-4f19-ada3-59cc1f7abed8/triple-press-release-02072025.pdf (Triple Private Equity press release, 2025-07-02, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -2526,6 +2529,12 @@
 "kind": "funding",
 "text": "Seed round of €4.5M, led by SEED Capital",
 "source": "https://pymnts.com/news/investment-tracker/2022/denmarks-complycloud-snags-4-5m-euros-to-expand-digital-software-lawyer"
+},
+{
+"date": "2025-07",
+"kind": "exit",
+"text": "Acquired by Triple Private Equity",
+"source": "https://www.bruunhjejle.dk/triple-private-equity-acquires-three-danish-grc-software-companies"
 }
 ]
 },
@@ -3894,10 +3903,11 @@
 "website_verified": true,
 "verified_url": "https://data443.com",
 "website_checked": "2026-11-24",
-"body": "## Summary\n\nData security and privacy software including data classification, archiving and a GDPR compliance framework plugin.",
+"body": "## Summary\n\nData security and privacy software including data classification, archiving and a GDPR compliance framework plugin.\n\n## Update (2026-12-10)\n\nOn 27 August 2026 Data443 agreed a business combination with Four Leaf Acquisition Corporation; the combined company is expected to apply for a Nasdaq listing. The deal had not closed as of Data443's filing of 16 November 2026.",
 "sources": [
 "https://data443.com",
-"https://www.data443.com/gdpr-framework/ (evidence, 2026-11-24)"
+"https://www.data443.com/gdpr-framework/ (evidence, 2026-11-24)",
+"https://www.sec.gov/Archives/edgar/data/1068689/000149315226041246/form8-k.htm (8-K, business combination agreement, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -4675,16 +4685,18 @@
 "description": "GDPR privacy management software (RoPA, DPIAs). Founded 2015; €6M Series A total incl. €3M extension led by Paladin Capital (2018).",
 "primary_category": "program_mgmt",
 "privacy_relevance": "core",
-"status": "Merged into DataGuard",
-"status_code": "merged/pivoted",
+"status": "Acquired by DataGuard (2024)",
+"status_code": "acquired",
+"acquirer": "DataGuard",
 "website_verified": true,
 "verified_url": "https://www.dporganizer.com",
 "verification_note": "Website states DPOrganizer is now DataGuard.",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nGDPR privacy management software (RoPA, DPIAs). Founded 2015; €6M Series A total incl. €3M extension led by Paladin Capital (2018).",
+"body": "## Summary\n\nGDPR privacy management software (RoPA, DPIAs). Founded 2015; €6M Series A total incl. €3M extension led by Paladin Capital (2018).\n\n## Update (2026-12-10)\n\nDataGuard announced on 4 June 2024 that it had acquired DPOrganizer.",
 "sources": [
 "https://www.finextra.com/pressarticle/74725/swedish-regtech-dporganizer-closes-3-million-series-a-extension-round-led-by-paladin",
-"https://www.dporganizer.com"
+"https://www.dporganizer.com",
+"https://www.dataguard.com/press/dataguard-acquires-privacy-saas-company-dporganizer (DataGuard press release, 2024-06-04, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -4698,6 +4710,11 @@
 "kind": "funding",
 "text": "Series A of €3M, led by Paladin Capital Group",
 "source": "https://www.finextra.com/pressarticle/74725/swedish-regtech-dporganizer-closes-3-million-series-a-extension-round-led-by-paladin"
+},
+{
+"date": "2024",
+"kind": "exit",
+"text": "Acquired by DataGuard"
 }
 ]
 },
@@ -5895,9 +5912,10 @@
 "website_verified": true,
 "verified_url": "https://www.ghostery.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nTracker blocker and private search.",
+"body": "## Summary\n\nTracker blocker and private search.\n\n## Update (2026-12-10)\n\nGhostery was owned by Evidon from 2009 to 2017, when Cliqz acquired it; it has operated as Ghostery GmbH in Munich since.",
 "sources": [
-"Website: https://www.ghostery.com"
+"Website: https://www.ghostery.com",
+"https://www.ghostery.com/faq (FAQ: ownership history, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -6081,48 +6099,6 @@
 "kind": "exit",
 "text": "Acquired by LiveRamp for $200M",
 "source": "https://www.sec.gov/Archives/edgar/data/733269/000110465924004503/tm243478d1_ex99-1.htm"
-}
-]
-},
-{
-"slug": "harbr",
-"name": "Harbr",
-"website": "https://web.harbr.com",
-"hq": "London, UK",
-"hq_country": "UK",
-"company_type": "startup",
-"description": "Secure data exchange / collaboration platform; raised $38.5M.",
-"primary_category": "clean_room",
-"privacy_relevance": "adjacent",
-"status": "Unclear",
-"status_code": "unclear",
-"website_verified": false,
-"verified_url": "https://web.harbr.com",
-"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://web.harbr.com/).",
-"website_checked": "2026-12-10",
-"body": "## Summary\n\nSecure data exchange / collaboration platform; raised $38.5M.\n\n## Update (2026-11-23)\n\nHarbr began as a secure data-exchange platform; its website now presents credit-onboarding software for lenders.\n\n## Update (2026-12-10)\n\nThe company's website now carries the title 'Credit Onboarding Orchestration'. The privacy product described above is no longer shown there.",
-"sources": [
-"https://techcrunch.com/?p=2038421",
-"https://web.harbr.com"
-],
-"timeline": [
-{
-"date": "2017",
-"kind": "founded",
-"text": "Launched",
-"source": "https://techcrunch.com/2020/11/16/harbr-raises-38-5m-to-help-enterprises-exchange-and-share-big-data-troves-securely/"
-},
-{
-"date": "2020-05",
-"kind": "funding",
-"text": "Seed round of $6.5M, led by Boldstart Ventures",
-"source": "https://techcrunch.com/2020/05/07/harbr-emerges-from-stealth-to-help-build-online-data-marketplaces"
-},
-{
-"date": "2020-11",
-"kind": "funding",
-"text": "Series A of $38.5M, led by Dawn Capital and Tiger Global Management",
-"source": "https://techcrunch.com/2020/11/16/harbr-raises-38-5m-to-help-enterprises-exchange-and-share-big-data-troves-securely/"
 }
 ]
 },
@@ -6650,15 +6626,16 @@
 "description": "Consumer identity theft protection, privacy and data-breach response services.",
 "primary_category": "consumer",
 "privacy_relevance": "adjacent",
-"status": "Acquired by ZeroFox (2022)",
+"status": "Acquired by Kingswood Capital Management (2024)",
 "status_code": "acquired",
-"acquirer": "ZeroFox",
+"acquirer": "Kingswood Capital Management",
 "website_verified": true,
 "verified_url": "https://idx.us",
 "website_checked": "2026-11-24",
-"body": "## Summary\n\nConsumer identity theft protection, privacy and data-breach response services.",
+"body": "## Summary\n\nConsumer identity theft protection, privacy and data-breach response services.\n\n## Update (2026-12-10)\n\nZeroFox, which acquired IDX in 2022, sold it to Kingswood Capital Management; Kingswood announced the acquisition on 25 November 2024.",
 "sources": [
-"https://idx.us"
+"https://idx.us",
+"https://www.kingswood-capital.com/kingswood-capital-management-acquires-idx-a-leading-provider-of-data-breach-response-services-and-digital-privacy-protection/ (Kingswood press release, 2024-11-25, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -6668,10 +6645,9 @@
 "source": "https://www.kingswood-capital.com/kingswood-capital-management-acquires-idx-a-leading-provider-of-data-breach-response-services-and-digital-privacy-protection/"
 },
 {
-"date": "2022-08",
+"date": "2024",
 "kind": "exit",
-"text": "Acquired by ZeroFox",
-"source": "https://www.zerofox.com/press-release/zerofox-goes-public/"
+"text": "Acquired by Kingswood Capital Management"
 }
 ]
 },
@@ -7221,42 +7197,6 @@
 ]
 },
 {
-"slug": "ironvest",
-"name": "IronVest",
-"website": "https://ironvest.com",
-"hq": "Israel",
-"hq_country": "Israel",
-"company_type": "startup",
-"description": "Decentralized biometric authentication and anonymized PII. $23M seed led by Accomplice.",
-"primary_category": "identity",
-"privacy_relevance": "adjacent",
-"status": "Unclear",
-"status_code": "unclear",
-"website_verified": false,
-"verified_url": "https://ironvest.com",
-"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://ironvest.com/).",
-"website_checked": "2026-12-10",
-"body": "## Summary\n\nDecentralized biometric authentication and anonymized PII. $23M seed led by Accomplice.\n\n## Update (2026-12-10)\n\nThe company's website now presents fraud prevention for banks and fintechs. The privacy product described above is no longer shown there.",
-"sources": [
-"https://en.globes.co.il/en/article-israeli-biometric-security-co-ironvest-raises-23m-1001426713",
-"https://ironvest.com"
-],
-"timeline": [
-{
-"date": "2022",
-"kind": "founded",
-"text": "Founded",
-"source": "https://ironvestcom.lovable.app/about"
-},
-{
-"date": "2022-10",
-"kind": "funding",
-"text": "Seed round of $23M, led by Accomplice",
-"source": "https://en.globes.co.il/en/article-israeli-biometric-security-co-ironvest-raises-23m-1001426713"
-}
-]
-},
-{
 "slug": "iubenda",
 "name": "iubenda",
 "website": "https://www.iubenda.com",
@@ -7604,46 +7544,6 @@
 "body": "",
 "sources": [
 "https://www.kiteworks.com/regulatory-compliance/israeli-tech-amendment-13-compliance/"
-]
-},
-{
-"slug": "knostic",
-"name": "Knostic",
-"website": "https://www.knostic.ai",
-"hq": "Reston, VA, USA (Israeli founders, R&D in Israel)",
-"hq_country": "USA",
-"description": "Need-to-know access control layer for enterprise AI (Microsoft 365 Copilot, Glean, Gemini) that prevents LLM oversharing and inference-based leakage of sensitive data.",
-"primary_category": "ai_privacy",
-"privacy_relevance": "core",
-"status": "Unclear",
-"status_code": "unclear",
-"website_verified": false,
-"verified_url": "https://www.knostic.ai",
-"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://www.knostic.ai/).",
-"website_checked": "2026-12-10",
-"body": "## Notes\n\nFounded 2023 by Gadi Evron and Sounil Yu; ~$19.3M raised incl. $11M (Mar 2025) and $5M after RSAC Innovation Sandbox top-10 finish (Apr 2025).\n\n## Update (2026-12-10)\n\nThe company's website now presents security products for AI coding agents (Kirin and AgentMesh). The privacy product described above is no longer shown there.",
-"sources": [
-"Website: https://www.knostic.ai"
-],
-"timeline": [
-{
-"date": "2023",
-"kind": "founded",
-"text": "Founded",
-"source": "https://www.knostic.ai/blog/ending-llm-oversharing-we-raised-11-million-to-secure-enterprise-ai"
-},
-{
-"date": "2025-03",
-"kind": "funding",
-"text": "Seed round of $11M",
-"source": "https://www.knostic.ai/blog/ending-llm-oversharing-we-raised-11-million-to-secure-enterprise-ai"
-},
-{
-"date": "2025-04",
-"kind": "funding",
-"text": "Funding round of $5M",
-"source": "https://www.knostic.ai/blog/knostic-top-10-finalist-in-rsac-innovation-sandbox-contest-secures-additional-5-million-investment"
-}
 ]
 },
 {
@@ -9522,32 +9422,6 @@
 ]
 },
 {
-"slug": "oblivious",
-"name": "Oblivious",
-"website": "https://www.oblivious.com",
-"hq": "Dublin, Ireland",
-"hq_country": "Ireland",
-"company_type": "startup",
-"description": "Differential privacy and secure enclaves; featured at FPF PETs workshop (Apr 2025).",
-"primary_category": "pec",
-"privacy_relevance": "core",
-"techniques": [
-"differential privacy",
-"TEE"
-],
-"status": "Unclear",
-"status_code": "unclear",
-"website_verified": false,
-"verified_url": "https://www.oblivious.com",
-"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://blatent.ai/).",
-"website_checked": "2026-12-10",
-"body": "## Summary\n\nDifferential privacy and secure enclaves; featured at FPF PETs workshop (Apr 2025).\n\n## Update (2026-12-10)\n\nThe company's former address, oblivious.com, now redirects to blatent.ai, which presents Blatent, a tool for structured AI output. The privacy product described above is no longer shown there.",
-"sources": [
-"https://fpf.org/resource/privacy-enhancing-technologies-workshop-proceedings/",
-"https://www.oblivious.com"
-]
-},
-{
 "slug": "octra",
 "name": "Octra",
 "website": "https://octra.org",
@@ -9601,27 +9475,6 @@
 "text": "Series C of $54M, led by Silver Lake Waterman",
 "source": "https://www.prnewswire.com/news-releases/odaseva-raises-54m-series-c-round-to-expand-product-offerings-and-continue-category-leadership-302183054.html"
 }
-]
-},
-{
-"slug": "okara",
-"name": "Okara",
-"website": "https://okara.ai",
-"hq": "Singapore",
-"hq_country": "Singapore",
-"company_type": "startup",
-"description": "Private AI workspace with encrypted chats across open-source models.",
-"primary_category": "ai_privacy",
-"privacy_relevance": "core",
-"status": "Unclear",
-"status_code": "unclear",
-"website_verified": false,
-"verified_url": "https://okara.ai",
-"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://okara.ai/).",
-"website_checked": "2026-12-10",
-"body": "## Summary\n\nPrivate AI workspace with encrypted chats across open-source models.\n\n## Update (2026-12-10)\n\nThe company's website now presents AI marketing agents. The privacy product described above is no longer shown there.",
-"sources": [
-"https://okara.ai"
 ]
 },
 {
@@ -9744,17 +9597,17 @@
 "techniques": [
 "TEE"
 ],
-"status": "Acquired by Anthropic (2026)",
-"status_code": "acquired",
-"acquirer": "Anthropic",
+"status": "Winding down (2026)",
+"status_code": "shut down",
 "website_verified": true,
 "verified_url": "https://www.opaque.co",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nConfidential AI on TEEs; verifiable AI. In Oct 2026 Anthropic took over its technology and hired the team.",
+"body": "## Summary\n\nConfidential AI on TEEs; verifiable AI. In Oct 2026 Anthropic took over its technology and hired the team.\n\n## Update (2026-12-10)\n\nOn 13 October 2026 Opaque announced that its team is joining Anthropic and that the company is winding down its operations.",
 "sources": [
 "https://securityweek.com/anthropic-acquires-confidential-ai-startup-opaque-systems",
 "https://constellationr.com/insights/news/anthropic-licenses-releases-opaque-acquihire",
-"https://www.opaque.co"
+"https://www.opaque.co",
+"https://opaque.co/resources/articles/from-berkeley-research-to-the-future-of-ai-opaques-next-chapter (Opaque announcement, 2026-10-13, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -9838,44 +9691,6 @@
 "body": "## Summary\n\nData collaboration / clean rooms for publishers.",
 "sources": [
 "Website: https://www.optable.co"
-]
-},
-{
-"slug": "optalysys",
-"name": "Optalysys",
-"website": "https://optalysys.com",
-"hq": "Leeds, UK",
-"hq_country": "UK",
-"company_type": "private",
-"description": "Optical computing for FHE acceleration.",
-"primary_category": "pec",
-"privacy_relevance": "core",
-"techniques": [
-"FHE"
-],
-"status": "Unclear",
-"status_code": "unclear",
-"website_verified": false,
-"verified_url": "https://optalysys.com",
-"verification_note": "On 2026-12-10 the website no longer presented the privacy product described here (https://optalysys.com/).",
-"website_checked": "2026-12-10",
-"body": "## Summary\n\nOptical computing for FHE acceleration.\n\n## Update (2026-12-10)\n\nThe company's website now presents photonic computing for AI data paths and no longer mentions homomorphic encryption. The privacy product described above is no longer shown there.",
-"sources": [
-"Website: https://optalysys.com"
-],
-"timeline": [
-{
-"date": "2013",
-"kind": "founded",
-"text": "Founded",
-"source": "https://optalysys.com/resource/optalysys-appoints-former-intel-executive-chris-walker-as-ceo/"
-},
-{
-"date": "2026-01",
-"kind": "funding",
-"text": "Series A of £23M",
-"source": "https://optalysys.com/resource/optalysys-appoints-former-intel-executive-chris-walker-as-ceo/"
-}
 ]
 },
 {
@@ -10117,8 +9932,8 @@
 "hq": "Aarhus, Denmark",
 "hq_country": "Denmark",
 "company_type": "private",
-"description": "MPC products and MPC-based blockchain.",
-"primary_category": "pec",
+"description": "Issues and verifies digital credentials on eIDAS 2.0 (visitor and worker passes, age checks) so people share only the claims a service needs; also offers MPC-based confidential computing.",
+"primary_category": "identity",
 "privacy_relevance": "core",
 "techniques": [
 "MPC"
@@ -10128,9 +9943,10 @@
 "website_verified": true,
 "verified_url": "https://partisia.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nMPC products and MPC-based blockchain.",
+"body": "## Summary\n\nMPC products and MPC-based blockchain.\n\n## Update (2026-12-10)\n\nPartisia's website now presents decentralized identity products (VisitorPass, SitePass, AgeVerify and credential APIs) on eIDAS 2.0, alongside MPC-based confidential computing.",
 "sources": [
-"Website: https://partisia.com"
+"Website: https://partisia.com",
+"https://www.partisia.com/ (home page, decentralized identity products, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -10459,15 +10275,16 @@
 "description": "Privacy-focused web analytics with built-in consent manager (alternative to Google Analytics).",
 "primary_category": "consent",
 "privacy_relevance": "adjacent",
-"status": "Active",
-"status_code": "active",
+"status": "Merged with Cookie Information (2023)",
+"status_code": "merged/pivoted",
 "website_verified": true,
 "verified_url": "https://piwik.pro",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nPrivacy-focused web analytics with built-in consent manager (alternative to Google Analytics).",
+"body": "## Summary\n\nPrivacy-focused web analytics with built-in consent manager (alternative to Google Analytics).\n\n## Update (2026-12-10)\n\nPiwik PRO merged with Cookie Information in October 2023 and is a wholly owned subsidiary of the Danish Cookie Information Group.",
 "sources": [
 "https://techcrunch.com/?p=1464384",
-"https://piwik.pro"
+"https://piwik.pro",
+"https://piwik.pro/about/ (About page, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -10481,6 +10298,12 @@
 "kind": "funding",
 "text": "Funding round, led by Warsaw Equity Group",
 "source": "https://techcrunch.com/?p=1464384"
+},
+{
+"date": "2023-10",
+"kind": "exit",
+"text": "Merged with Cookie Information",
+"source": "https://piwik.pro/about/"
 }
 ]
 },
@@ -12699,14 +12522,16 @@
 "description": "Open-source email aliasing service; part of Proton.",
 "primary_category": "consumer",
 "privacy_relevance": "core",
-"status": "Active",
-"status_code": "active",
+"status": "Acquired by Proton (2022)",
+"status_code": "acquired",
+"acquirer": "Proton",
 "website_verified": true,
 "verified_url": "https://simplelogin.io",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nOpen-source email aliasing service; part of Proton.",
+"body": "## Summary\n\nOpen-source email aliasing service; part of Proton.\n\n## Update (2026-12-10)\n\nSimpleLogin joined Proton in April 2022 and continues to operate from Paris.",
 "sources": [
-"https://simplelogin.io"
+"https://simplelogin.io",
+"https://simplelogin.io/blog/simplelogin-join-proton/ (SimpleLogin announcement, 2022-04-08, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -12714,6 +12539,12 @@
 "kind": "founded",
 "text": "Founded",
 "source": "https://simplelogin.io/blog/simplelogin-join-proton/"
+},
+{
+"date": "2022-04",
+"kind": "exit",
+"text": "Acquired by Proton AG",
+"source": "https://techcrunch.com/2022/04/08/proton-buys-simplelogin/embed/"
 }
 ]
 },
@@ -13096,20 +12927,28 @@
 "description": "End-to-end encrypted notes app; part of Proton.",
 "primary_category": "consumer",
 "privacy_relevance": "core",
-"status": "Active",
-"status_code": "active",
+"status": "Acquired by Proton (2024)",
+"status_code": "acquired",
+"acquirer": "Proton",
 "website_verified": true,
 "verified_url": "https://standardnotes.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nEnd-to-end encrypted notes app; part of Proton.",
+"body": "## Summary\n\nEnd-to-end encrypted notes app; part of Proton.\n\n## Update (2026-12-10)\n\nProton announced on 10 April 2024 that Standard Notes was joining Proton; the app remains open source.",
 "sources": [
-"https://standardnotes.com"
+"https://standardnotes.com",
+"https://proton.me/blog/proton-standard-notes-join-forces (Proton announcement, 2024-04-10, 2026-12-10)"
 ],
 "timeline": [
 {
 "date": "2017",
 "kind": "founded",
 "text": "Founded",
+"source": "https://proton.me/blog/proton-standard-notes-join-forces"
+},
+{
+"date": "2024-04",
+"kind": "exit",
+"text": "Acquired by Proton",
 "source": "https://proton.me/blog/proton-standard-notes-join-forces"
 }
 ]
@@ -13183,9 +13022,10 @@
 "website_verified": true,
 "verified_url": "https://www.startpage.com",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nPrivate search engine that does not track or profile users.",
+"body": "## Summary\n\nPrivate search engine that does not track or profile users.\n\n## Update (2026-12-10)\n\nStartpage is owned by System1, whose filings list it among the websites it owns and operates.",
 "sources": [
-"https://www.startpage.com"
+"https://www.startpage.com",
+"https://www.sec.gov/Archives/edgar/data/1805833/000162828025011690/sst-20241231.htm (System1 10-K for 2024, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -13823,18 +13663,19 @@
 "description": "Data loss prevention. Acquired by Cyera for $162M.",
 "primary_category": "dlp",
 "privacy_relevance": "adjacent",
-"status": "Acquired by Cyera",
+"status": "Acquired by Cyera (2024)",
 "status_code": "acquired",
 "acquirer": "Cyera",
 "website_verified": true,
 "verified_url": "https://www.cyera.com/platform/data-loss-prevention",
 "verification_note": "Verified via acquirer (Cyera).",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nData loss prevention. Acquired by Cyera for $162M.",
+"body": "## Summary\n\nData loss prevention. Acquired by Cyera for $162M.\n\n## Update (2026-12-10)\n\nCyera announced on 17 October 2024 that it had acquired Trail Security for $162 million.",
 "sources": [
 "https://www.scworld.com/brief/trail-security-acquired-by-cyera-for-162m",
 "https://www.securityweek.com/cyera-acquires-data-loss-prevention-firm-trail-security-for-162-million/",
-"https://www.cyera.com/platform/data-loss-prevention"
+"https://www.cyera.com/platform/data-loss-prevention",
+"https://www.cyera.com/press-releases/cyera-acquires-trail-security-for-162m-redefining-ai-powered-data-security-with-comprehensive-data-loss-prevention (Cyera press release, 2024-10-17, 2026-12-10)"
 ],
 "timeline": [
 {
@@ -14173,14 +14014,15 @@
 "techniques": [
 "differential privacy"
 ],
-"status": "Active",
-"status_code": "active",
+"status": "Team joined LinkedIn (2025)",
+"status_code": "unclear",
 "website_verified": true,
 "verified_url": "https://www.tmlt.io",
 "website_checked": "2026-11-23",
-"body": "## Summary\n\nDifferential privacy platform (worked with US Census, IRS).",
+"body": "## Summary\n\nDifferential privacy platform (worked with US Census, IRS).\n\n## Update (2026-12-10)\n\nLinkedIn announced on 31 March 2025 that members of the Tumult Labs team would join LinkedIn.",
 "sources": [
-"https://www.tmlt.io"
+"https://www.tmlt.io",
+"https://news.linkedin.com/2025/linkedin_update_engineering_march2025 (LinkedIn announcement, 2025-03-31, 2026-12-10)"
 ]
 },
 {
@@ -15011,7 +14853,7 @@
 "techniques": [
 "synthetic data"
 ],
-"status": "Acquired by KPMG (2025)",
+"status": "Assets acquired by KPMG (2025)",
 "status_code": "acquired",
 "acquirer": "KPMG",
 "website_verified": true,
@@ -15092,11 +14934,11 @@
 {
 "slug": "zama",
 "name": "Zama",
-"website": "https://www.zama.ai",
+"website": "https://www.zama.org",
 "hq": "Paris, France",
 "hq_country": "France",
 "company_type": "private",
-"description": "Open-source FHE libraries and FHE blockchain protocol.",
+"description": "Confidentiality protocol for public blockchains built on fully homomorphic encryption, with confidential tokens, vaults and swaps; maintains the open-source FHE libraries TFHE-rs and Concrete ML.",
 "primary_category": "pec",
 "privacy_relevance": "core",
 "techniques": [
@@ -15106,11 +14948,12 @@
 "status_code": "active",
 "website_verified": true,
 "verified_url": "https://www.zama.org/",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nOpen-source FHE libraries and FHE blockchain protocol.",
+"website_checked": "2026-12-10",
+"body": "## Summary\n\nOpen-source FHE libraries and FHE blockchain protocol.\n\n## Update (2026-12-10)\n\nZama's website moved to zama.org and now presents the Zama Protocol for confidential onchain finance; its open-source FHE libraries remain maintained on GitHub.",
 "sources": [
 "Website: https://www.zama.ai",
-"https://www.zama.org/"
+"https://www.zama.org/",
+"https://github.com/zama-ai/tfhe-rs (TFHE-rs repository, 2026-12-10)"
 ]
 },
 {
