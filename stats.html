@@ -256,6 +256,8 @@ function renderProducts(){
   bars($("p-kind"), count(list, p => p.kind), {label: k => KIND[k] || k, href: k => plink({kind:k}), total:n});
   bars($("p-tech"), count(list, p => p.techniques.map(t => t.toLowerCase())), {href: k => plink({q:k}), limit:12});
   const all = PROD, cats = count(all, p => p.cat).map(r => r[0]);
+  const share = c => { const t = all.filter(p => p.cat === c); return t.filter(p => p.vendor_type === "startup").length / t.length; };
+  cats.sort((a, b) => share(b) - share(a) || (CATS[a]||a).localeCompare(CATS[b]||b));   // highest startup share first
   $("p-mix").innerHTML = `<div class="bars">${cats.map(c => {
     const t = all.filter(p => p.cat === c), s = t.filter(p => p.vendor_type === "startup").length, pc = Math.round(100*s/t.length);
     return `<a class="row" href="${esc("products/#cat=" + c)}" data-tip="${esc((CATS[c]||c) + ": " + s + " of " + t.length + " from startups")}"><span class="lab">${esc(CATS[c]||c)}</span><span class="track" style="background:var(--track)"><span class="fill" style="width:${pc}%;display:block"></span></span><span class="n">${pc}%</span></a>`;
