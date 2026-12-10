@@ -90,7 +90,7 @@ footer{max-width:1200px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);f
 <body>
 <div class="top">
   <a class="brand" href="./"><img src="favicon.svg" alt="">Privacy Tech Directory</a>
-  <nav><a href="./">Directory</a><a href="products/">Products</a><a class="here" href="stats.html">Statistics</a></nav>
+  <nav><a href="directory.html">Startups</a><a href="products/">Products</a><a class="here" href="stats.html">Statistics</a></nav>
 </div>
 <header>
   <h1>The <span class="mark">numbers</span></h1>
@@ -132,10 +132,9 @@ footer{max-width:1200px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);f
   </div>
   <div class="grid">
     <section class="card"><h2>Kind</h2><p class="note">Stand-alone product, feature inside a bigger product, or open-source library</p><div id="p-kind"></div></section>
-    <section class="card"><h2>Stage</h2><p class="note">As the vendor's pages state it</p><div id="p-stage"></div></section>
+    <section class="card"><h2>Techniques in products</h2><p class="note">A product can use several</p><div id="p-tech"></div></section>
   </div>
   <div class="grid">
-    <section class="card"><h2>Techniques in products</h2><p class="note">A product can use several</p><div id="p-tech"></div></section>
     <section class="card"><h2>Category: startups and large vendors</h2><p class="note">Share of each category's products that come from startups</p><div id="p-mix"></div></section>
   </div>
 </main>
@@ -166,7 +165,7 @@ function link(extra){
   if (F.rel) p.set("rel", F.rel);
   if (F.unv) p.set("unv", "1");
   for (const [k,v] of Object.entries(extra)) if (v) p.set(k, v);
-  return "./#" + p.toString();
+  return "directory.html#" + p.toString();
 }
 function count(list, keyFn){
   const m = new Map();
@@ -237,7 +236,6 @@ function render(){
 // ---------- products ----------
 let PROD = [], PF = {vtype: ""};
 const KIND = {product:"Product", feature:"Feature", "open-source":"Open source"};
-const PSTAGE = {ga:"Available", preview:"Preview", "limited availability":"Limited availability", "closed to new customers":"Closed to new customers", discontinued:"Discontinued", unclear:"Status unclear"};
 function plink(extra){
   const p = new URLSearchParams();
   if (PF.vtype) p.set("vtype", PF.vtype);
@@ -256,7 +254,6 @@ function renderProducts(){
   bars($("p-vendor"), count(list, p => p.vendor), {href: k => plink({vendor:k}), limit:12, total:n});
   bars($("p-cat"), count(list, p => p.cat), {label: k => CATS[k] || k, href: k => plink({cat:k}), limit:18, total:n});
   bars($("p-kind"), count(list, p => p.kind), {label: k => KIND[k] || k, href: k => plink({kind:k}), total:n});
-  bars($("p-stage"), count(list, p => p.stage), {label: k => PSTAGE[k] || k, total:n});
   bars($("p-tech"), count(list, p => p.techniques.map(t => t.toLowerCase())), {href: k => plink({q:k}), limit:12});
   const all = PROD, cats = count(all, p => p.cat).map(r => r[0]);
   $("p-mix").innerHTML = `<div class="bars">${cats.map(c => {

@@ -3,17 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// Old links into the directory (#c=slug, #q=..., #cat=...) lived on this page until 2026-12-10: forward them.
+if (/(^#|&)(c|q|cat|country|isr|status|rel|basis|sort|unv)=/.test(location.hash)) location.replace("directory.html" + location.hash);
+</script>
 <title>Privacy Tech Directory: who does privacy? Startups, companies and products worldwide</title>
-<meta name="description" content="A searchable directory of who does privacy: privacy tech startups, companies and products worldwide, covering consent management, data discovery, de-identification, synthetic data, privacy-enhancing computation, AI privacy, consumer privacy and more, each with status, headquarters and sources.">
+<meta name="description" content="Who does privacy: a directory of privacy tech startups, companies and products worldwide, covering consent management, data discovery, de-identification, synthetic data, privacy-enhancing computation, AI privacy, consumer privacy and more, each with sources.">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-companies/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Privacy Tech Directory: who does privacy?">
-<meta property="og:description" content="A searchable directory of the startups, companies and products that do privacy, compiled by the CIP Lab, Tel Aviv University.">
+<meta property="og:description" content="The startups, companies and products that do privacy, compiled by the CIP Lab, Tel Aviv University.">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-companies/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-companies/apple-touch-icon.png">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Privacy Tech Directory","url":"https://eranto.github.io/privacy-tech-companies/","description":"A searchable directory of the startups, companies and products that do privacy.","publisher":{"@type":"Organization","name":"CIP Lab, Tel Aviv University","url":"https://cip.sites.tau.ac.il/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Privacy Tech Directory","url":"https://eranto.github.io/privacy-tech-companies/","description":"A directory of the startups, companies and products that do privacy.","publisher":{"@type":"Organization","name":"CIP Lab, Tel Aviv University","url":"https://cip.sites.tau.ac.il/"}}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <!-- Bunny Fonts: GDPR-friendly Google Fonts mirror (no visitor tracking) -->
@@ -22,137 +26,77 @@
 <style>
 :root{
   --bg:#fffdf7; --panel:#ffffff; --ink:#141414; --muted:#5f5d57; --line:#141414; --soft-line:#e6e2d8;
-  --hi:#ffe14d; --red:#ff5a4e; --lav:#e3dcff; --chip:#f3f0e8;
+  --hi:#ffe14d; --red:#ff5a4e; --chip:#f3f0e8;
   --f-comply:#ffe48a; --f-datasec:#c4e4ff; --f-pets:#ddd4ff; --f-ai:#c3f1d7; --f-people:#ffcdbf; --f-other:#ebe8e1;
   --ok:#1f7a3a; --warn:#a15c00; --bad:#b3261e;
   --head:"Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
   --body:"Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark){
-  :root{ --bg:#131312; --panel:#1b1b1a; --ink:#f4f2ec; --muted:#a9a69d; --line:#f4f2ec; --soft-line:#34332f;
-    --chip:#262523; --lav:#3a3360; --ok:#7fd49a; --warn:#f0b45a; --bad:#ff8a80; }
+  :root{ --bg:#131312; --panel:#1b1b1a; --ink:#f4f2ec; --muted:#a9a69d; --line:#f4f2ec; --soft-line:#34332f; --chip:#262523;
+    --ok:#7fd49a; --warn:#f0b45a; --bad:#ff8a80; }
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--body)}
 a{color:inherit}
 h1,h2,h3{font-family:var(--head)}
 
-/* ---------- top bar ---------- */
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
-  max-width:1280px;margin:0 auto;padding:18px 16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1280px;margin:0 auto;padding:18px 16px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--head);font-weight:800;font-size:20px;letter-spacing:-.02em}
 .brand img{width:32px;height:32px}
-.nav{display:flex;align-items:center;gap:18px;font-weight:600;font-size:15px}
+.nav{display:flex;align-items:center;gap:18px;font-weight:600;font-size:15px;flex-wrap:wrap}
 .nav a{text-decoration:none}
 .nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .pill-btn{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:var(--bg)!important;border-radius:999px;
   padding:9px 16px;text-decoration:none!important;font-weight:600;border:2px solid var(--ink)}
 .pill-btn:hover{background:var(--hi);color:#141414!important}
 
-/* ---------- hero ---------- */
 .hero{position:relative;max-width:1280px;margin:0 auto;padding:36px 16px 28px;overflow:hidden}
 .hero h1{font-size:clamp(38px,7vw,76px);line-height:.98;letter-spacing:-.035em;font-weight:800;margin:0;max-width:880px}
 .mark{background:linear-gradient(transparent 58%, var(--hi) 58%, var(--hi) 92%, transparent 92%);padding:0 .08em;color:inherit}
-.hero p{font-size:clamp(16px,2vw,19px);max-width:640px;color:var(--muted);margin:18px 0 0}
+.hero p{font-size:clamp(16px,2vw,19px);max-width:660px;color:var(--muted);margin:18px 0 0}
 .doodle{position:absolute;pointer-events:none}
 .d-star{right:2%;bottom:6px;width:90px}
 @media (max-width:760px){.d-star{display:none}}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.stat{border:2px solid var(--line);border-radius:14px;padding:8px 14px;background:var(--panel)}
+.stat{border:2px solid var(--line);border-radius:14px;padding:8px 14px;background:var(--panel);text-decoration:none}
 .stat b{font-family:var(--head);font-size:26px;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.1}
 .stat span{font-size:13px;color:var(--muted)}
-.stat a{text-decoration:none}
+a.stat:hover{background:var(--hi);color:#141414}
+a.stat:hover span{color:#141414}
 
-/* ---------- category tabs ---------- */
-.cats{max-width:1280px;margin:0 auto;padding:6px 16px 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin}
-.cat{flex:0 0 auto;border:2px solid var(--line);border-radius:999px;padding:6px 12px;font:600 13px var(--body);
-  cursor:pointer;color:#141414;white-space:nowrap}
-.cat .n{opacity:.6;margin-left:6px;font-weight:500}
-.cat.all{background:var(--panel);color:var(--ink)}
-.cat[aria-pressed="true"]{background:var(--ink)!important;color:var(--bg)!important}
-
-/* ---------- controls ---------- */
-.controls{position:sticky;top:0;z-index:5;background:var(--bg);border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
-.controls .in{max-width:1280px;margin:0 auto;padding:10px 16px;display:grid;gap:8px;grid-template-columns:2.2fr repeat(4,1fr)}
-.controls input,.controls select{width:100%;min-width:0;padding:9px 12px;border:2px solid var(--line);border-radius:999px;
-  background:var(--panel);color:var(--ink);font:500 14px var(--body)}
-.controls input{padding-left:38px;background:var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2.5'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='m20 20-5-5'/%3E%3C/svg%3E") 13px 50%/16px no-repeat}
-@media (max-width:960px){.controls .in{grid-template-columns:1fr 1fr}.controls .q{grid-column:1/-1}}
-.meta{max-width:1280px;margin:0 auto;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--muted);flex-wrap:wrap}
-.meta-r{display:flex;gap:16px;align-items:center}
-.unv{display:inline-flex;align-items:center;gap:6px;font-weight:500;color:var(--ink);cursor:pointer}
-.unv input{width:16px;height:16px;accent-color:#141414}
-.meta button{font:600 14px var(--body);background:none;border:none;color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:0}
-
-/* ---------- tile grid ---------- */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));border-top:2px solid var(--line);border-left:2px solid var(--line)}
-.wrap{max-width:1280px;margin:0 auto;padding:0 16px 56px}
-.tile{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;background:var(--panel);
-  border-right:2px solid var(--line);border-bottom:2px solid var(--line);min-width:0}
-.tile:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
-.art{position:relative;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;border-bottom:2px solid var(--line);overflow:hidden;transition:filter .15s}
-.tile:hover .art{filter:saturate(1.4) brightness(.97)}
-.mono{font-family:var(--head);font-weight:800;font-size:54px;letter-spacing:-.04em;color:#141414;opacity:.88;transition:transform .2s}
-.tile:hover .mono{transform:rotate(-4deg) scale(1.06)}
-.logo{position:absolute;left:12px;top:12px;width:34px;height:34px;border-radius:9px;background:#fff;border:2px solid #141414;
+/* ---------- side by side ---------- */
+.pair{max-width:1280px;margin:0 auto;padding:8px 16px 40px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:900px){.pair{grid-template-columns:1fr}}
+.pair>section{min-width:0}
+.col-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:2px solid var(--line);padding-bottom:8px;margin-bottom:14px}
+.col-head h2{margin:0;font-size:30px;letter-spacing:-.03em;font-weight:800}
+.col-head a{font-weight:600;font-size:14px;text-decoration-thickness:2px;text-underline-offset:3px;white-space:nowrap}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{display:grid;grid-template-columns:76px 1fr;border:2px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);
+  text-decoration:none;min-height:112px;transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card:hover .art{filter:saturate(1.4) brightness(.97)}
+.card:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.art{position:relative;display:flex;align-items:center;justify-content:center;border-right:2px solid var(--line)}
+.mono{font-family:var(--head);font-weight:800;font-size:28px;letter-spacing:-.04em;color:#141414;opacity:.88}
+.logo{position:absolute;left:8px;top:8px;width:24px;height:24px;border-radius:7px;background:#fff;border:2px solid #141414;
   display:flex;align-items:center;justify-content:center;overflow:hidden}
-.logo img{width:22px;height:22px}
-.sticker{position:absolute;right:10px;bottom:10px;background:#141414;color:var(--hi);font:700 11px var(--body);
-  letter-spacing:.02em;padding:4px 9px;border-radius:999px;transform:rotate(-3deg)}
-.tbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-.where{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
-.tile h3{margin:0;font-size:21px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
-.tile p{margin:2px 0 0;font-size:13.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
-.p{font:600 12px var(--body);padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--ink);display:inline-flex;align-items:center;gap:5px}
-.p .dot{width:7px;height:7px;border-radius:50%;background:currentColor}
-.p.st-active{color:var(--ok)} .p.st-acquired,.p.st-pending,.p.st-ipo{color:#4b3fb5} .p.st-shut{color:var(--bad)}
-.p.st-unclear,.p.st-merged{color:var(--warn)}
-@media (prefers-color-scheme: dark){ .p.st-acquired,.p.st-pending,.p.st-ipo{color:#b4abff} }
+.logo img{width:15px;height:15px}
+.cbody{padding:11px 14px 12px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.where{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card h3{margin:0;font-size:19px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
+.card p{margin:2px 0 0;font-size:13.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.p{font:600 12px var(--body);padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--ink)}
 .p.cat-p{color:#141414}
-.empty{grid-column:1/-1;padding:60px 16px;text-align:center;font-family:var(--head);font-size:22px;border-right:2px solid var(--line);border-bottom:2px solid var(--line)}
-
-/* ---------- detail dialog ---------- */
-dialog{border:2px solid var(--line);border-radius:20px;padding:0;max-width:780px;width:calc(100% - 24px);background:var(--panel);color:var(--ink);overflow:hidden}
-dialog::backdrop{background:rgba(20,20,20,.55)}
-.dlg{max-height:88vh;overflow:auto}
-.dhead{position:relative;padding:26px 24px 20px;border-bottom:2px solid var(--line);color:#141414}
-.dhead .mono{position:absolute;right:22px;top:6px;font-size:96px;opacity:.25}
-.dhead h2{margin:0;font-size:clamp(28px,5vw,40px);letter-spacing:-.03em;line-height:1.05;font-weight:800;position:relative}
-.dhead .where{color:#141414;opacity:.7;margin-bottom:6px;position:relative}
-.dhead .pills{padding-top:12px;position:relative}
-.close{position:absolute;right:14px;top:12px;z-index:2;width:36px;height:36px;border-radius:50%;border:2px solid #141414;background:#fff;
-  font-size:20px;line-height:1;cursor:pointer;color:#141414}
-.dcontent{padding:18px 24px 22px}
-.notice{background:#141414;color:var(--hi);padding:10px 14px;border-radius:12px;font-size:13.5px;margin:0 0 14px;font-weight:500}
-.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0 0 6px;font-size:14px}
-.facts dt{color:var(--muted);font-weight:500}
-.facts dd{margin:0;overflow-wrap:anywhere}
-.facts a{text-decoration-thickness:2px;text-underline-offset:3px}
-.body h3,.dcontent h3{font-size:18px;margin:20px 0 6px;letter-spacing:-.01em}
-.body p{margin:6px 0}
-.src{font-size:13px;padding-left:18px;overflow-wrap:anywhere;color:var(--muted)}
-.actions{margin-top:20px;padding-top:12px;border-top:1px solid var(--soft-line);font-size:13px;color:var(--muted)}
-.fix-link{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
-.fix-link:hover{color:var(--ink)}
-.hint{color:var(--muted);font-size:12px}
-
-.fullpage{display:inline-flex;align-items:center;gap:6px;margin-top:14px;position:relative;background:#141414;color:var(--hi)!important;
-  border-radius:999px;padding:7px 14px;font:600 13.5px var(--body);text-decoration:none}
-.fullpage:hover{background:#fff;color:#141414!important}
-.more-link{margin-top:16px;font-size:14px}
-.more-link a{font-weight:600;text-decoration-thickness:2px;text-underline-offset:3px}
-
-/* ---------- browse links (filled by build_pages.py) ---------- */
-.browse{max-width:1280px;margin:0 auto;padding:0 16px 48px}
-.browse h2{font-size:22px;letter-spacing:-.02em;margin:24px 0 10px}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.links a{display:inline-block;border:2px solid var(--line);border-radius:999px;padding:5px 12px;font:600 13px var(--body);text-decoration:none;color:#141414;background:var(--f-other)}
-.links a:hover{filter:saturate(1.4) brightness(.97)}
-.links .n{opacity:.6;margin-left:6px;font-weight:500}
+.shuffle-row{max-width:1280px;margin:0 auto;padding:0 16px 8px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.shuffle{font:600 14px var(--body);background:var(--panel);color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:7px 16px;cursor:pointer}
+.shuffle:hover{background:var(--hi);color:#141414}
+.loading{padding:30px 0;color:var(--muted)}
 
 footer{border-top:2px solid var(--line);background:var(--panel)}
-footer .in{max-width:1280px;margin:0 auto;padding:22px 16px 36px;color:var(--muted);font-size:13.5px;display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+footer .in{max-width:1280px;margin:0 auto;padding:22px 16px 36px;color:var(--muted);font-size:13.5px}
 footer b{color:var(--ink);font-family:var(--head)}
 </style>
 </head>
@@ -160,10 +104,10 @@ footer b{color:var(--ink);font-family:var(--head)}
 <div class="top">
   <a class="brand" href="./"><img src="favicon.svg" alt="">Privacy Tech Directory</a>
   <nav class="nav">
-    <a href="./">Directory</a>
+    <a href="directory.html">Startups</a>
     <a href="products/">Products</a>
     <a href="stats.html">Statistics</a>
-    <a class="pill-btn" id="suggest" href="https://github.com/eranto/privacy-tech-companies/issues/new/choose" target="_blank" rel="noopener">+ Suggest a product or startup</a>
+    <a class="pill-btn" href="https://github.com/eranto/privacy-tech-companies/issues/new/choose" target="_blank" rel="noopener">+ Suggest a product or startup</a>
   </nav>
 </div>
 
@@ -172,39 +116,27 @@ footer b{color:var(--ink);font-family:var(--head)}
     <g stroke="var(--hi)" stroke-width="9" stroke-linecap="round"><path d="M50 8v84"/><path d="M14 28l72 44"/><path d="M14 72l72-44"/></g>
   </svg>
   <h1>Who does <span class="mark">privacy</span>?</h1>
-  <p>A living directory of the startups, companies and <a href="products/">products</a> that do privacy: compliance tools, encrypted computation, synthetic data, consumer apps and more. <span id="gen"></span></p>
+  <p>A living directory of the startups, companies and products that do privacy: compliance tools, encrypted computation, synthetic data, consumer apps and more. Below, a different handful each visit.</p>
   <div class="stats" id="stats"></div>
 </section>
 
-<div class="cats" id="chips" role="toolbar" aria-label="Categories"></div>
+<div class="shuffle-row"><button class="shuffle" id="shuffle" type="button">↻ Show me others</button></div>
 
-<div class="controls" role="search"><div class="in">
-  <input class="q" id="q" type="search" placeholder="Search startups, techniques, places…" aria-label="Search">
-  <select id="f-isr" aria-label="Country"><option value="">All countries</option></select>
-  <select id="f-status" aria-label="Status"><option value="">Any status</option></select>
-  <select id="f-rel" aria-label="Relevance">
-    <option value="">Core + adjacent</option><option value="core">Core privacy</option><option value="adjacent">Adjacent</option>
-  </select>
-  <select id="sort" aria-label="Sort">
-    <option value="name">Sort: A–Z</option><option value="cat">Sort: category</option>
-    <option value="status">Sort: status</option>
-  </select>
-</div></div>
-<div class="meta"><span id="count"></span><span class="meta-r"><label class="unv"><input type="checkbox" id="f-unv"> Show unverified <span id="unv-n"></span></label><button id="reset" type="button">Clear filters</button></span></div>
-<div class="wrap"><div class="grid" id="grid"></div></div>
+<div class="pair">
+  <section aria-labelledby="h-s">
+    <div class="col-head"><h2 id="h-s">Startups</h2><a href="directory.html" id="all-s">All startups →</a></div>
+    <div class="list" id="list-s"><div class="loading">Loading…</div></div>
+  </section>
+  <section aria-labelledby="h-p">
+    <div class="col-head"><h2 id="h-p">Products</h2><a href="products/" id="all-p">All products →</a></div>
+    <div class="list" id="list-p"><div class="loading">Loading…</div></div>
+  </section>
+</div>
 
-<!-- BROWSE:START (generated by build_pages.py) -->
-<section class="browse"><h2>Browse by category</h2><ul class="links"><li><a href="categories/consent-management/" style="background:var(--f-comply)">Consent management<span class="n">77</span></a></li><li><a href="categories/privacy-enhancing-computation/" style="background:var(--f-pets)">Privacy-enhancing computation<span class="n">55</span></a></li><li><a href="categories/consumer-privacy/" style="background:var(--f-people)">Consumer privacy<span class="n">54</span></a></li><li><a href="categories/privacy-program-and-compliance/" style="background:var(--f-comply)">Privacy program &amp; compliance<span class="n">38</span></a></li><li><a href="categories/privacy-preserving-identity/" style="background:var(--f-people)">Privacy-preserving identity<span class="n">38</span></a></li><li><a href="categories/de-identification-and-vaults/" style="background:var(--f-datasec)">De-identification &amp; vaults<span class="n">33</span></a></li><li><a href="categories/ai-llm-privacy/" style="background:var(--f-ai)">AI / LLM privacy<span class="n">30</span></a></li><li><a href="categories/privacy-blockchains-zk/" style="background:var(--f-pets)">Privacy blockchains / ZK<span class="n">27</span></a></li><li><a href="categories/dlp-data-security/" style="background:var(--f-datasec)">DLP / data security<span class="n">23</span></a></li><li><a href="categories/data-discovery-dspm/" style="background:var(--f-datasec)">Data discovery / DSPM<span class="n">22</span></a></li><li><a href="categories/synthetic-data/" style="background:var(--f-pets)">Synthetic data<span class="n">17</span></a></li><li><a href="categories/privacy-engineering/" style="background:var(--f-ai)">Privacy engineering<span class="n">16</span></a></li><li><a href="categories/access-governance-and-masking/" style="background:var(--f-datasec)">Access governance &amp; masking<span class="n">15</span></a></li><li><a href="categories/health-data-sharing/" style="background:var(--f-people)">Health data sharing<span class="n">11</span></a></li><li><a href="categories/clean-rooms-and-collaboration/" style="background:var(--f-pets)">Clean rooms &amp; collaboration<span class="n">7</span></a></li><li><a href="categories/data-subject-rights-and-mapping/" style="background:var(--f-comply)">Data subject rights &amp; mapping<span class="n">6</span></a></li><li><a href="categories/services-consulting/" style="background:var(--f-comply)">Services / consulting<span class="n">5</span></a></li><li><a href="categories/other-adjacent/" style="background:var(--f-other)">Other / adjacent<span class="n">3</span></a></li></ul><h2>Browse by country</h2><ul class="links"><li><a href="countries/usa/">USA<span class="n">173</span></a></li><li><a href="countries/israel/">Israel<span class="n">58</span></a></li><li><a href="countries/uk/">UK<span class="n">28</span></a></li><li><a href="countries/france/">France<span class="n">21</span></a></li><li><a href="countries/germany/">Germany<span class="n">20</span></a></li><li><a href="countries/switzerland/">Switzerland<span class="n">17</span></a></li><li><a href="countries/india/">India<span class="n">12</span></a></li><li><a href="countries/netherlands/">Netherlands<span class="n">10</span></a></li><li><a href="countries/canada/">Canada<span class="n">9</span></a></li><li><a href="countries/spain/">Spain<span class="n">9</span></a></li><li><a href="countries/australia/">Australia<span class="n">8</span></a></li><li><a href="countries/austria/">Austria<span class="n">7</span></a></li><li><a href="countries/denmark/">Denmark<span class="n">7</span></a></li><li><a href="countries/sweden/">Sweden<span class="n">7</span></a></li><li><a href="countries/singapore/">Singapore<span class="n">6</span></a></li><li><a href="countries/estonia/">Estonia<span class="n">5</span></a></li><li><a href="countries/ireland/">Ireland<span class="n">5</span></a></li><li><a href="countries/italy/">Italy<span class="n">5</span></a></li><li><a href="countries/belgium/">Belgium<span class="n">4</span></a></li><li><a href="countries/japan/">Japan<span class="n">4</span></a></li><li><a href="countries/thailand/">Thailand<span class="n">4</span></a></li><li><a href="countries/brazil/">Brazil<span class="n">3</span></a></li><li><a href="countries/china/">China<span class="n">3</span></a></li><li><a href="countries/new-zealand/">New Zealand<span class="n">3</span></a></li><li><a href="countries/portugal/">Portugal<span class="n">3</span></a></li><li><a href="countries/south-africa/">South Africa<span class="n">3</span></a></li><li><a href="countries/south-korea/">South Korea<span class="n">3</span></a></li><li><a href="countries/argentina/">Argentina<span class="n">2</span></a></li><li><a href="countries/bulgaria/">Bulgaria<span class="n">2</span></a></li><li><a href="countries/cayman-islands/">Cayman Islands<span class="n">2</span></a></li><li><a href="countries/chile/">Chile<span class="n">2</span></a></li><li><a href="countries/finland/">Finland<span class="n">2</span></a></li><li><a href="countries/hong-kong/">Hong Kong<span class="n">2</span></a></li><li><a href="countries/saudi-arabia/">Saudi Arabia<span class="n">2</span></a></li></ul></section>
-<!-- BROWSE:END -->
-
-<footer><div class="in">
-  <div><b>About.</b> Compiled by the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a>, Tel Aviv University. Statuses change: check the listed sources before citing.</div>
-  <div><span class="p" style="background:#141414;color:var(--hi)">✱ unverified</span> startups are ones for which we could not find a website matching the description. They are hidden unless you tick “Show unverified”.</div>
-</div></footer>
-
-<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+<footer><div class="in"><b>About.</b> Compiled by the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a>, Tel Aviv University. Statuses change: check the listed sources before citing.</div></footer>
 
 <script>
+// Category labels and families: same keys as CATS/FAMILY in directory.html.
 const CATS = {
   program_mgmt:"Privacy program & compliance", consent:"Consent management",
   discovery_dspm:"Data discovery / DSPM", access_governance:"Access governance & masking",
@@ -222,216 +154,102 @@ const FAMILY = {
   ai_privacy:"ai", privacy_eng:"ai",
   consumer:"people", identity:"people", health_data:"people", other:"other"
 };
-const fam = k => `var(--f-${FAMILY[k] || "other"})`;
-const STATUS = {active:"Active", acquired:"Acquired", pending:"Pending acquisition", ipo:"IPO",
-  "merged/pivoted":"Merged / pivoted", "shut down":"Shut down", unclear:"Unclear"};
-const REPO = "https://github.com/eranto/privacy-tech-companies/issues/new";
-const issueUrl = (template, params) => REPO + "?" + new URLSearchParams({template, ...params}).toString();
-const country = c => c.hq_country || "Unknown";
-const inCountry = c => !state.isr || country(c) === state.isr;
+const KIND = {product:"Product", feature:"Feature", "open-source":"Open source"};
+const N_EACH = 6;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
-let ALL = [], state = {q:"", cat:"", isr:"", status:"", rel:"", unv:"", sort:"name"};
-const shown = c => c.website_verified || state.unv;
-
+const fam = k => `var(--f-${FAMILY[k] || "other"})`;
 function initials(name){
   const w = name.replace(/\(.*?\)/g, "").replace(/[^A-Za-z0-9 .]/g, " ").split(/[\s.]+/).filter(Boolean);
   return (w.length > 1 ? w[0][0] + w[1][0] : (w[0] || "?").slice(0, 2)).toUpperCase();
 }
 function domain(url){ try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } }
-function logo(c){
-  const d = domain(c.website || "");
-  // DuckDuckGo icon service: no cookies; hidden on error
+function logo(url){
+  const d = domain(url || "");
   return d ? `<span class="logo"><img loading="lazy" alt="" src="https://icons.duckduckgo.com/ip3/${esc(d)}.ico" onerror="this.parentNode.remove()"></span>` : "";
 }
-function md(text){
-  return esc(text).split(/\n{2,}/).map(block => {
-    let b = block.trim();
-    if (!b) return "";
-    const h = b.match(/^(#{1,3})\s+(.*)$/);
-    if (h) return h[1].length === 1 ? "" : `<h3>${h[2]}</h3>`;
-    b = b.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-         .replace(/(https?:\/\/[^\s<)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')
-         .replace(/\n/g, "<br>");
-    return `<p>${b}</p>`;
+const clip = (s, n) => { s = String(s || "").replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s; };
+
+// ---------- how "interesting" an entry is: a weight for random picking, never a ranking shown to readers ----------
+// Favoured: privacy-enhancing technology and AI privacy, named techniques, a full description, disclosed funding and
+// investors, startups that also have products listed, open-source products. Common categories (consent banners,
+// consulting, access rules) still appear, less often.
+const FAMW = {pets:2, ai:1.6, people:1.2, datasec:1, comply:.7, other:.6};
+function startupWeight(c, nprod){
+  let w = FAMW[FAMILY[c.primary_category] || "other"];
+  w += Math.min((c.techniques || []).length, 3) * .4;
+  if ((c.description || "").length > 70) w += .4;
+  const f = +c.total_funding_usd || 0;
+  if (f > 0) w += Math.min(Math.max(Math.log10(f) - 5.5, 0), 3) * .5;
+  if ((c.key_investors || []).length) w += .3;
+  w += Math.min(nprod, 4) * .3;
+  if (c.status_code === "acquired" || c.status_code === "ipo") w += .3;
+  if (c.privacy_relevance === "adjacent") w *= .6;
+  return w;
+}
+function productWeight(p){
+  let w = FAMW[FAMILY[p.cat] || "other"];
+  w += Math.min((p.techniques || []).length, 3) * .4;
+  if (p.kind === "open-source") w += .8;
+  if ((p.desc || "").length > 90) w += .3;
+  if (p.stage === "discontinued" || p.stage === "closed to new customers") w *= .2;
+  return w;
+}
+// Weighted random sample without replacement (Efraimidis-Spirakis), at most `perCat` per category
+// and at most `perGroup` per group (vendor), so one large vendor or category cannot fill the column.
+function pick(items, weight, catOf, groupOf, n, perCat, perGroup){
+  const keyed = items.map(x => [Math.pow(Math.random(), 1 / Math.max(weight(x), .05)), x]).sort((a, b) => b[0] - a[0]);
+  const out = [], cats = {}, groups = {};
+  for (const [, x] of keyed){
+    const c = catOf(x), g = groupOf(x);
+    if ((cats[c] || 0) >= perCat || (groups[g] || 0) >= perGroup) continue;
+    cats[c] = (cats[c] || 0) + 1; groups[g] = (groups[g] || 0) + 1; out.push(x);
+    if (out.length === n) break;
+  }
+  return out;
+}
+
+let S = [], P = [], BYSLUG = {}, NPROD = {};
+function card(href, cat, mono, logoUrl, where, name, desc){
+  return `<a class="card" href="${esc(href)}">
+    <span class="art" style="background:${fam(cat)}">${logo(logoUrl)}<span class="mono">${esc(mono)}</span></span>
+    <span class="cbody"><span class="where">${esc(where)}</span><h3>${esc(name)}</h3>${desc ? `<p>${esc(clip(desc, 170))}</p>` : ""}
+    <span class="pills"><span class="p cat-p" style="background:${fam(cat)}">${esc(CATS[cat] || cat)}</span></span></span></a>`;
+}
+function render(){
+  const s = pick(S, c => startupWeight(c, NPROD[c.slug] || 0), c => c.primary_category, c => c.slug, N_EACH, 1, 1);
+  const p = pick(P, productWeight, x => x.cat, x => x.vendor, N_EACH, 2, 1);
+  $("list-s").innerHTML = s.map(c => card(`startups/${c.slug}/`, c.primary_category, initials(c.name), c.website,
+    [c.hq_country, c.founded_year && "Founded " + c.founded_year].filter(Boolean).join(" · ") || "Startup", c.name, c.description)).join("");
+  $("list-p").innerHTML = p.map(x => {
+    const v = x.vendor_slug && BYSLUG[x.vendor_slug];
+    return card(`products/${x.slug}/`, x.cat, initials(x.name), v ? v.website : "", `${x.vendor} · ${KIND[x.kind] || x.kind}`, x.name, x.desc);
   }).join("");
 }
-function srcItem(s){
-  const m = s.match(/(https?:\/\/\S+)/);
-  if (!m) return `<li>${esc(s)}</li>`;
-  const url = m[1], [pre, post] = s.split(url).map(x => x.trim());
-  return `<li>${esc(pre)} <a href="${esc(url)}" target="_blank" rel="noopener">${esc(url)}</a> ${esc(post)}</li>`;
-}
-function statusPill(c){
-  const k = c.status_code || "unclear";
-  const cls = k === "shut down" ? "st-shut" : "st-" + k.split("/")[0];
-  return `<span class="p ${cls}"><span class="dot"></span>${esc(STATUS[k] || k)}</span>`;
-}
-const catPill = c => `<span class="p cat-p" style="background:${fam(c.primary_category)}">${esc(CATS[c.primary_category] || c.primary_category)}</span>`;
-function hay(c){
-  return [c.name, c.description, c.hq, (c.techniques||[]).join(" "), CATS[c.primary_category],
-          c.status, c.acquirer, c.body, (c.former_names||[]).join?.(" ")].join(" ").toLowerCase();
-}
 
-function filtered(){
-  const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const out = ALL.filter(c =>
-    (!state.cat || c.primary_category === state.cat) && inCountry(c) &&
-    (!state.status || c.status_code === state.status) &&
-    (!state.rel || c.privacy_relevance === state.rel) &&
-    shown(c) &&
-    terms.every(t => c._hay.includes(t)));
-  const by = {
-    name: (a,b) => a.name.localeCompare(b.name),
-    cat: (a,b) => (CATS[a.primary_category]||"").localeCompare(CATS[b.primary_category]||"") || a.name.localeCompare(b.name),
-    status: (a,b) => (a.status_code||"").localeCompare(b.status_code||"") || a.name.localeCompare(b.name)
-  }[state.sort] || ((a,b) => a.name.localeCompare(b.name));
-  return out.sort(by);
-}
-
-function renderChips(){
-  const base = ALL.filter(c => shown(c) && inCountry(c) && (!state.status || c.status_code === state.status) && (!state.rel || c.privacy_relevance === state.rel));
-  const counts = {};
-  base.forEach(c => counts[c.primary_category] = (counts[c.primary_category]||0) + 1);
-  $("chips").innerHTML = `<button class="cat all" type="button" data-cat="" aria-pressed="${!state.cat}">All<span class="n">${base.length}</span></button>` +
-    Object.keys(CATS).filter(k => counts[k]).sort((a,b) => counts[b] - counts[a]).map(k =>
-      `<button class="cat" type="button" data-cat="${k}" style="background:${fam(k)}" aria-pressed="${state.cat===k}">${esc(CATS[k])}<span class="n">${counts[k]}</span></button>`
-    ).join("");
-}
-
-function render(){
-  const list = filtered();
-  renderChips();
-  const nv = ALL.filter(c => c.website_verified).length;
-  $("count").textContent = `Showing ${list.length} of ${state.unv ? ALL.length : nv} startups`;
-  $("unv-n").textContent = `(${ALL.length - nv})`;
-  $("grid").innerHTML = list.length ? list.map(c => `
-    <a class="tile" href="startups/${esc(c.slug)}/" data-slug="${esc(c.slug)}">
-      <div class="art" style="background:${fam(c.primary_category)}">
-        ${logo(c)}<span class="mono">${esc(initials(c.name))}</span>
-        ${c.website_verified ? "" : '<span class="sticker">✱ unverified</span>'}
-      </div>
-      <div class="tbody">
-        <div class="where">${esc(country(c))}${c.hq && c.hq !== country(c) ? " · " + esc(c.hq.split(/[,/(]/)[0].trim()) : ""}</div>
-        <h3>${esc(c.name)}</h3>
-        <p>${esc(c.description)}</p>
-        <div class="pills">${statusPill(c)}${catPill(c)}</div>
-      </div>
-    </a>`).join("") : `<div class="empty">Nothing here yet. Try fewer filters, or <a href="${esc(issueUrl("new-company.yml", {title:"[New startup] "}))}" target="_blank" rel="noopener">suggest a startup</a>.</div>`;
-  writeHash();
-}
-
-function renderStats(){
-  const V = ALL.filter(c => c.website_verified);
-  const acq = V.filter(c => c.status_code === "acquired").length;
-  const items = [
-    [V.length, "startups", "./"],
-    [new Set(V.map(country).filter(k => k !== "Unknown" && k !== "Global")).size, "countries", "stats.html"],
-    [new Set(V.map(c => c.primary_category)).size, "categories", "stats.html"],
-    [acq, "acquired so far", "#status=acquired"]
-  ];
-  $("stats").innerHTML = items.map(([v, l, h]) => `<div class="stat"><a href="${h}"><b>${v}</b><span>${l}</span></a></div>`).join("");
-}
-
-const pageUrl = c => `startups/${encodeURIComponent(c.slug)}/`;
-function openCompany(slug){
-  const c = ALL.find(x => x.slug === slug);
-  if (!c) return;
-  const row = (k, v) => v && (!Array.isArray(v) || v.length) ? `<dt>${k}</dt><dd>${Array.isArray(v) ? esc(v.join(", ")) : v}</dd>` : "";
-  $("dlgBody").innerHTML = `
-    <div class="dhead" style="background:${fam(c.primary_category)}">
-      <button class="close" type="button" aria-label="Close">×</button>
-      <span class="mono">${esc(initials(c.name))}</span>
-      <div class="where">${esc(c.hq || country(c))}</div>
-      <h2>${esc(c.name)}</h2>
-      <div class="pills">${statusPill(c)}<span class="p" style="background:#fff;color:#141414">${esc(CATS[c.primary_category]||"")}</span>
-        ${c.privacy_relevance === "adjacent" ? '<span class="p" style="background:#fff;color:#141414">adjacent to privacy</span>' : ""}</div>
-      <a class="fullpage" href="${pageUrl(c)}">Full page →</a>
-    </div>
-    <div class="dcontent">
-      ${c.website_verified ? "" : `<div class="notice">✱ Unverified: we could not find a website that matches this description.${c.verification_note ? " " + esc(c.verification_note) : ""}</div>`}
-      <dl class="facts">
-        ${row("Formerly", c.former_names)}
-        ${row("Website", c.website ? `<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.website)}</a>` : "")}
-        ${row("Status", esc(c.status))}
-        ${row("Acquirer", esc(c.acquirer))}
-        ${row("Techniques", c.techniques)}
-        ${row("Type", esc(c.company_type))}
-        ${row("Founded", esc(c.founded_year))}
-        ${row("Funding (USD)", esc(typeof c.total_funding_usd === "number" ? "$" + c.total_funding_usd.toLocaleString("en-US") : c.total_funding_usd))}
-        ${row("Investors", c.key_investors)}
-        ${c.website_verified && c.verified_url && c.verified_url !== c.website ? row("Confirmed via", `<a href="${esc(c.verified_url)}" target="_blank" rel="noopener">${esc(domain(c.verified_url) || c.verified_url)}</a>`) : ""}
-        ${c.website_verified && c.verification_note ? row("Note", esc(c.verification_note)) : ""}
-        ${row("Website checked", esc(c.website_checked))}
-      </dl>
-      <div class="body">${md(c.body)}</div>
-      ${c.sources?.length ? `<h3>Sources</h3><ul class="src">${c.sources.map(srcItem).join("")}</ul>` : ""}
-      <p class="more-link"><a href="${pageUrl(c)}">${c.timeline?.length ? "Timeline, similar startups and more" : "Similar startups and more"} on ${esc(c.name)}’s page →</a></p>
-      <div class="actions">Something wrong or outdated? <a class="fix-link" target="_blank" rel="noopener"
-        href="${esc(issueUrl("correction.yml", {title: "[Correction] " + c.name, company: c.name, slug: c.slug}))}">Suggest a correction</a>
-        <span class="hint">(GitHub account required)</span></div>
-    </div>`;
-  $("dlg").showModal();
-  state.open = slug; writeHash();
-}
-
-function writeHash(){
-  const p = new URLSearchParams();
-  for (const k of ["q","cat","isr","status","rel","unv"]) if (state[k]) p.set(k === "isr" ? "country" : k, state[k]);
-  if (state.sort !== "name") p.set("sort", state.sort);
-  if (state.open) p.set("c", state.open);
-  const h = p.toString();
-  history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
-}
-function readHash(){
-  const p = new URLSearchParams(location.hash.slice(1));
-  state = {q:"", cat:"", isr:"", status:"", rel:"", unv:"", sort:"name"};
-  for (const k of ["q","cat","status","rel","unv","sort"]) if (p.get(k)) state[k] = p.get(k);
-  state.isr = p.get("country") || p.get("isr") || "";  // "isr" kept for old links
-  $("q").value = state.q; $("f-isr").value = state.isr; $("f-status").value = state.status;
-  $("f-rel").value = state.rel; $("f-unv").checked = !!state.unv; $("sort").value = state.sort;
-  return p.get("c");
-}
-
-async function init(){
-  // no-cache: always revalidate (ETag), so a new deploy never pairs new code with stale data
-  const data = await (await fetch("companies.json", {cache: "no-cache"})).json();
-  ALL = data.companies.map(c => ({...c, _hay: hay(c)}));
-  $("gen").textContent = `Updated ${data.generated}.`;
-  const cc = {};
-  ALL.filter(c => c.website_verified).forEach(c => cc[country(c)] = (cc[country(c)] || 0) + 1);
-  $("f-isr").innerHTML += Object.keys(cc)
-    .sort((a,b) => (a === "Unknown") - (b === "Unknown") || cc[b] - cc[a] || a.localeCompare(b))
-    .map(k => `<option value="${esc(k)}">${esc(k)} (${cc[k]})</option>`).join("");
-  const present = new Set(ALL.map(c => c.status_code));
-  $("f-status").innerHTML += Object.keys(STATUS).filter(k => present.has(k))
-    .map(k => `<option value="${k}">${STATUS[k]}</option>`).join("");
-  renderStats();
-  const open = readHash();
+Promise.all([
+  fetch("companies.json", {cache: "no-cache"}).then(r => r.json()),
+  fetch("products.json", {cache: "no-cache"}).then(r => r.json())
+]).then(([cj, pj]) => {
+  const all = cj.companies;
+  all.forEach(c => BYSLUG[c.slug] = c);
+  P = pj.products;
+  P.forEach(p => { if (p.vendor_slug) NPROD[p.vendor_slug] = (NPROD[p.vendor_slug] || 0) + 1; });
+  S = all.filter(c => c.website_verified && !["shut down", "unclear"].includes(c.status_code));
+  const ver = all.filter(c => c.website_verified);
+  const countries = new Set(ver.map(c => c.hq_country).filter(k => k && k !== "Global")).size;
+  const vendors = new Set(P.map(p => p.vendor)).size;
+  $("stats").innerHTML = [
+    ["directory.html", ver.length, "startups"], ["products/", P.length, "products"],
+    ["products/", vendors, "vendors"], ["stats.html", countries, "countries"]
+  ].map(([h, v, l]) => `<a class="stat" href="${h}"><b>${v}</b><span>${l}</span></a>`).join("");
+  $("all-s").textContent = `All ${ver.length} startups →`;
+  $("all-p").textContent = `All ${P.length} products →`;
   render();
-  if (open) openCompany(open);
-  addEventListener("hashchange", () => { if (!location.hash.includes("c=")) { readHash(); render(); } });
-
-  let t;
-  $("q").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 120); });
-  for (const [id, key] of [["f-isr","isr"],["f-status","status"],["f-rel","rel"],["sort","sort"]])
-    $(id).addEventListener("change", e => { state[key] = e.target.value; render(); });
-  $("f-unv").addEventListener("change", e => { state.unv = e.target.checked ? "1" : ""; render(); });
-  $("chips").addEventListener("click", e => {
-    const b = e.target.closest(".cat"); if (!b) return;
-    state.cat = (b.dataset.cat && state.cat !== b.dataset.cat) ? b.dataset.cat : ""; render();
-  });
-  // tiles are real links (crawlable, cmd/ctrl-click opens the full page); a plain click opens the quick view
-  $("grid").addEventListener("click", e => {
-    const t = e.target.closest(".tile");
-    if (!t || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    e.preventDefault(); openCompany(t.dataset.slug);
-  });
-  $("dlg").addEventListener("click", e => { if (e.target.id === "dlg" || e.target.closest(".close")) $("dlg").close(); });
-  $("dlg").addEventListener("close", () => { state.open = ""; writeHash(); });
-  $("reset").addEventListener("click", () => { location.hash = ""; readHash(); render(); });
-}
-init().catch(err => { $("grid").innerHTML = `<div class="empty">Could not load companies.json (${esc(err.message)}).</div>`; });
+}).catch(() => {
+  $("list-s").innerHTML = $("list-p").innerHTML = '<div class="loading">Could not load the data. <a href="directory.html">Open the directory</a>.</div>';
+});
+$("shuffle").addEventListener("click", render);
 </script>
 </body>
 </html>
