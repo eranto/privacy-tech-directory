@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy tech startups and companies: the directory | Privacy Tech Directory</title>
 <meta name="description" content="A searchable directory of privacy tech startups and companies worldwide, covering consent management, data discovery, de-identification, synthetic data, privacy-enhancing computation, AI privacy, consumer privacy and more, each with status, headquarters and sources.">
-<link rel="canonical" href="https://eranto.github.io/privacy-tech-companies/directory.html">
+<link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/directory.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Privacy tech startups and companies | Privacy Tech Directory">
 <meta property="og:description" content="A searchable directory of the startups and companies that do privacy, compiled by the CIP Lab, Tel Aviv University.">
-<meta property="og:url" content="https://eranto.github.io/privacy-tech-companies/directory.html">
-<meta property="og:image" content="https://eranto.github.io/privacy-tech-companies/apple-touch-icon.png">
+<meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/directory.html">
+<meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/apple-touch-icon.png">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Privacy tech startups and companies","url":"https://eranto.github.io/privacy-tech-companies/directory.html","isPartOf":{"@type":"WebSite","name":"Privacy Tech Directory","url":"https://eranto.github.io/privacy-tech-companies/"},"publisher":{"@type":"Organization","name":"CIP Lab, Tel Aviv University","url":"https://cip.sites.tau.ac.il/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Privacy tech startups and companies","url":"https://eranto.github.io/privacy-tech-directory/directory.html","isPartOf":{"@type":"WebSite","name":"Privacy Tech Directory","url":"https://eranto.github.io/privacy-tech-directory/"},"publisher":{"@type":"Organization","name":"CIP Lab, Tel Aviv University","url":"https://cip.sites.tau.ac.il/"}}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <!-- Bunny Fonts: GDPR-friendly Google Fonts mirror (no visitor tracking) -->
@@ -166,7 +166,7 @@ footer b{color:var(--ink);font-family:var(--head)}
     <a href="directory.html" aria-current="page">Startups</a>
     <a href="products/">Products</a>
     <a href="stats.html">Statistics</a>
-    <a class="pill-btn" id="suggest" href="https://github.com/eranto/privacy-tech-companies/issues/new/choose" target="_blank" rel="noopener">+ Suggest a product or startup</a>
+    <a class="pill-btn" id="suggest" href="https://github.com/eranto/privacy-tech-directory/issues/new/choose" target="_blank" rel="noopener">+ Suggest a product or startup</a>
   </nav>
 </div>
 
@@ -228,7 +228,7 @@ const FAMILY = {
 const fam = k => `var(--f-${FAMILY[k] || "other"})`;
 const STATUS = {active:"Active", acquired:"Acquired", pending:"Pending acquisition", ipo:"IPO",
   "merged/pivoted":"Merged / pivoted", "shut down":"Shut down", unclear:"Unclear"};
-const REPO = "https://github.com/eranto/privacy-tech-companies/issues/new";
+const REPO = "https://github.com/eranto/privacy-tech-directory/issues/new";
 const issueUrl = (template, params) => REPO + "?" + new URLSearchParams({template, ...params}).toString();
 const country = c => c.hq_country || "Unknown";
 const inCountry = c => !state.isr || country(c) === state.isr;
