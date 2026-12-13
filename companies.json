@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-10",
+"generated": "2026-12-13",
 "companies": [
 {
 "slug": "0xbow",
@@ -6070,6 +6070,33 @@
 ]
 },
 {
+"slug": "hardshell",
+"name": "Hardshell",
+"website": "https://hardshell.ai",
+"company_type": "startup",
+"description": "Data-layer security for enterprise AI: tests how AI systems leak sensitive data, records what retrieval returns, and keeps content and personal data in the customer's environment behind opaque IDs.",
+"products": [
+"Hardshell"
+],
+"primary_category": "ai_privacy",
+"privacy_relevance": "adjacent",
+"status": "Active",
+"status_code": "active",
+"total_funding_usd": 6100000,
+"key_investors": [
+"Moonshots Capital",
+"Good Growth Capital"
+],
+"website_verified": true,
+"verified_url": "https://hardshell.ai",
+"website_checked": "2026-12-13",
+"body": "## Summary\n\nData-layer security for enterprise AI: tests how AI systems leak sensitive data, records what retrieval returns, and keeps content and personal data in the customer's environment behind opaque IDs.\n\nRaised a $1.1M pre-seed round in February 2026 and a $5M seed round co-led by Moonshots Capital and Good Growth Capital in November 2026.",
+"sources": [
+"https://hardshell.ai",
+"https://hardshell.ai/news (pre-seed (13 Feb 2026) and seed (30 Nov 2026) announcements, 2026-12-13)"
+]
+},
+{
 "slug": "harmonic-security",
 "name": "Harmonic Security",
 "website": "https://www.harmonic.security",
@@ -6361,50 +6388,6 @@
 "kind": "funding",
 "text": "Series B of CN¥500M",
 "source": "https://globalventuring.com/university/huakong-tsingjiao-checks-off-78m-series-b/"
-}
-]
-},
-{
-"slug": "hub-cyber-security",
-"name": "HUB Cyber Security",
-"website": "https://hub-technologies.com",
-"hq": "Tel Aviv, Israel",
-"hq_country": "Israel",
-"company_type": "public",
-"description": "Confidential computing hardware/software; Nasdaq-listed.",
-"primary_category": "pec",
-"privacy_relevance": "adjacent",
-"techniques": [
-"TEE"
-],
-"status": "Unclear",
-"status_code": "unclear",
-"website_verified": true,
-"verified_url": "https://hub-technologies.com/",
-"website_checked": "2026-11-23",
-"body": "## Summary\n\nConfidential computing hardware/software; Nasdaq-listed.\n\n## Update (2026-11-30)\n\nhubsecurity.com now redirects to hub-technologies.com, which presents a secure banking platform.",
-"sources": [
-"Website: https://hubsecurity.com",
-"https://hub-technologies.com/"
-],
-"timeline": [
-{
-"date": "2017",
-"kind": "founded",
-"text": "Founded",
-"source": "https://prnewswire.com/news-releases/hub-security-developer-of-confidential-computing-solutions-for-enterprises--governments-to-become-publicly-traded-on-nasdaq-through-business-combination-with-mount-rainier-acquisition-corp-301508819.html"
-},
-{
-"date": "2021-07",
-"kind": "funding",
-"text": "Growth round of $50M",
-"source": "https://en.globes.co.il/en/article-ald-raises-50m-to-support-hub-security-merger-1001373278"
-},
-{
-"date": "2022-03",
-"kind": "funding",
-"text": "Growth round of $50M",
-"source": "https://prnewswire.com/news-releases/hub-security-developer-of-confidential-computing-solutions-for-enterprises--governments-to-become-publicly-traded-on-nasdaq-through-business-combination-with-mount-rainier-acquisition-corp-301508819.html"
 }
 ]
 },
@@ -7969,6 +7952,30 @@
 "text": "Incorporated",
 "source": "https://www.evi.gv.at/f/522761t"
 }
+]
+},
+{
+"slug": "ligero",
+"name": "Ligero",
+"website": "https://ligero-inc.com",
+"company_type": "startup",
+"description": "Private payments infrastructure for businesses on public blockchains: an SDK that uses zero-knowledge proofs to hide payment parties and amounts while keeping them auditable on demand.",
+"products": [
+"Ligero Privacy SDK"
+],
+"primary_category": "privacy_chain",
+"privacy_relevance": "core",
+"techniques": [
+"ZK proofs"
+],
+"status": "Active",
+"status_code": "active",
+"website_verified": true,
+"verified_url": "https://ligero-inc.com",
+"website_checked": "2026-12-13",
+"body": "## Summary\n\nPrivate payments infrastructure for businesses on public blockchains: an SDK that uses zero-knowledge proofs to hide payment parties and amounts while keeping them auditable on demand.\n\nIts uses include private payroll, cross-border settlement and treasury operations in stablecoins.",
+"sources": [
+"https://ligero-inc.com"
 ]
 },
 {
@@ -12087,6 +12094,35 @@
 "text": "Founded",
 "source": "https://www.scytales.com/about-us"
 }
+]
+},
+{
+"slug": "secjur",
+"name": "SECJUR",
+"website": "https://www.secjur.com",
+"hq": "Hamburg, Germany",
+"hq_country": "Germany",
+"company_type": "startup",
+"description": "Compliance platform for information security, data protection and AI regulation, whose data-protection module handles GDPR records of processing, impact assessments and data subject requests; it also provides external data protection officers.",
+"products": [
+"Digital Compliance Office"
+],
+"primary_category": "program_mgmt",
+"privacy_relevance": "adjacent",
+"regulations_targeted": [
+"GDPR",
+"Swiss nDSG"
+],
+"status": "Active",
+"status_code": "active",
+"website_verified": true,
+"verified_url": "https://www.secjur.com",
+"website_checked": "2026-12-13",
+"body": "## Summary\n\nCompliance platform for information security, data protection and AI regulation, whose data-protection module handles GDPR records of processing, impact assessments and data subject requests; it also provides external data protection officers.\n\nOperated by secjur GmbH in Hamburg. Besides GDPR its platform covers ISO 27001, NIS2, TISAX, DORA and the EU AI Act, and it sells external data protection, information security and AI officers as a service.",
+"sources": [
+"https://www.secjur.com",
+"https://www.secjur.com/impressum (company name and address, 2026-12-13)",
+"https://www.secjur.com/plattform (platform and data-protection module, 2026-12-13)"
 ]
 },
 {
