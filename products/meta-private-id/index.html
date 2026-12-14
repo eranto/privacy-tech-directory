@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Private-ID: privacy-enhancing computation open source by Meta | Privacy Tech Directory</title>
-<meta name="description" content="Private-ID: Collection of protocols that let two parties join their datasets on a shared key, such as an email address, without revealing the keys to each…">
+<meta name="description" content="Private-ID: Rust implementations of protocols that match records between two or more parties without revealing the records themselves. Private-ID maps both…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/meta-private-id/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Private-ID: privacy-enhancing computation open source by Meta | Privacy Tech Directory">
-<meta property="og:description" content="Private-ID: Collection of protocols that let two parties join their datasets on a shared key, such as an email address, without revealing the keys to each…">
+<meta property="og:description" content="Private-ID: Rust implementations of protocols that match records between two or more parties without revealing the records themselves. Private-ID maps both…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/meta-private-id/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Private-ID", "description": "Collection of protocols that let two parties join their datasets on a shared key, such as an email address, without revealing the keys to each other.", "url": "https://github.com/facebookresearch/Private-ID", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Meta"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/meta-private-id/", "datePublished": "2022-10-04"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Private-ID", "description": "Rust implementations of protocols that match records between two or more parties without revealing the records themselves. Private-ID maps both parties' email addresses to a shared ID spine; other protocols join records and output additive or XOR secret shares for multi-party computation systems such as CrypTen. Also includes Google's Private Join and Compute, a Secure Universal ID protocol and matching across multiple partners.", "url": "https://github.com/facebookresearch/Private-ID", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Meta"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/meta-private-id/", "datePublished": "2022-10-04"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Private-ID"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">PI</span>
   <div class="where">Meta · Open source</div>
   <h1>Private-ID</h1>
-  <p class="lede">Collection of protocols that let two parties join their datasets on a shared key, such as an email address, without revealing the keys to each other.</p>
+  <p class="lede">Rust implementations of protocols that match records between two or more parties without revealing the records themselves. Private-ID maps both parties&#x27; email addresses to a shared ID spine; other protocols join records and output additive or XOR secret shares for multi-party computation systems such as CrypTen. Also includes Google&#x27;s Private Join and Compute, a Secure Universal ID protocol and matching across multiple partners.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Meta</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>private set intersection, MPC</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>Oct 2022</dd><dt>Product page</dt><dd><a href="https://github.com/facebookresearch/Private-ID" target="_blank" rel="noopener">github.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Meta</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>private set intersection, MPC, secret sharing, Private Join and Compute, ElGamal encryption</dd><dt>How it works</dt><dd>Each party runs a server or client binary on its own data, and the protocol outputs a common ID spine or secret shares of associated features rather than the raw keys.</dd><dt>For</dt><dd>Businesses: advertisers and marketers, developers, data teams</dd><dt>Design strategy</dt><dd>Hide (obfuscate, dissociate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>email addresses, identifiers</dd><dt>Deployment</dt><dd>library/SDK, self-hosted</dd><dt>Works with</dt><dd>CrypTen, Docker</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/facebookresearch/Private-ID" target="_blank" rel="noopener">facebookresearch/Private-ID</a> (license Apache-2.0, last release Aug 2024)</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>Oct 2022</dd><dt>Product page</dt><dd><a href="https://github.com/facebookresearch/Private-ID" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://github.com/facebookresearch/Private-ID" target="_blank" rel="noopener nofollow">https://github.com/facebookresearch/Private-ID</a> (product page, 2026-12-13)</li><li> <a href="https://github.com/facebookresearch/Private-ID/releases" target="_blank" rel="noopener nofollow">https://github.com/facebookresearch/Private-ID/releases</a> (first tagged release v0.0.1, 2022-10-04, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Meta</h2><ul class="src"><li><a href="../../products/meta-crypten/">CrypTen</a> · Privacy-enhancing computation</li><li><a href="../../products/meta-fbpcs/">Facebook Private Computation Solutions (FBPCS)</a> · Privacy-enhancing computation</li><li><a href="../../products/meta-opacus/">Opacus</a> · Privacy-enhancing computation</li><li><a href="../../products/meta-fbpcf/">Private Computation Framework (fbpcf)</a> · Privacy-enhancing computation</li><li><a href="../../products/meta-whatsapp-advanced-chat-privacy/">Advanced Chat Privacy</a> · Consumer privacy</li><li><a href="../../products/meta-whatsapp-private-processing/">Private Processing</a> · AI / LLM privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

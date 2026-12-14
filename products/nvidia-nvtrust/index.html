@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>nvTrust: privacy-enhancing computation open source by NVIDIA | Privacy Tech Directory</title>
-<meta name="description" content="nvTrust: Open-source attestation SDK, GPU verifier and host tools for configuring and verifying confidential computing on NVIDIA GPUs and NVSwitch…">
+<meta name="description" content="nvTrust: Open-source tools for attesting and configuring confidential computing on NVIDIA GPUs. Includes a Python attestation SDK for local and remote GPU…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/nvidia-nvtrust/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="nvTrust: privacy-enhancing computation open source by NVIDIA | Privacy Tech Directory">
-<meta property="og:description" content="nvTrust: Open-source attestation SDK, GPU verifier and host tools for configuring and verifying confidential computing on NVIDIA GPUs and NVSwitch…">
+<meta property="og:description" content="nvTrust: Open-source tools for attesting and configuring confidential computing on NVIDIA GPUs. Includes a Python attestation SDK for local and remote GPU…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/nvidia-nvtrust/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "nvTrust", "description": "Open-source attestation SDK, GPU verifier and host tools for configuring and verifying confidential computing on NVIDIA GPUs and NVSwitch.", "url": "https://github.com/NVIDIA/nvtrust", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "NVIDIA"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/nvidia-nvtrust/", "datePublished": "2023-09-19"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "nvTrust", "description": "Open-source tools for attesting and configuring confidential computing on NVIDIA GPUs. Includes a Python attestation SDK for local and remote GPU and NVSwitch attestation (now deprecated in favor of a C++ SDK and CLI), a verifier for multi-GPU setups in Protected PCIe mode, and host utilities for setting GPU confidential computing modes and launching confidential VMs with KVM.", "url": "https://github.com/NVIDIA/nvtrust", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "NVIDIA"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/nvidia-nvtrust/", "datePublished": "2023-09-19"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "nvTrust"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">NV</span>
   <div class="where">NVIDIA · Open source</div>
   <h1>nvTrust</h1>
-  <p class="lede">Open-source attestation SDK, GPU verifier and host tools for configuring and verifying confidential computing on NVIDIA GPUs and NVSwitch.</p>
+  <p class="lede">Open-source tools for attesting and configuring confidential computing on NVIDIA GPUs. Includes a Python attestation SDK for local and remote GPU and NVSwitch attestation (now deprecated in favor of a C++ SDK and CLI), a verifier for multi-GPU setups in Protected PCIe mode, and host utilities for setting GPU confidential computing modes and launching confidential VMs with KVM.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>NVIDIA</dd><dt>Kind</dt><dd>Open source</dd><dt>Part of</dt><dd>NVIDIA Confidential Computing</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>TEE, remote attestation</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>Sep 2023</dd><dt>Product page</dt><dd><a href="https://github.com/NVIDIA/nvtrust" target="_blank" rel="noopener">github.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>NVIDIA</dd><dt>Kind</dt><dd>Open source</dd><dt>Part of</dt><dd>NVIDIA Confidential Computing</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>TEE, remote attestation, confidential computing</dd><dt>How it works</dt><dd>Verifies the integrity of a GPU confidential computing environment through local or remote attestation before workloads trust it.</dd><dt>For</dt><dd>Businesses: developers, AI builders</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Demonstrate (audit)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Deployment</dt><dd>library/SDK, self-hosted</dd><dt>Works with</dt><dd>KVM</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/NVIDIA/nvtrust" target="_blank" rel="noopener">NVIDIA/nvtrust</a> (license Apache-2.0, last release Nov 2026)</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>Sep 2023</dd><dt>Product page</dt><dd><a href="https://github.com/NVIDIA/nvtrust" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://github.com/NVIDIA/nvtrust" target="_blank" rel="noopener nofollow">https://github.com/NVIDIA/nvtrust</a> (product page, 2026-12-13)</li><li> <a href="https://github.com/NVIDIA/nvtrust/releases" target="_blank" rel="noopener nofollow">https://github.com/NVIDIA/nvtrust/releases</a> (first GitHub release v1.1.0 published 2023-09-19 (repo created 2023-07-19), 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from NVIDIA</h2><ul class="src"><li><a href="../../products/nvidia-confidential-computing/">NVIDIA Confidential Computing</a> · Privacy-enhancing computation</li><li><a href="../../products/nvidia-flare/">NVIDIA FLARE</a> · Privacy-enhancing computation</li><li><a href="../../products/nvidia-gliner-pii/">GLiNER-PII</a> · De-identification &amp; vaults</li><li><a href="../../products/nvidia-nemo-guardrails-pii-detection/">NeMo Guardrails PII detection</a> · AI / LLM privacy</li><li><a href="../../products/nvidia-nemo-safe-synthesizer/">NeMo Safe Synthesizer</a> · Synthetic data</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

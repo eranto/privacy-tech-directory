@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arcium Blackthorn: ai / llm privacy product by Arcium | Privacy Tech Directory</title>
-<meta name="description" content="Arcium Blackthorn: Confidential AI inference service running on encrypted GPUs so prompts, files and answers stay private from host, operator and Arcium.">
+<meta name="description" content="Arcium Blackthorn: Runs AI models inside the encrypted memory of NVIDIA GPUs in Confidential Computing mode, so prompts, files and answers are encrypted on…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/arcium-blackthorn/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Arcium Blackthorn: ai / llm privacy product by Arcium | Privacy Tech Directory">
-<meta property="og:description" content="Arcium Blackthorn: Confidential AI inference service running on encrypted GPUs so prompts, files and answers stay private from host, operator and Arcium.">
+<meta property="og:description" content="Arcium Blackthorn: Runs AI models inside the encrypted memory of NVIDIA GPUs in Confidential Computing mode, so prompts, files and answers are encrypted on…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/arcium-blackthorn/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Arcium Blackthorn", "description": "Confidential AI inference service running on encrypted GPUs so prompts, files and answers stay private from host, operator and Arcium.", "url": "https://www.arcium.com/blackthorn", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Arcium"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/arcium-blackthorn/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Arcium Blackthorn", "description": "Runs AI models inside the encrypted memory of NVIDIA GPUs in Confidential Computing mode, so prompts, files and answers are encrypted on the user's device and unreadable to the host, the cloud and Arcium. Instead of a CPU enclave, the Arcium Network holds the GPU session keys as shares across MPC nodes. Clients check node signatures, GPU attestation and the pinned engine and model before sending; offered as a browser chat and a pay-per-token API.", "url": "https://www.arcium.com/blackthorn", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Arcium"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/arcium-blackthorn/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Arcium Blackthorn"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">AB</span>
   <div class="where">Arcium · Product</div>
   <h1>Arcium Blackthorn</h1>
-  <p class="lede">Confidential AI inference service running on encrypted GPUs so prompts, files and answers stay private from host, operator and Arcium.</p>
+  <p class="lede">Runs AI models inside the encrypted memory of NVIDIA GPUs in Confidential Computing mode, so prompts, files and answers are encrypted on the user&#x27;s device and unreadable to the host, the cloud and Arcium. Instead of a CPU enclave, the Arcium Network holds the GPU session keys as shares across MPC nodes. Clients check node signatures, GPU attestation and the pinned engine and model before sending; offered as a browser chat and a pay-per-token API.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/arcium/">Arcium</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>confidential inference, encrypted GPUs</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.arcium.com/blackthorn" target="_blank" rel="noopener">arcium.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/arcium/">Arcium</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>confidential inference, encrypted GPUs, remote attestation, transparency log</dd><dt>How it works</dt><dd>The client encrypts each prompt for an attested engine (bLLM) running in the GPU&#x27;s protected memory, whose session keys are held as shares by MPC nodes of the Arcium Network, while the host only relays ciphertext.</dd><dt>For</dt><dd>Businesses and consumers: AI builders, healthcare, financial services, individuals</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (distribute)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>files</dd><dt>Deployment</dt><dd>API, web app</dd><dt>Works with</dt><dd>NVIDIA GPUs, OpenAI-compatible API, Sigstore</dd><dt>Pricing</dt><dd>Freemium</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.arcium.com/blackthorn" target="_blank" rel="noopener">arcium.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://www.arcium.com/blackthorn" target="_blank" rel="noopener nofollow">https://www.arcium.com/blackthorn</a> (product page, 2026-12-09)</li></ul>
 </div>
 <section class="related"><h2>More from Arcium</h2><ul class="src"><li><a href="../../products/arcium/">Arcium</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

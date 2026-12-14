@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daphne: privacy-enhancing computation open source by Cloudflare | Privacy Tech Directory</title>
-<meta name="description" content="Daphne: Rust implementation of the IETF Distributed Aggregation Protocol (DAP) for privacy-preserving aggregate measurement. The repository is archived.">
+<meta name="description" content="Daphne: Rust implementation of the IETF Distributed Aggregation Protocol (DAP), from the IETF PPM working group, with the Prio3 verifiable distributed…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cloudflare-daphne/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Daphne: privacy-enhancing computation open source by Cloudflare | Privacy Tech Directory">
-<meta property="og:description" content="Daphne: Rust implementation of the IETF Distributed Aggregation Protocol (DAP) for privacy-preserving aggregate measurement. The repository is archived.">
+<meta property="og:description" content="Daphne: Rust implementation of the IETF Distributed Aggregation Protocol (DAP), from the IETF PPM working group, with the Prio3 verifiable distributed…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cloudflare-daphne/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Daphne", "description": "Rust implementation of the IETF Distributed Aggregation Protocol (DAP) for privacy-preserving aggregate measurement. The repository is archived.", "url": "https://github.com/cloudflare/daphne", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Cloudflare"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cloudflare-daphne/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Daphne", "description": "Rust implementation of the IETF Distributed Aggregation Protocol (DAP), from the IETF PPM working group, with the Prio3 verifiable distributed aggregation function and the Taskprov extension. The main crate implements the core protocol logic for clients, aggregators and collectors as traits that a deployment must instantiate; other crates are parts of Cloudflare’s DAP backend and a CLI. The repository was archived on June 3, 2026.", "url": "https://github.com/cloudflare/daphne", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Cloudflare"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cloudflare-daphne/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Daphne"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">DA</span>
   <div class="where">Cloudflare · Open source</div>
   <h1>Daphne</h1>
-  <p class="lede">Rust implementation of the IETF Distributed Aggregation Protocol (DAP) for privacy-preserving aggregate measurement. The repository is archived.</p>
+  <p class="lede">Rust implementation of the IETF Distributed Aggregation Protocol (DAP), from the IETF PPM working group, with the Prio3 verifiable distributed aggregation function and the Taskprov extension. The main crate implements the core protocol logic for clients, aggregators and collectors as traits that a deployment must instantiate; other crates are parts of Cloudflare’s DAP backend and a CLI. The repository was archived on June 3, 2026.</p>
   <div class="pills"><span class="p st-shut"><span class="dot"></span>Discontinued</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Cloudflare</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>MPC, DAP</dd><dt>Stage</dt><dd>Discontinued</dd><dt>Ended</dt><dd>Jun 2026</dd><dt>Product page</dt><dd><a href="https://github.com/cloudflare/daphne" target="_blank" rel="noopener">github.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Cloudflare</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>MPC, DAP, Prio3, VDAF</dd><dt>How it works</dt><dd>The daphne crate defines the protocol roles of DAP (clients, aggregators and collectors) as Rust traits implementing draft-ietf-ppm-dap-09 and Prio3, which a concrete deployment implements.</dd><dt>For</dt><dd>Businesses: developers</dd><dt>Design strategy</dt><dd>Abstract (summarise); Separate (distribute)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left anonymous</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/cloudflare/daphne" target="_blank" rel="noopener">cloudflare/daphne</a> (license BSD-3-Clause, archived)</dd><dt>Stage</dt><dd>Discontinued</dd><dt>Ended</dt><dd>Jun 2026</dd><dt>Product page</dt><dd><a href="https://github.com/cloudflare/daphne" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://github.com/cloudflare/daphne" target="_blank" rel="noopener nofollow">https://github.com/cloudflare/daphne</a> (product page, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Cloudflare</h2><ul class="src"><li><a href="../../products/cloudflare-1111-resolver/">1.1.1.1 public DNS resolver</a> · Consumer privacy</li><li><a href="../../products/cloudflare-warp/">1.1.1.1 with WARP</a> · Consumer privacy</li><li><a href="../../products/cloudflare-ai-security-pii-detection/">AI Security for Apps PII detection</a> · AI / LLM privacy</li><li><a href="../../products/cloudflare-dlp/">Cloudflare Data Loss Prevention</a> · DLP / data security</li><li><a href="../../products/cloudflare-ohttp-gateway/">Cloudflare OHTTP Gateway</a> · Privacy engineering</li><li><a href="../../products/cloudflare-ohttp-relay/">Cloudflare OHTTP Relay</a> · Privacy engineering</li><li><a href="../../products/cloudflare-web-analytics/">Cloudflare Web Analytics</a> · Privacy engineering</li><li><a href="../../products/cloudflare-ech/">Encrypted Client Hello (ECH)</a> · Privacy engineering</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

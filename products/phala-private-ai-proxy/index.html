@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Private AI Proxy: ai / llm privacy open source by Phala | Privacy Tech Directory</title>
-<meta name="description" content="Private AI Proxy: Local proxy app that verifies the confidential AI service&#x27;s attestation before a prompt leaves the machine and keeps the user&#x27;s API key…">
+<meta name="description" content="Private AI Proxy: Free, open-source local client that checks a confidential AI service&#x27;s attestation and pins its TLS key before any prompt leaves the…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/phala-private-ai-proxy/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Private AI Proxy: ai / llm privacy open source by Phala | Privacy Tech Directory">
-<meta property="og:description" content="Private AI Proxy: Local proxy app that verifies the confidential AI service&#x27;s attestation before a prompt leaves the machine and keeps the user&#x27;s API key…">
+<meta property="og:description" content="Private AI Proxy: Free, open-source local client that checks a confidential AI service&#x27;s attestation and pins its TLS key before any prompt leaves the…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/phala-private-ai-proxy/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Private AI Proxy", "description": "Local proxy app that verifies the confidential AI service's attestation before a prompt leaves the machine and keeps the user's API key from AI agents.", "url": "https://phala.com/private-ai-proxy", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Phala"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/phala-private-ai-proxy/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Private AI Proxy", "description": "Free, open-source local client that checks a confidential AI service's attestation and pins its TLS key before any prompt leaves the machine, then gives agents such as Claude Code and Codex a local API with their own tokens, so the user's Phala key never reaches them. If verification fails, requests are refused. After each response it fetches and audits a signed receipt. Runs as a desktop app or CLI on macOS, Windows and Linux.", "url": "https://phala.com/private-ai-proxy", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Phala"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/phala-private-ai-proxy/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Private AI Proxy"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">PA</span>
   <div class="where">Phala · Open source</div>
   <h1>Private AI Proxy</h1>
-  <p class="lede">Local proxy app that verifies the confidential AI service&#x27;s attestation before a prompt leaves the machine and keeps the user&#x27;s API key from AI agents.</p>
+  <p class="lede">Free, open-source local client that checks a confidential AI service&#x27;s attestation and pins its TLS key before any prompt leaves the machine, then gives agents such as Claude Code and Codex a local API with their own tokens, so the user&#x27;s Phala key never reaches them. If verification fails, requests are refused. After each response it fetches and audits a signed receipt. Runs as a desktop app or CLI on macOS, Windows and Linux.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/phala/">Phala</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>attestation, TLS key pinning</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://phala.com/private-ai-proxy" target="_blank" rel="noopener">phala.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/phala/">Phala</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>attestation, TLS key pinning, signed receipts, credential isolation</dd><dt>How it works</dt><dd>A per-user local service verifies the remote TEE&#x27;s attestation and pins its TLS key, proxies agent requests to models from the verified catalog, and audits each request&#x27;s signed receipt afterwards.</dd><dt>For</dt><dd>Consumers and businesses: developers, individuals</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Demonstrate (audit)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device</dd><dt>Data it handles</dt><dd>AI prompts, API keys</dd><dt>Deployment</dt><dd>desktop app, library/SDK, on-device</dd><dt>Works with</dt><dd>Claude Code, Codex, OpenCode, Hermes Agent, OpenClaw, DeepSeek Harness, Phala Cloud</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/Dstack-TEE/private-ai-gateway" target="_blank" rel="noopener">Dstack-TEE/private-ai-gateway</a> (license Apache-2.0, last release Dec 2026)</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://phala.com/private-ai-proxy" target="_blank" rel="noopener">phala.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://phala.com/private-ai-proxy" target="_blank" rel="noopener nofollow">https://phala.com/private-ai-proxy</a> (product page, 2026-12-09)</li></ul>
 </div>
 <section class="related"><h2>More from Phala</h2><ul class="src"><li><a href="../../products/phala-confidential-ai-models/">Confidential AI Models</a> · AI / LLM privacy</li><li><a href="../../products/phala-confidential-vm/">Confidential VM</a> · Privacy-enhancing computation</li><li><a href="../../products/phala-gpu-tee/">GPU TEE</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

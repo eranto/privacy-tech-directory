@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lattigo: privacy-enhancing computation open source by Tune Insight | Privacy Tech Directory</title>
-<meta name="description" content="Lattigo: Go library implementing homomorphic encryption schemes and multiparty homomorphic encryption protocols, maintained by Tune Insight.">
+<meta name="description" content="Lattigo: Go library implementing homomorphic encryption primitives based on Ring-Learning-With-Errors, with the BFV, BGV and CKKS schemes, each also in a…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/tune-insight-lattigo/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Lattigo: privacy-enhancing computation open source by Tune Insight | Privacy Tech Directory">
-<meta property="og:description" content="Lattigo: Go library implementing homomorphic encryption schemes and multiparty homomorphic encryption protocols, maintained by Tune Insight.">
+<meta property="og:description" content="Lattigo: Go library implementing homomorphic encryption primitives based on Ring-Learning-With-Errors, with the BFV, BGV and CKKS schemes, each also in a…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/tune-insight-lattigo/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lattigo", "description": "Go library implementing homomorphic encryption schemes and multiparty homomorphic encryption protocols, maintained by Tune Insight.", "url": "https://tuneinsight.com/en/homomorphic-encryption-open-source/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Tune Insight"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/tune-insight-lattigo/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lattigo", "description": "Go library implementing homomorphic encryption primitives based on Ring-Learning-With-Errors, with the BFV, BGV and CKKS schemes, each also in a multiparty version for computations that need distributed trust. The CKKS implementation supports bootstrapping, so iterative circuits can run on encrypted data. Started in 2019 at EPFL's Laboratory for Data Security and maintained by Tune Insight since 2021.", "url": "https://tuneinsight.com/en/homomorphic-encryption-open-source/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Tune Insight"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/tune-insight-lattigo/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Lattigo"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">LA</span>
   <div class="where">Tune Insight · Open source</div>
   <h1>Lattigo</h1>
-  <p class="lede">Go library implementing homomorphic encryption schemes and multiparty homomorphic encryption protocols, maintained by Tune Insight.</p>
+  <p class="lede">Go library implementing homomorphic encryption primitives based on Ring-Learning-With-Errors, with the BFV, BGV and CKKS schemes, each also in a multiparty version for computations that need distributed trust. The CKKS implementation supports bootstrapping, so iterative circuits can run on encrypted data. Started in 2019 at EPFL&#x27;s Laboratory for Data Security and maintained by Tune Insight since 2021.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/tune-insight/">Tune Insight</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>homomorphic encryption, BFV, BGV, CKKS</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://tuneinsight.com/en/homomorphic-encryption-open-source/" target="_blank" rel="noopener">tuneinsight.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/tune-insight/">Tune Insight</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>homomorphic encryption, BFV, BGV, CKKS, multiparty homomorphic encryption, Ring-LWE, bootstrapping</dd><dt>How it works</dt><dd>Implements RLWE-based homomorphic encryption schemes and multiparty protocols in which several parties hold shares of the key, so computation runs on encrypted data under distributed trust.</dd><dt>For</dt><dd>Businesses: developers, researchers</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (distribute)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/tuneinsight/lattigo" target="_blank" rel="noopener">tuneinsight/lattigo</a> (license Apache-2.0, last release Dec 2026)</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://tuneinsight.com/en/homomorphic-encryption-open-source/" target="_blank" rel="noopener">tuneinsight.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://tuneinsight.com/en/homomorphic-encryption-open-source/" target="_blank" rel="noopener nofollow">https://tuneinsight.com/en/homomorphic-encryption-open-source/</a> (product page, 2026-12-09)</li></ul>
 </div>
 <section class="related"><h2>More from Tune Insight</h2><ul class="src"><li><a href="../../products/tune-insight/">Tune Insight</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

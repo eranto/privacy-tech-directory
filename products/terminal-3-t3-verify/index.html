@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>T3 Verify: privacy-preserving identity product by Terminal 3 | Privacy Tech Directory</title>
-<meta name="description" content="T3 Verify: Issues verifiable credentials from KYC and other identity proofs, so claims can be checked without revealing the underlying data.">
+<meta name="description" content="T3 Verify: Turns KYC status, government IDs, asset ownership and other identity proofs into Smart Verifiable Credentials that users present with selective…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/terminal-3-t3-verify/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="T3 Verify: privacy-preserving identity product by Terminal 3 | Privacy Tech Directory">
-<meta property="og:description" content="T3 Verify: Issues verifiable credentials from KYC and other identity proofs, so claims can be checked without revealing the underlying data.">
+<meta property="og:description" content="T3 Verify: Turns KYC status, government IDs, asset ownership and other identity proofs into Smart Verifiable Credentials that users present with selective…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/terminal-3-t3-verify/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "T3 Verify", "description": "Issues verifiable credentials from KYC and other identity proofs, so claims can be checked without revealing the underlying data.", "url": "https://terminal3.io/products/verify", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Terminal 3"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/terminal-3-t3-verify/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "T3 Verify", "description": "Turns KYC status, government IDs, asset ownership and other identity proofs into Smart Verifiable Credentials that users present with selective disclosure, such as proving age without revealing a birthdate. The data stays encrypted in a Regulatory Vault on T3 Network, retrievable by authorized personnel for compliance, and verifiers check revocation in real time. Use cases include gaming, stablecoins, financial services, travel and education.", "url": "https://terminal3.io/products/verify", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Terminal 3"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/terminal-3-t3-verify/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "T3 Verify"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">TV</span>
   <div class="where">Terminal 3 · Product</div>
   <h1>T3 Verify</h1>
-  <p class="lede">Issues verifiable credentials from KYC and other identity proofs, so claims can be checked without revealing the underlying data.</p>
+  <p class="lede">Turns KYC status, government IDs, asset ownership and other identity proofs into Smart Verifiable Credentials that users present with selective disclosure, such as proving age without revealing a birthdate. The data stays encrypted in a Regulatory Vault on T3 Network, retrievable by authorized personnel for compliance, and verifiers check revocation in real time. Use cases include gaming, stablecoins, financial services, travel and education.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/terminal-3/">Terminal 3</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>verifiable credentials</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://terminal3.io/products/verify" target="_blank" rel="noopener">terminal3.io</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/terminal-3/">Terminal 3</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>verifiable credentials, selective disclosure, zero-knowledge proofs, post-quantum cryptography, credential revocation</dd><dt>How it works</dt><dd>A user completes KYC with an issuer, the data is encrypted and stored in T3 Network and the Regulatory Vault, and a Smart VC holding cryptographic commitments rather than raw data is issued to the user&#x27;s wallet and presented with zero-knowledge proofs.</dd><dt>For</dt><dd>Businesses: financial services, education, developers</dd><dt>Design strategy</dt><dd>Minimise (select); Hide (obfuscate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device and the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>KYC data, government IDs, identity attributes</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Regulations named</dt><dd>GDPR, PDPA, APPI, Travel Rule</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://terminal3.io/products/verify" target="_blank" rel="noopener">terminal3.io</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://terminal3.io/products/verify" target="_blank" rel="noopener nofollow">https://terminal3.io/products/verify</a> (product page, 2026-12-09)</li></ul>
 </div>
 <section class="related"><h2>More from Terminal 3</h2><ul class="src"><li><a href="../../products/terminal-3-t3-identity/">T3 Identity</a> · Privacy-preserving identity</li><li><a href="../../products/terminal-3-t3-network/">T3 Network</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

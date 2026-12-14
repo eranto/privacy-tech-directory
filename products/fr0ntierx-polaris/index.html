@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Polaris: privacy-enhancing computation product by Fr0ntierX | Privacy Tech Directory</title>
-<meta name="description" content="Polaris: Confidential-computing trust layer that continuously attests workloads and releases data, keys or models only once the environment is proven trusted.">
+<meta name="description" content="Polaris: Launches existing containerized applications as confidential, attested workloads inside trusted execution environments without code changes, and…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/fr0ntierx-polaris/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Polaris: privacy-enhancing computation product by Fr0ntierX | Privacy Tech Directory">
-<meta property="og:description" content="Polaris: Confidential-computing trust layer that continuously attests workloads and releases data, keys or models only once the environment is proven trusted.">
+<meta property="og:description" content="Polaris: Launches existing containerized applications as confidential, attested workloads inside trusted execution environments without code changes, and…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/fr0ntierx-polaris/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Polaris", "description": "Confidential-computing trust layer that continuously attests workloads and releases data, keys or models only once the environment is proven trusted.", "url": "https://www.fr0ntierx.com/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Fr0ntierX"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/fr0ntierx-polaris/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Polaris", "description": "Launches existing containerized applications as confidential, attested workloads inside trusted execution environments without code changes, and verifies that the workload, environment and policy match before data, keys, models or secrets are released. Includes a Kubernetes edition with confidential nodes, an SDK for encrypted requests, and a proxy inside the TEE that binds traffic to the verified workload.", "url": "https://www.fr0ntierx.com/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Fr0ntierX"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/fr0ntierx-polaris/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Polaris"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">PO</span>
   <div class="where">Fr0ntierX · Product</div>
   <h1>Polaris</h1>
-  <p class="lede">Confidential-computing trust layer that continuously attests workloads and releases data, keys or models only once the environment is proven trusted.</p>
+  <p class="lede">Launches existing containerized applications as confidential, attested workloads inside trusted execution environments without code changes, and verifies that the workload, environment and policy match before data, keys, models or secrets are released. Includes a Kubernetes edition with confidential nodes, an SDK for encrypted requests, and a proxy inside the TEE that binds traffic to the verified workload.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/fr0ntierx/">Fr0ntierX</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>confidential computing, attestation</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.fr0ntierx.com/" target="_blank" rel="noopener">fr0ntierx.com</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.fr0ntierx.com/" target="_blank" rel="noopener nofollow">https://www.fr0ntierx.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/fr0ntierx/">Fr0ntierX</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>confidential computing, attestation, continuous attestation, TEE</dd><dt>How it works</dt><dd>Runs the container in a TEE and gates access to keys and services on cryptographic attestation evidence that the runtime is trusted.</dd><dt>For</dt><dd>Businesses: AI builders, developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>AI models, encryption keys</dd><dt>Deployment</dt><dd>library/SDK, self-hosted</dd><dt>Works with</dt><dd>Kubernetes, Google Cloud, AWS, Microsoft Azure</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.fr0ntierx.com/" target="_blank" rel="noopener">fr0ntierx.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.fr0ntierx.com/" target="_blank" rel="noopener nofollow">https://www.fr0ntierx.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.fr0ntierx.com/polaris" target="_blank" rel="noopener nofollow">https://www.fr0ntierx.com/polaris</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

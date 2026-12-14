@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FheID: privacy-preserving identity product by Privasea | Privacy Tech Directory</title>
-<meta name="description" content="FheID: Mobile app using fully homomorphic encryption machine learning to attest a user&#x27;s human liveness from facial biometrics without exposing personal…">
+<meta name="description" content="FheID: Mobile app that attests a user is a live human through a face scan, without disclosing name, email or raw biometrics. The phone turns facial…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/privasea-fheid/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="FheID: privacy-preserving identity product by Privasea | Privacy Tech Directory">
-<meta property="og:description" content="FheID: Mobile app using fully homomorphic encryption machine learning to attest a user&#x27;s human liveness from facial biometrics without exposing personal…">
+<meta property="og:description" content="FheID: Mobile app that attests a user is a live human through a face scan, without disclosing name, email or raw biometrics. The phone turns facial…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/privasea-fheid/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FheID", "description": "Mobile app using fully homomorphic encryption machine learning to attest a user's human liveness from facial biometrics without exposing personal details.", "url": "https://www.privasea.ai/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Privasea"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/privasea-fheid/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FheID", "description": "Mobile app that attests a user is a live human through a face scan, without disclosing name, email or raw biometrics. The phone turns facial biometrics into vectors encrypted with the user's client key; the network compares a new scan with the stored vectors under fully homomorphic encryption. A verified user gets an NFT holding the encrypted vectors and can use it to access services and airdrops on Web3 and Web2 platforms.", "url": "https://www.privasea.ai/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Privasea"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/privasea-fheid/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "FheID"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">FH</span>
   <div class="where">Privasea · Product</div>
   <h1>FheID</h1>
-  <p class="lede">Mobile app using fully homomorphic encryption machine learning to attest a user&#x27;s human liveness from facial biometrics without exposing personal details.</p>
+  <p class="lede">Mobile app that attests a user is a live human through a face scan, without disclosing name, email or raw biometrics. The phone turns facial biometrics into vectors encrypted with the user&#x27;s client key; the network compares a new scan with the stored vectors under fully homomorphic encryption. A verified user gets an NFT holding the encrypted vectors and can use it to access services and airdrops on Web3 and Web2 platforms.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/privasea/">Privasea</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>FHE, FHEML, proof of human</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.privasea.ai/" target="_blank" rel="noopener">privasea.ai</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.privasea.ai/" target="_blank" rel="noopener nofollow">https://www.privasea.ai/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/privasea/">Privasea</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>FHE, FHEML, proof of human, on-device encryption, NFT-based credential</dd><dt>How it works</dt><dd>Facial vectors are encrypted on the phone and later matched against a fresh encrypted scan on Privasea&#x27;s servers using fully homomorphic encryption.</dd><dt>For</dt><dd>Consumers: individuals</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Minimise (exclude)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device and the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>facial biometrics</dd><dt>Deployment</dt><dd>mobile app</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.privasea.ai/" target="_blank" rel="noopener">privasea.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.privasea.ai/" target="_blank" rel="noopener nofollow">https://www.privasea.ai/</a> (product page, 2026-12-09)</li><li> <a href="https://www.privasea.ai/download-app" target="_blank" rel="noopener nofollow">https://www.privasea.ai/download-app</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Opacus: privacy-enhancing computation open source by Meta | Privacy Tech Directory</title>
-<meta name="description" content="Opacus: Library for training PyTorch models with differential privacy, using per-sample gradient computation and a privacy engine that tracks the privacy…">
+<meta name="description" content="Opacus: Trains PyTorch models with differential privacy (DP-SGD) with minimal code changes: a PrivacyEngine wraps the model, optimizer and data loader, and…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/meta-opacus/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Opacus: privacy-enhancing computation open source by Meta | Privacy Tech Directory">
-<meta property="og:description" content="Opacus: Library for training PyTorch models with differential privacy, using per-sample gradient computation and a privacy engine that tracks the privacy…">
+<meta property="og:description" content="Opacus: Trains PyTorch models with differential privacy (DP-SGD) with minimal code changes: a PrivacyEngine wraps the model, optimizer and data loader, and…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/meta-opacus/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Opacus", "description": "Library for training PyTorch models with differential privacy, using per-sample gradient computation and a privacy engine that tracks the privacy budget.", "url": "https://github.com/meta-pytorch/opacus", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Meta"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/meta-opacus/", "datePublished": "2020-05-20"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Opacus", "description": "Trains PyTorch models with differential privacy (DP-SGD) with minimal code changes: a PrivacyEngine wraps the model, optimizer and data loader, and the privacy budget spent can be tracked at any moment. Supports Fast Gradient Clipping and Ghost Clipping to cut DP-SGD memory use, with tutorials for BERT, image classifiers, LSTMs and LoRA fine-tuning. Aimed at ML practitioners and differential privacy researchers.", "url": "https://github.com/meta-pytorch/opacus", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Meta"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/meta-opacus/", "datePublished": "2020-05-20"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Opacus"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">OP</span>
   <div class="where">Meta · Open source</div>
   <h1>Opacus</h1>
-  <p class="lede">Library for training PyTorch models with differential privacy, using per-sample gradient computation and a privacy engine that tracks the privacy budget.</p>
+  <p class="lede">Trains PyTorch models with differential privacy (DP-SGD) with minimal code changes: a PrivacyEngine wraps the model, optimizer and data loader, and the privacy budget spent can be tracked at any moment. Supports Fast Gradient Clipping and Ghost Clipping to cut DP-SGD memory use, with tutorials for BERT, image classifiers, LSTMs and LoRA fine-tuning. Aimed at ML practitioners and differential privacy researchers.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Meta</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>differential privacy</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>May 2020</dd><dt>Product page</dt><dd><a href="https://github.com/meta-pytorch/opacus" target="_blank" rel="noopener">github.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Meta</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>differential privacy, DP-SGD, privacy budget accounting, Ghost Clipping</dd><dt>How it works</dt><dd>Calling make_private() on a PrivacyEngine returns private counterparts of the model, optimizer and data loader, which train with a set noise multiplier and gradient-norm bound.</dd><dt>For</dt><dd>Businesses: AI builders, researchers</dd><dt>Design strategy</dt><dd>Abstract (perturb)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left anonymous</dd><dt>Data it handles</dt><dd>training data</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Works with</dt><dd>PyTorch</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/meta-pytorch/opacus" target="_blank" rel="noopener">meta-pytorch/opacus</a> (license Apache-2.0, last release May 2026)</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>May 2020</dd><dt>Product page</dt><dd><a href="https://github.com/meta-pytorch/opacus" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://github.com/meta-pytorch/opacus" target="_blank" rel="noopener nofollow">https://github.com/meta-pytorch/opacus</a> (product page, 2026-12-13)</li><li> <a href="https://github.com/meta-pytorch/opacus/releases" target="_blank" rel="noopener nofollow">https://github.com/meta-pytorch/opacus/releases</a> (first tagged release v0.1-beta.1, 2020-05-20, 2026-12-13)</li><li> <a href="https://opacus.ai/" target="_blank" rel="noopener nofollow">https://opacus.ai/</a> (project page, copyright Meta Platforms, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Meta</h2><ul class="src"><li><a href="../../products/meta-crypten/">CrypTen</a> · Privacy-enhancing computation</li><li><a href="../../products/meta-fbpcs/">Facebook Private Computation Solutions (FBPCS)</a> · Privacy-enhancing computation</li><li><a href="../../products/meta-fbpcf/">Private Computation Framework (fbpcf)</a> · Privacy-enhancing computation</li><li><a href="../../products/meta-private-id/">Private-ID</a> · Privacy-enhancing computation</li><li><a href="../../products/meta-whatsapp-advanced-chat-privacy/">Advanced Chat Privacy</a> · Consumer privacy</li><li><a href="../../products/meta-whatsapp-private-processing/">Private Processing</a> · AI / LLM privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

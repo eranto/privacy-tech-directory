@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Firefox built-in VPN: consumer privacy feature by Mozilla | Privacy Tech Directory</title>
-<meta name="description" content="Firefox built-in VPN: Free VPN inside Firefox that routes browser traffic through a proxy run by Fastly to hide the user&#x27;s IP address, with a monthly data…">
+<meta name="description" content="Firefox built-in VPN: Free VPN built into Firefox that routes browser traffic through a proxy server run by Fastly, so websites see the proxy&#x27;s location…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/mozilla-firefox-built-in-vpn/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Firefox built-in VPN: consumer privacy feature by Mozilla | Privacy Tech Directory">
-<meta property="og:description" content="Firefox built-in VPN: Free VPN inside Firefox that routes browser traffic through a proxy run by Fastly to hide the user&#x27;s IP address, with a monthly data…">
+<meta property="og:description" content="Firefox built-in VPN: Free VPN built into Firefox that routes browser traffic through a proxy server run by Fastly, so websites see the proxy&#x27;s location…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/mozilla-firefox-built-in-vpn/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Firefox built-in VPN", "description": "Free VPN inside Firefox that routes browser traffic through a proxy run by Fastly to hide the user's IP address, with a monthly data allowance.", "url": "https://www.firefox.com/en-US/features/browser-with-built-in-vpn-secure-browsing/", "applicationCategory": "Consumer privacy", "publisher": {"@type": "Organization", "name": "Mozilla"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/mozilla-firefox-built-in-vpn/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Firefox built-in VPN", "description": "Free VPN built into Firefox that routes browser traffic through a proxy server run by Fastly, so websites see the proxy's location instead of the user's IP address. It covers only browser traffic, not apps, downloads or system data, and HTTPS still encrypts the content. Users toggle it from the toolbar, set it per site and, from version 151, choose a server location. The free tier allows up to 50 GB a month; a paid VPN is offered for more.", "url": "https://www.firefox.com/en-US/features/browser-with-built-in-vpn-secure-browsing/", "applicationCategory": "Consumer privacy", "publisher": {"@type": "Organization", "name": "Mozilla"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/mozilla-firefox-built-in-vpn/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Firefox built-in VPN"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">FB</span>
   <div class="where">Mozilla · Feature</div>
   <h1>Firefox built-in VPN</h1>
-  <p class="lede">Free VPN inside Firefox that routes browser traffic through a proxy run by Fastly to hide the user&#x27;s IP address, with a monthly data allowance.</p>
+  <p class="lede">Free VPN built into Firefox that routes browser traffic through a proxy server run by Fastly, so websites see the proxy&#x27;s location instead of the user&#x27;s IP address. It covers only browser traffic, not apps, downloads or system data, and HTTPS still encrypts the content. Users toggle it from the toolbar, set it per site and, from version 151, choose a server location. The free tier allows up to 50 GB a month; a paid VPN is offered for more.</p>
   <div class="pills"><span class="p st-unclear"><span class="dot"></span>Preview</span><span class="p light">Consumer privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Mozilla</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Firefox</dd><dt>Category</dt><dd>Consumer privacy</dd><dt>Techniques</dt><dd>VPN, IP blinding</dd><dt>Stage</dt><dd>Preview</dd><dt>Public preview</dt><dd>Mar 2026</dd><dt>Product page</dt><dd><a href="https://www.firefox.com/en-US/features/browser-with-built-in-vpn-secure-browsing/" target="_blank" rel="noopener">firefox.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Mozilla</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Firefox</dd><dt>Category</dt><dd>Consumer privacy</dd><dt>Techniques</dt><dd>VPN, IP blinding, proxy routing</dd><dt>How it works</dt><dd>When enabled, the browser sends its traffic through a Fastly-run proxy server instead of directly to websites, which then see the proxy&#x27;s IP address and location.</dd><dt>For</dt><dd>Consumers: individuals</dd><dt>Design strategy</dt><dd>Hide (mix)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device; data left pseudonymous</dd><dt>Data it handles</dt><dd>browser traffic, IP address</dd><dt>Works with</dt><dd>Fastly</dd><dt>Pricing</dt><dd>Freemium</dd><dt>Stage</dt><dd>Preview</dd><dt>Public preview</dt><dd>Mar 2026</dd><dt>Product page</dt><dd><a href="https://www.firefox.com/en-US/features/browser-with-built-in-vpn-secure-browsing/" target="_blank" rel="noopener">firefox.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://www.firefox.com/en-US/features/browser-with-built-in-vpn-secure-browsing/" target="_blank" rel="noopener nofollow">https://www.firefox.com/en-US/features/browser-with-built-in-vpn-secure-browsing/</a> (product page, 2026-12-13)</li><li> <a href="https://blog.mozilla.org/en/firefox/built-in-vpn/" target="_blank" rel="noopener nofollow">https://blog.mozilla.org/en/firefox/built-in-vpn/</a> (2026-03-24 launch post (now firefox.com/en-US/blog/built-in-vpn/): &#x27;rolling out as a beta&#x27; on desktop in US, UK, Germany, France; Android 2026-07-28; iOS 2026-12-08, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Mozilla</h2><ul class="src"><li><a href="../../products/mozilla-enhanced-tracking-protection/">Enhanced Tracking Protection</a> · Consumer privacy</li><li><a href="../../products/mozilla-fingerprinting-protection/">Fingerprinting Protection</a> · Consumer privacy</li><li><a href="../../products/mozilla-firefox-relay/">Firefox Relay</a> · Consumer privacy</li><li><a href="../../products/mozilla-vpn/">Mozilla VPN</a> · Consumer privacy</li><li><a href="../../products/mozilla-total-cookie-protection/">Total Cookie Protection</a> · Consumer privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

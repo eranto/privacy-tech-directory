@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Venice: ai / llm privacy product by Venice.ai | Privacy Tech Directory</title>
-<meta name="description" content="Venice: Private AI service giving access to text, image, video and audio models that run privately or anonymized, with chats kept out of company servers.">
+<meta name="description" content="Venice: Chat, creation and API service for text, image, video and audio models in which every request passes through a proxy that does not store it, while…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/venice-ai-venice/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Venice: ai / llm privacy product by Venice.ai | Privacy Tech Directory">
-<meta property="og:description" content="Venice: Private AI service giving access to text, image, video and audio models that run privately or anonymized, with chats kept out of company servers.">
+<meta property="og:description" content="Venice: Chat, creation and API service for text, image, video and audio models in which every request passes through a proxy that does not store it, while…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/venice-ai-venice/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Venice", "description": "Private AI service giving access to text, image, video and audio models that run privately or anonymized, with chats kept out of company servers.", "url": "https://venice.ai/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Venice.ai"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/venice-ai-venice/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Venice", "description": "Chat, creation and API service for text, image, video and audio models in which every request passes through a proxy that does not store it, while conversation history stays on the user's device. Each model falls into one of four modes: anonymous access to third-party models, private inference with no data retention, inference in trusted execution environments verified by remote attestation, or end-to-end encryption decrypted only inside a TEE.", "url": "https://venice.ai/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Venice.ai"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/venice-ai-venice/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Venice"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">VE</span>
   <div class="where">Venice.ai · Product</div>
   <h1>Venice</h1>
-  <p class="lede">Private AI service giving access to text, image, video and audio models that run privately or anonymized, with chats kept out of company servers.</p>
+  <p class="lede">Chat, creation and API service for text, image, video and audio models in which every request passes through a proxy that does not store it, while conversation history stays on the user&#x27;s device. Each model falls into one of four modes: anonymous access to third-party models, private inference with no data retention, inference in trusted execution environments verified by remote attestation, or end-to-end encryption decrypted only inside a TEE.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/venice-ai/">Venice.ai</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>private inference, anonymized models</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://venice.ai/" target="_blank" rel="noopener">venice.ai</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://venice.ai/" target="_blank" rel="noopener nofollow">https://venice.ai/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/venice-ai/">Venice.ai</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>private inference, anonymized models, trusted execution environments, remote attestation, end-to-end encryption, zero data retention, proxying</dd><dt>How it works</dt><dd>Requests are relayed through a non-logging proxy to the model; in the TEE and E2EE modes inference runs in hardware enclaves of external partners, and in E2EE the prompt is encrypted on the device until it reaches the enclave.</dd><dt>For</dt><dd>Consumers and businesses: individuals, developers</dd><dt>Design strategy</dt><dd>Hide (dissociate, obfuscate); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device and the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>AI prompts and responses</dd><dt>Deployment</dt><dd>web app, API</dd><dt>Works with</dt><dd>OpenAI SDK, LangChain, Vercel AI, CrewAI</dd><dt>Pricing</dt><dd>Freemium</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://venice.ai/" target="_blank" rel="noopener">venice.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://venice.ai/" target="_blank" rel="noopener nofollow">https://venice.ai/</a> (product page, 2026-12-09)</li><li> <a href="https://venice.ai/privacy" target="_blank" rel="noopener nofollow">https://venice.ai/privacy</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

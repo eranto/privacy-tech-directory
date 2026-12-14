@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Personally identifiable information (PII) learning: data discovery / dspm feature by Akamai | Privacy Tech Directory</title>
-<meta name="description" content="Personally identifiable information (PII) learning: Finds the parameters in an organisation&#x27;s APIs that carry personally identifiable information, for APIs…">
+<meta name="description" content="Personally identifiable information (PII) learning: Flags API parameters that appear to carry email addresses, credit card numbers or Social Security…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/akamai-api-pii-learning/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Personally identifiable information (PII) learning: data discovery / dspm feature by Akamai | Privacy Tech Directory">
-<meta property="og:description" content="Personally identifiable information (PII) learning: Finds the parameters in an organisation&#x27;s APIs that carry personally identifiable information, for APIs…">
+<meta property="og:description" content="Personally identifiable information (PII) learning: Flags API parameters that appear to carry email addresses, credit card numbers or Social Security…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/akamai-api-pii-learning/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Personally identifiable information (PII) learning", "description": "Finds the parameters in an organisation's APIs that carry personally identifiable information, for APIs protected by an Akamai security configuration.", "url": "https://techdocs.akamai.com/api-definitions/docs/personally-identifiable-information-discovery", "applicationCategory": "Data discovery / DSPM", "publisher": {"@type": "Organization", "name": "Akamai"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/akamai-api-pii-learning/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Personally identifiable information (PII) learning", "description": "Flags API parameters that appear to carry email addresses, credit card numbers or Social Security numbers, based on traffic passing through Akamai's network, without showing the values. Works for APIs protected by an Akamai security configuration: registered APIs are watched continuously, while unregistered APIs found by API Discovery are checked in 35-day cycles.", "url": "https://techdocs.akamai.com/api-definitions/docs/personally-identifiable-information-discovery", "applicationCategory": "Data discovery / DSPM", "publisher": {"@type": "Organization", "name": "Akamai"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/akamai-api-pii-learning/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Personally identifiable information (PII) learning"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">PI</span>
   <div class="where">Akamai · Feature</div>
   <h1>Personally identifiable information (PII) learning</h1>
-  <p class="lede">Finds the parameters in an organisation&#x27;s APIs that carry personally identifiable information, for APIs protected by an Akamai security configuration.</p>
+  <p class="lede">Flags API parameters that appear to carry email addresses, credit card numbers or Social Security numbers, based on traffic passing through Akamai&#x27;s network, without showing the values. Works for APIs protected by an Akamai security configuration: registered APIs are watched continuously, while unregistered APIs found by API Discovery are checked in 35-day cycles.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Data discovery / DSPM</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Akamai</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Akamai API Definitions (Web App &amp; API Protection)</dd><dt>Category</dt><dd>Data discovery / DSPM</dd><dt>Techniques</dt><dd>PII detection, data discovery</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://techdocs.akamai.com/api-definitions/docs/personally-identifiable-information-discovery" target="_blank" rel="noopener">techdocs.akamai.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Akamai</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Akamai API Definitions (Web App &amp; API Protection)</dd><dt>Category</dt><dd>Data discovery / DSPM</dd><dt>Techniques</dt><dd>PII detection, data discovery, API discovery</dd><dt>How it works</dt><dd>The network inspects live API traffic, finds locations that look like supported PII types, and flags those parameters for review in Control Center, refreshing results daily.</dd><dt>For</dt><dd>Businesses: security teams</dd><dt>Design strategy</dt><dd>Demonstrate (record)</dd><dt>Approach</dt><dd>Privacy by policy, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>API traffic</dd><dt>Deployment</dt><dd>managed service</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://techdocs.akamai.com/api-definitions/docs/personally-identifiable-information-discovery" target="_blank" rel="noopener">techdocs.akamai.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://techdocs.akamai.com/api-definitions/docs/personally-identifiable-information-discovery" target="_blank" rel="noopener nofollow">https://techdocs.akamai.com/api-definitions/docs/personally-identifiable-information-discovery</a> (product page, 2026-12-13)</li></ul>
 </div>
 

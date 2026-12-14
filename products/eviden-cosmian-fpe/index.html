@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Format Preserving Encryption: de-identification &amp; vaults feature by Atos (Eviden) | Privacy Tech Directory</title>
-<meta name="description" content="Format Preserving Encryption: FPE-FF1 (NIST SP 800-38G) encryption that keeps the length and character set of the original data, for sensitive fields in…">
+<meta name="description" content="Format Preserving Encryption: Encrypts strings, floats and big integers with FPE-FF1 (NIST SP 800-38G) so the ciphertext keeps the length and character set…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/eviden-cosmian-fpe/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Format Preserving Encryption: de-identification &amp; vaults feature by Atos (Eviden) | Privacy Tech Directory">
-<meta property="og:description" content="Format Preserving Encryption: FPE-FF1 (NIST SP 800-38G) encryption that keeps the length and character set of the original data, for sensitive fields in…">
+<meta property="og:description" content="Format Preserving Encryption: Encrypts strings, floats and big integers with FPE-FF1 (NIST SP 800-38G) so the ciphertext keeps the length and character set…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/eviden-cosmian-fpe/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Format Preserving Encryption", "description": "FPE-FF1 (NIST SP 800-38G) encryption that keeps the length and character set of the original data, for sensitive fields in systems bound to a data format.", "url": "https://docs.cosmian.com/encrypt/format_preserving_encryption.html", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Atos (Eviden)"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/eviden-cosmian-fpe/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Format Preserving Encryption", "description": "Encrypts strings, floats and big integers with FPE-FF1 (NIST SP 800-38G) so the ciphertext keeps the length and character set of the input, such as a credit card number that stays numeric. The alphabet is picked from predefined sets (numeric, alphanumeric, hexadecimal, Chinese, Latin-1) or extended. Written in Rust and used through the open-source Cloudproof JavaScript and Python libraries; meant for fixed database schemas and legacy systems.", "url": "https://docs.cosmian.com/encrypt/format_preserving_encryption.html", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Atos (Eviden)"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/eviden-cosmian-fpe/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Format Preserving Encryption"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">FP</span>
   <div class="where">Atos (Eviden) · Feature</div>
   <h1>Format Preserving Encryption</h1>
-  <p class="lede">FPE-FF1 (NIST SP 800-38G) encryption that keeps the length and character set of the original data, for sensitive fields in systems bound to a data format.</p>
+  <p class="lede">Encrypts strings, floats and big integers with FPE-FF1 (NIST SP 800-38G) so the ciphertext keeps the length and character set of the input, such as a credit card number that stays numeric. The alphabet is picked from predefined sets (numeric, alphanumeric, hexadecimal, Chinese, Latin-1) or extended. Written in Rust and used through the open-source Cloudproof JavaScript and Python libraries; meant for fixed database schemas and legacy systems.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Atos (Eviden)</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Cosmian / Eviden data protection libraries</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>format-preserving encryption</dd><dt>Stage</dt><dd>Available</dd><dt>Formerly</dt><dd>cosmian</dd><dt>Product page</dt><dd><a href="https://docs.cosmian.com/encrypt/format_preserving_encryption.html" target="_blank" rel="noopener">docs.cosmian.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Atos (Eviden)</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Cosmian / Eviden data protection libraries</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>format-preserving encryption, FPE-FF1</dd><dt>How it works</dt><dd>FPE-FF1, a symmetric encryption mode, maps each value to a ciphertext over the same specified alphabet and length, with radix and digit limits for integers.</dd><dt>For</dt><dd>Businesses: developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate, dissociate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>database fields, credit card numbers, strings, integers</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Works with</dt><dd>npm, PyPI, Eviden KMS</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/Cosmian/cloudproof_rust" target="_blank" rel="noopener">Cosmian/cloudproof_rust</a> (last release Mar 2024)</dd><dt>Stage</dt><dd>Available</dd><dt>Formerly</dt><dd>cosmian</dd><dt>Product page</dt><dd><a href="https://docs.cosmian.com/encrypt/format_preserving_encryption.html" target="_blank" rel="noopener">docs.cosmian.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://docs.cosmian.com/encrypt/format_preserving_encryption.html" target="_blank" rel="noopener nofollow">https://docs.cosmian.com/encrypt/format_preserving_encryption.html</a> (product page, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Atos (Eviden)</h2><ul class="src"><li><a href="../../products/eviden-cosmian-anonymization/">Cosmian anonymization</a> · De-identification &amp; vaults</li><li><a href="../../products/eviden-cosmian-findex/">Cosmian Findex</a> · Privacy-enhancing computation</li><li><a href="../../products/eviden-enclave/">Eviden Enclave</a> · Privacy-enhancing computation</li><li><a href="../../products/eviden-vm/">Eviden VM</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

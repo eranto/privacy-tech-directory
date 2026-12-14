@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Silk - Privacy Pass Client: privacy engineering open source by Cloudflare | Privacy Tech Directory</title>
-<meta name="description" content="Silk - Privacy Pass Client: Browser extension for Chrome and Firefox that implements the client side of the Privacy Pass protocol, providing unlinkable…">
+<meta name="description" content="Silk - Privacy Pass Client: Browser extension for Chrome and Firefox that implements the client side of the Privacy Pass protocol, which issues unlinkable…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cloudflare-silk/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Silk - Privacy Pass Client: privacy engineering open source by Cloudflare | Privacy Tech Directory">
-<meta property="og:description" content="Silk - Privacy Pass Client: Browser extension for Chrome and Firefox that implements the client side of the Privacy Pass protocol, providing unlinkable…">
+<meta property="og:description" content="Silk - Privacy Pass Client: Browser extension for Chrome and Firefox that implements the client side of the Privacy Pass protocol, which issues unlinkable…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cloudflare-silk/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Silk - Privacy Pass Client", "description": "Browser extension for Chrome and Firefox that implements the client side of the Privacy Pass protocol, providing unlinkable cryptographic tokens.", "url": "https://github.com/cloudflare/pp-browser-extension", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Cloudflare"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cloudflare-silk/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Silk - Privacy Pass Client", "description": "Browser extension for Chrome and Firefox that implements the client side of the Privacy Pass protocol, which issues unlinkable cryptographic tokens. When a website requests a token, the extension opens a challenge from an attester (Cloudflare Research with Turnstile) and obtains a token once it is solved. It supports publicly verifiable tokens based on blind RSA; privately verifiable, batched and rate-limited tokens are in progress.", "url": "https://github.com/cloudflare/pp-browser-extension", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Cloudflare"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cloudflare-silk/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Silk - Privacy Pass Client"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">SP</span>
   <div class="where">Cloudflare · Open source</div>
   <h1>Silk - Privacy Pass Client</h1>
-  <p class="lede">Browser extension for Chrome and Firefox that implements the client side of the Privacy Pass protocol, providing unlinkable cryptographic tokens.</p>
+  <p class="lede">Browser extension for Chrome and Firefox that implements the client side of the Privacy Pass protocol, which issues unlinkable cryptographic tokens. When a website requests a token, the extension opens a challenge from an attester (Cloudflare Research with Turnstile) and obtains a token once it is solved. It supports publicly verifiable tokens based on blind RSA; privately verifiable, batched and rate-limited tokens are in progress.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy engineering</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Cloudflare</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>anonymous tokens, Privacy Pass</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://github.com/cloudflare/pp-browser-extension" target="_blank" rel="noopener">github.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Cloudflare</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>anonymous tokens, Privacy Pass, blind RSA signatures</dd><dt>How it works</dt><dd>After the user solves an attester&#x27;s challenge, the extension obtains a blind-signed token that it can later present to a website without linking the two events.</dd><dt>For</dt><dd>Consumers: individuals</dd><dt>Design strategy</dt><dd>Hide (dissociate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device; data left anonymous</dd><dt>Deployment</dt><dd>browser extension</dd><dt>Works with</dt><dd>Chrome, Firefox, Cloudflare Turnstile</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/cloudflare/pp-browser-extension" target="_blank" rel="noopener">cloudflare/pp-browser-extension</a> (license BSD-3-Clause, last release Jan 2024)</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://github.com/cloudflare/pp-browser-extension" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://github.com/cloudflare/pp-browser-extension" target="_blank" rel="noopener nofollow">https://github.com/cloudflare/pp-browser-extension</a> (product page, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Cloudflare</h2><ul class="src"><li><a href="../../products/cloudflare-ohttp-gateway/">Cloudflare OHTTP Gateway</a> · Privacy engineering</li><li><a href="../../products/cloudflare-ohttp-relay/">Cloudflare OHTTP Relay</a> · Privacy engineering</li><li><a href="../../products/cloudflare-web-analytics/">Cloudflare Web Analytics</a> · Privacy engineering</li><li><a href="../../products/cloudflare-ech/">Encrypted Client Hello (ECH)</a> · Privacy engineering</li><li><a href="../../products/cloudflare-odoh/">Oblivious DNS over HTTPS (ODoH)</a> · Privacy engineering</li><li><a href="../../products/cloudflare-privacy-pass/">Privacy Pass</a> · Privacy engineering</li><li><a href="../../products/cloudflare-privacy-proxy/">Privacy Proxy</a> · Privacy engineering</li><li><a href="../../products/cloudflare-privacy-gateway-server-go/">privacy-gateway-server-go</a> · Privacy engineering</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

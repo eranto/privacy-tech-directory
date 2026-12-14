@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NEAR AI Cloud: ai / llm privacy product by NEAR AI | Privacy Tech Directory</title>
-<meta name="description" content="NEAR AI Cloud: Private inference for open-weight models inside Intel and NVIDIA TEEs, returning a hardware-signed attestation with each response.">
+<meta name="description" content="NEAR AI Cloud: Runs open-weight language models inside trusted execution environments built on Intel TDX and NVIDIA confidential GPUs, so prompts and…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/near-ai-cloud/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="NEAR AI Cloud: ai / llm privacy product by NEAR AI | Privacy Tech Directory">
-<meta property="og:description" content="NEAR AI Cloud: Private inference for open-weight models inside Intel and NVIDIA TEEs, returning a hardware-signed attestation with each response.">
+<meta property="og:description" content="NEAR AI Cloud: Runs open-weight language models inside trusted execution environments built on Intel TDX and NVIDIA confidential GPUs, so prompts and…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/near-ai-cloud/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NEAR AI Cloud", "description": "Private inference for open-weight models inside Intel and NVIDIA TEEs, returning a hardware-signed attestation with each response.", "url": "https://near.ai/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "NEAR AI"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/near-ai-cloud/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NEAR AI Cloud", "description": "Runs open-weight language models inside trusted execution environments built on Intel TDX and NVIDIA confidential GPUs, so prompts and outputs are decrypted only inside the enclave and not readable by the host, operators or the provider. Each response is signed inside the enclave with a hardware attestation of the exact model and code, which users can check with an open verifier. Access is through an OpenAI-compatible API, priced per token.", "url": "https://near.ai/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "NEAR AI"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/near-ai-cloud/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "NEAR AI Cloud"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">NA</span>
   <div class="where">NEAR AI · Product</div>
   <h1>NEAR AI Cloud</h1>
-  <p class="lede">Private inference for open-weight models inside Intel and NVIDIA TEEs, returning a hardware-signed attestation with each response.</p>
+  <p class="lede">Runs open-weight language models inside trusted execution environments built on Intel TDX and NVIDIA confidential GPUs, so prompts and outputs are decrypted only inside the enclave and not readable by the host, operators or the provider. Each response is signed inside the enclave with a hardware attestation of the exact model and code, which users can check with an open verifier. Access is through an OpenAI-compatible API, priced per token.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/near-ai/">NEAR AI</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>TEE, attestation</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://near.ai/" target="_blank" rel="noopener">near.ai</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/near-ai/">NEAR AI</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>TEE, attestation, confidential computing, remote attestation</dd><dt>How it works</dt><dd>Prompts are sent over TLS and decrypted only inside an Intel TDX plus NVIDIA confidential-GPU enclave, which produces a cryptographic attestation quote binding the model and code that ran.</dd><dt>For</dt><dd>Businesses: AI builders, developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (isolate); Demonstrate (audit)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>AI prompts and outputs</dd><dt>Deployment</dt><dd>API, SaaS</dd><dt>Works with</dt><dd>OpenAI SDK, Brave Leo</dd><dt>Pricing</dt><dd>Paid</dd><dt>Source code</dt><dd><a href="https://github.com/nearai/cloud-api" target="_blank" rel="noopener">nearai/cloud-api</a> (last release Dec 2026)</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://near.ai/" target="_blank" rel="noopener">near.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://near.ai/" target="_blank" rel="noopener nofollow">https://near.ai/</a> (product page, 2026-12-09)</li></ul>
 </div>
 
