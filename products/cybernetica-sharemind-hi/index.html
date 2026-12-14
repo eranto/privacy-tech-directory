@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharemind HI: privacy-enhancing computation product by Cybernetica | Privacy Tech Directory</title>
-<meta name="description" content="Sharemind HI: Product for secure analysis of confidential data that runs inside trusted execution environments rather than on open servers.">
+<meta name="description" content="Sharemind HI: Development platform for confidential analysis of data from several parties on a central server, controlling which data and results each party…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cybernetica-sharemind-hi/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Sharemind HI: privacy-enhancing computation product by Cybernetica | Privacy Tech Directory">
-<meta property="og:description" content="Sharemind HI: Product for secure analysis of confidential data that runs inside trusted execution environments rather than on open servers.">
+<meta property="og:description" content="Sharemind HI: Development platform for confidential analysis of data from several parties on a central server, controlling which data and results each party…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cybernetica-sharemind-hi/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sharemind HI", "description": "Product for secure analysis of confidential data that runs inside trusted execution environments rather than on open servers.", "url": "https://cyber.ee/solutions/privacy-enhancement", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Cybernetica"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cybernetica-sharemind-hi/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sharemind HI", "description": "Development platform for confidential analysis of data from several parties on a central server, controlling which data and results each party sees. Analysis tasks run in Intel SGX enclaves or Intel TDX virtual machines, so the hardware enforces data protection even against system administrators, and attestation proves the server runs the correct software. Uses include batch analytics, outsourced model training and a partially encrypted database.", "url": "https://cyber.ee/solutions/privacy-enhancement", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Cybernetica"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cybernetica-sharemind-hi/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Sharemind HI"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">SH</span>
   <div class="where">Cybernetica · Product</div>
   <h1>Sharemind HI</h1>
-  <p class="lede">Product for secure analysis of confidential data that runs inside trusted execution environments rather than on open servers.</p>
+  <p class="lede">Development platform for confidential analysis of data from several parties on a central server, controlling which data and results each party sees. Analysis tasks run in Intel SGX enclaves or Intel TDX virtual machines, so the hardware enforces data protection even against system administrators, and attestation proves the server runs the correct software. Uses include batch analytics, outsourced model training and a partially encrypted database.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cybernetica/">Cybernetica</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>trusted execution environment</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cyber.ee/solutions/privacy-enhancement" target="_blank" rel="noopener">cyber.ee</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://cyber.ee/solutions/privacy-enhancement" target="_blank" rel="noopener nofollow">https://cyber.ee/solutions/privacy-enhancement</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cybernetica/">Cybernetica</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>trusted execution environment, Intel SGX, Intel TDX, attestation, partially encrypted database, pseudonymization</dd><dt>How it works</dt><dd>Task enclaves built on Intel SGX (and Intel TDX for isolated VMs) process the data, access is enforced per role and logged, and SGX attestation gives customers proof that the server runs the correct versions of Sharemind HI and its applications.</dd><dt>For</dt><dd>Businesses: data teams, researchers</dd><dt>Design strategy</dt><dd>Hide (obfuscate, restrict); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>health data, mobile network data, databases, logs</dd><dt>Works with</dt><dd>Intel SGX, UXP</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cyber.ee/solutions/privacy-enhancement" target="_blank" rel="noopener">cyber.ee</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://cyber.ee/solutions/privacy-enhancement" target="_blank" rel="noopener nofollow">https://cyber.ee/solutions/privacy-enhancement</a> (product page, 2026-12-09)</li><li> <a href="https://cyber.ee/products/sharemind-hi/" target="_blank" rel="noopener nofollow">https://cyber.ee/products/sharemind-hi/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Cybernetica</h2><ul class="src"><li><a href="../../products/cybernetica-rmind/">Rmind</a> · Privacy-enhancing computation</li><li><a href="../../products/cybernetica-sharemind-mpc/">Sharemind MPC</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

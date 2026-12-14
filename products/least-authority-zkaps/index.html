@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ZKAPs: privacy engineering open source by Least Authority | Privacy Tech Directory</title>
-<meta name="description" content="ZKAPs: Zero Knowledge Access Passes, an anonymous token-based authorization protocol that separates payment data from service-use data.">
+<meta name="description" content="ZKAPs: Anonymous, token-based authorization protocol that separates a customer&#x27;s payment data from data on how they use a service. A variation of Privacy…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/least-authority-zkaps/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="ZKAPs: privacy engineering open source by Least Authority | Privacy Tech Directory">
-<meta property="og:description" content="ZKAPs: Zero Knowledge Access Passes, an anonymous token-based authorization protocol that separates payment data from service-use data.">
+<meta property="og:description" content="ZKAPs: Anonymous, token-based authorization protocol that separates a customer&#x27;s payment data from data on how they use a service. A variation of Privacy…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/least-authority-zkaps/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ZKAPs", "description": "Zero Knowledge Access Passes, an anonymous token-based authorization protocol that separates payment data from service-use data.", "url": "https://leastauthority.com/product-development/", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Least Authority"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/least-authority-zkaps/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ZKAPs", "description": "Anonymous, token-based authorization protocol that separates a customer's payment data from data on how they use a service. A variation of Privacy Pass, it replaces proof-of-humanness with proof-of-payment: a payment server creates passes after payment, and an authorizer checks them when the service is used. Built for access control in Tahoe-LAFS for the PrivateStorage service, it uses Brave's Privacy Pass library over the Ristretto group.", "url": "https://leastauthority.com/product-development/", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Least Authority"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/least-authority-zkaps/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "ZKAPs"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">ZK</span>
   <div class="where">Least Authority · Open source</div>
   <h1>ZKAPs</h1>
-  <p class="lede">Zero Knowledge Access Passes, an anonymous token-based authorization protocol that separates payment data from service-use data.</p>
+  <p class="lede">Anonymous, token-based authorization protocol that separates a customer&#x27;s payment data from data on how they use a service. A variation of Privacy Pass, it replaces proof-of-humanness with proof-of-payment: a payment server creates passes after payment, and an authorizer checks them when the service is used. Built for access control in Tahoe-LAFS for the PrivateStorage service, it uses Brave&#x27;s Privacy Pass library over the Ristretto group.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy engineering</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/least-authority/">Least Authority</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>zero-knowledge proofs, Privacy Pass</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://leastauthority.com/product-development/" target="_blank" rel="noopener">leastauthority.com</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://leastauthority.com/product-development/" target="_blank" rel="noopener nofollow">https://leastauthority.com/product-development/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/least-authority/">Least Authority</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>zero-knowledge proofs, Privacy Pass, Ristretto group</dd><dt>How it works</dt><dd>After payment is verified, the Payment Server issues unlinkable access passes to the user, which the ZKAPs Authorizer later redeems and checks without tying use back to the payer.</dd><dt>For</dt><dd>Businesses: developers</dd><dt>Design strategy</dt><dd>Hide (dissociate); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left anonymous</dd><dt>Data it handles</dt><dd>payment data, service-use data</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Works with</dt><dd>Tahoe-LAFS, PrivateStorage</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/PrivateStorageio/ZKAPAuthorizer" target="_blank" rel="noopener">PrivateStorageio/ZKAPAuthorizer</a></dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://leastauthority.com/product-development/" target="_blank" rel="noopener">leastauthority.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://leastauthority.com/product-development/" target="_blank" rel="noopener nofollow">https://leastauthority.com/product-development/</a> (product page, 2026-12-09)</li><li> <a href="https://leastauthority.com/product-development/zkaps/" target="_blank" rel="noopener nofollow">https://leastauthority.com/product-development/zkaps/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Least Authority</h2><ul class="src"><li><a href="../../products/least-authority-privatestorage/">PrivateStorage</a> · Consumer privacy</li><li><a href="../../products/least-authority-winden/">Winden</a> · Consumer privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

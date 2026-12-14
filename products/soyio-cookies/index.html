@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cookies: consent management feature by Soyio | Privacy Tech Directory</title>
-<meta name="description" content="Cookies: Scans a site&#x27;s cookies, holds optional scripts until the visitor decides, and records which banner version they saw.">
+<meta name="description" content="Cookies: Crawls a site&#x27;s public pages before and after consent to build a cookie inventory with suggested categories and providers, publishes a branded…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/soyio-cookies/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Cookies: consent management feature by Soyio | Privacy Tech Directory">
-<meta property="og:description" content="Cookies: Scans a site&#x27;s cookies, holds optional scripts until the visitor decides, and records which banner version they saw.">
+<meta property="og:description" content="Cookies: Crawls a site&#x27;s public pages before and after consent to build a cookie inventory with suggested categories and providers, publishes a branded…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/soyio-cookies/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cookies", "description": "Scans a site's cookies, holds optional scripts until the visitor decides, and records which banner version they saw.", "url": "https://soyio.id/en", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "Soyio"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/soyio-cookies/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cookies", "description": "Crawls a site's public pages before and after consent to build a cookie inventory with suggested categories and providers, publishes a branded banner with accept, reject and customize given equal weight, and holds optional scripts until the visitor decides. Each decision is stored with the date, chosen categories and the exact banner version, with an integrity hash. It installs by script tag or Google Tag Manager and sends Consent Mode signals.", "url": "https://soyio.id/en", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "Soyio"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/soyio-cookies/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Cookies"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">CO</span>
   <div class="where">Soyio · Feature</div>
   <h1>Cookies</h1>
-  <p class="lede">Scans a site&#x27;s cookies, holds optional scripts until the visitor decides, and records which banner version they saw.</p>
+  <p class="lede">Crawls a site&#x27;s public pages before and after consent to build a cookie inventory with suggested categories and providers, publishes a branded banner with accept, reject and customize given equal weight, and holds optional scripts until the visitor decides. Each decision is stored with the date, chosen categories and the exact banner version, with an integrity hash. It installs by script tag or Google Tag Manager and sends Consent Mode signals.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Consent management</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/soyio/">Soyio</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Soyio</dd><dt>Category</dt><dd>Consent management</dd><dt>Techniques</dt><dd>cookie scanning, script blocking</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://soyio.id/en" target="_blank" rel="noopener">soyio.id</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://soyio.id/en" target="_blank" rel="noopener nofollow">https://soyio.id/en</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/soyio/">Soyio</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Soyio</dd><dt>Category</dt><dd>Consent management</dd><dt>Techniques</dt><dd>cookie scanning, script blocking, integrity hash, consent records</dd><dt>How it works</dt><dd>Optional scripts are tagged by category and stay on hold until the visitor accepts that category, and each decision is recorded against the banner version with an integrity hash.</dd><dt>For</dt><dd>Businesses: publishers and app makers</dd><dt>Design strategy</dt><dd>Control (consent); Inform (supply); Demonstrate (record)</dd><dt>Approach</dt><dd>Privacy by policy, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>cookies, consent records</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Works with</dt><dd>Google Tag Manager, Google Consent Mode</dd><dt>Regulations named</dt><dd>Chile Law 21.719</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://soyio.id/en" target="_blank" rel="noopener">soyio.id</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://soyio.id/en" target="_blank" rel="noopener nofollow">https://soyio.id/en</a> (product page, 2026-12-09)</li><li> <a href="https://soyio.id/en/cookies" target="_blank" rel="noopener nofollow">https://soyio.id/en/cookies</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Soyio</h2><ul class="src"><li><a href="../../products/soyio-consent/">Consent</a> · Consent management</li><li><a href="../../products/soyio-consent-forms/">Consent forms</a> · Consent management</li><li><a href="../../products/soyio-exclusion-lists/">Exclusion lists</a> · Consent management</li><li><a href="../../products/soyio-prisma-ai/">Prisma AI</a> · Privacy program &amp; compliance</li><li><a href="../../products/soyio-rights-manager/">Rights Manager</a> · Data subject rights &amp; mapping</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

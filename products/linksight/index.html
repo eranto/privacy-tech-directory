@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linksight: privacy-enhancing computation product by Linksight | Privacy Tech Directory</title>
-<meta name="description" content="Linksight: Platform for setting up data collaborations between organisations that run joint analyses without sharing the underlying data.">
+<meta name="description" content="Linksight: Platform for joint analysis across organizations, each keeping its data on its own premises. Each organization runs a data station that encrypts…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/linksight/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Linksight: privacy-enhancing computation product by Linksight | Privacy Tech Directory">
-<meta property="og:description" content="Linksight: Platform for setting up data collaborations between organisations that run joint analyses without sharing the underlying data.">
+<meta property="og:description" content="Linksight: Platform for joint analysis across organizations, each keeping its data on its own premises. Each organization runs a data station that encrypts…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/linksight/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Linksight", "description": "Platform for setting up data collaborations between organisations that run joint analyses without sharing the underlying data.", "url": "https://www.linksight.nl/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Linksight"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/linksight/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Linksight", "description": "Platform for joint analysis across organizations, each keeping its data on its own premises. Each organization runs a data station that encrypts its data, and the stations compute together using secure multiparty computation, homomorphic encryption, private set intersection for record matching, or federated learning, with automatic disclosure control on outputs. Data stewards set the rules; data scientists see only results.", "url": "https://www.linksight.nl/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Linksight"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/linksight/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Linksight"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">LI</span>
   <div class="where">Linksight · Product</div>
   <h1>Linksight</h1>
-  <p class="lede">Platform for setting up data collaborations between organisations that run joint analyses without sharing the underlying data.</p>
+  <p class="lede">Platform for joint analysis across organizations, each keeping its data on its own premises. Each organization runs a data station that encrypts its data, and the stations compute together using secure multiparty computation, homomorphic encryption, private set intersection for record matching, or federated learning, with automatic disclosure control on outputs. Data stewards set the rules; data scientists see only results.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/linksight/">Linksight</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>privacy-preserving analytics, encrypted data</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.linksight.nl/" target="_blank" rel="noopener">linksight.nl</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.linksight.nl/" target="_blank" rel="noopener nofollow">https://www.linksight.nl/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/linksight/">Linksight</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>privacy-preserving analytics, encrypted data, secret sharing, audit logging</dd><dt>How it works</dt><dd>Data stations at each organization encrypt local data and connect directly to one another to run the computation jointly, and the platform refuses analyses outside the rules the participants have set.</dd><dt>For</dt><dd>Businesses: data teams, researchers</dd><dt>Design strategy</dt><dd>Separate (distribute); Hide (obfuscate); Abstract (group)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left anonymous</dd><dt>Deployment</dt><dd>self-hosted, API</dd><dt>Works with</dt><dd>Python</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.linksight.nl/" target="_blank" rel="noopener">linksight.nl</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.linksight.nl/" target="_blank" rel="noopener nofollow">https://www.linksight.nl/</a> (product page, 2026-12-09)</li><li> <a href="https://www.linksight.nl/platform/" target="_blank" rel="noopener nofollow">https://www.linksight.nl/platform/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Linksight</h2><ul class="src"><li><a href="../../products/linksight-analysis-hub/">Analysis Hub</a> · Privacy-enhancing computation</li><li><a href="../../products/linksight-governance-hub/">Governance Hub</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

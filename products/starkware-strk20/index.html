@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STRK20: privacy blockchains / zk feature by StarkWare | Privacy Tech Directory</title>
-<meta name="description" content="STRK20: Token standard on Starknet that keeps balances and transfers shielded while retaining access to existing DeFi liquidity.">
+<meta name="description" content="STRK20: Privacy standard for assets on Starknet: users shield tokens from public to private mode and can then transfer them privately to anyone or swap them…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/starkware-strk20/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="STRK20: privacy blockchains / zk feature by StarkWare | Privacy Tech Directory">
-<meta property="og:description" content="STRK20: Token standard on Starknet that keeps balances and transfers shielded while retaining access to existing DeFi liquidity.">
+<meta property="og:description" content="STRK20: Privacy standard for assets on Starknet: users shield tokens from public to private mode and can then transfer them privately to anyone or swap them…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/starkware-strk20/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "STRK20", "description": "Token standard on Starknet that keeps balances and transfers shielded while retaining access to existing DeFi liquidity.", "url": "https://starkware.co/", "applicationCategory": "Privacy blockchains / ZK", "publisher": {"@type": "Organization", "name": "StarkWare"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/starkware-strk20/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "STRK20", "description": "Privacy standard for assets on Starknet: users shield tokens from public to private mode and can then transfer them privately to anyone or swap them privately, using the same liquidity and execution as public markets. Private swaps, the first live use case, run from compatible wallets through STRK20's privacy pool. Built on STARK proofs.", "url": "https://starkware.co/", "applicationCategory": "Privacy blockchains / ZK", "publisher": {"@type": "Organization", "name": "StarkWare"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/starkware-strk20/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "STRK20"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">ST</span>
   <div class="where">StarkWare · Feature</div>
   <h1>STRK20</h1>
-  <p class="lede">Token standard on Starknet that keeps balances and transfers shielded while retaining access to existing DeFi liquidity.</p>
+  <p class="lede">Privacy standard for assets on Starknet: users shield tokens from public to private mode and can then transfer them privately to anyone or swap them privately, using the same liquidity and execution as public markets. Private swaps, the first live use case, run from compatible wallets through STRK20&#x27;s privacy pool. Built on STARK proofs.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy blockchains / ZK</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/starkware/">StarkWare</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Starknet</dd><dt>Category</dt><dd>Privacy blockchains / ZK</dd><dt>Techniques</dt><dd>STARK proofs, shielded transfers</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://starkware.co/" target="_blank" rel="noopener">starkware.co</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://starkware.co/" target="_blank" rel="noopener nofollow">https://starkware.co/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/starkware/">StarkWare</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Starknet</dd><dt>Category</dt><dd>Privacy blockchains / ZK</dd><dt>Techniques</dt><dd>STARK proofs, shielded transfers, shielded pool</dd><dt>How it works</dt><dd>Shielding moves assets from public mode into a privacy pool, where shielded balances can be transferred and swapped without exposing each action onchain, with STARK proofs keeping sensitive information private.</dd><dt>For</dt><dd>Consumers and businesses: individuals, financial services, developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate, mix)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device and a service hosting people&#x27;s data; data left pseudonymous</dd><dt>Data it handles</dt><dd>financial transactions</dd><dt>Deployment</dt><dd>browser extension</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://starkware.co/" target="_blank" rel="noopener">starkware.co</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://starkware.co/" target="_blank" rel="noopener nofollow">https://starkware.co/</a> (product page, 2026-12-09)</li><li> <a href="https://starkware.co/blog/practical-privacy-onchain/" target="_blank" rel="noopener nofollow">https://starkware.co/blog/practical-privacy-onchain/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

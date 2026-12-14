@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Winden: consumer privacy open source by Least Authority | Privacy Tech Directory</title>
-<meta name="description" content="Winden: End-to-end encrypted, identity-free large file transfer built on Magic Wormhole, with files never stored on servers.">
+<meta name="description" content="Winden: Sends large files directly from one device to another with end-to-end encryption, without accounts, sign-up or log-in. The sender generates a short…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/least-authority-winden/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Winden: consumer privacy open source by Least Authority | Privacy Tech Directory">
-<meta property="og:description" content="Winden: End-to-end encrypted, identity-free large file transfer built on Magic Wormhole, with files never stored on servers.">
+<meta property="og:description" content="Winden: Sends large files directly from one device to another with end-to-end encryption, without accounts, sign-up or log-in. The sender generates a short…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/least-authority-winden/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Winden", "description": "End-to-end encrypted, identity-free large file transfer built on Magic Wormhole, with files never stored on servers.", "url": "https://leastauthority.com/product-development/", "applicationCategory": "Consumer privacy", "publisher": {"@type": "Organization", "name": "Least Authority"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/least-authority-winden/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Winden", "description": "Sends large files directly from one device to another with end-to-end encryption, without accounts, sign-up or log-in. The sender generates a short code or link for the receiver, both must be online at the same time, and files pass peer-to-peer or through a transit relay without being stored on a server. It works in any web browser, is built on the Magic Wormhole protocol with SPAKE2, and is in beta.", "url": "https://leastauthority.com/product-development/", "applicationCategory": "Consumer privacy", "publisher": {"@type": "Organization", "name": "Least Authority"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/least-authority-winden/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Winden"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">WI</span>
   <div class="where">Least Authority · Open source</div>
   <h1>Winden</h1>
-  <p class="lede">End-to-end encrypted, identity-free large file transfer built on Magic Wormhole, with files never stored on servers.</p>
+  <p class="lede">Sends large files directly from one device to another with end-to-end encryption, without accounts, sign-up or log-in. The sender generates a short code or link for the receiver, both must be online at the same time, and files pass peer-to-peer or through a transit relay without being stored on a server. It works in any web browser, is built on the Magic Wormhole protocol with SPAKE2, and is in beta.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Consumer privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/least-authority/">Least Authority</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Consumer privacy</dd><dt>Techniques</dt><dd>end-to-end encryption, Magic Wormhole</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://leastauthority.com/product-development/" target="_blank" rel="noopener">leastauthority.com</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://leastauthority.com/product-development/" target="_blank" rel="noopener nofollow">https://leastauthority.com/product-development/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/least-authority/">Least Authority</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Consumer privacy</dd><dt>Techniques</dt><dd>end-to-end encryption, Magic Wormhole, SPAKE2</dd><dt>How it works</dt><dd>Two devices connect using a short human-pronounceable code, the SPAKE2 protocol ensures only sender and recipient can read the data, and the file is sent ephemerally peer-to-peer or through a transit relay.</dd><dt>For</dt><dd>Consumers: individuals</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Minimise (exclude, destroy)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device</dd><dt>Data it handles</dt><dd>files</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Source code</dt><dd><a href="https://github.com/LeastAuthority/winden" target="_blank" rel="noopener">LeastAuthority/winden</a> (license MIT, last release Jan 2023)</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://leastauthority.com/product-development/" target="_blank" rel="noopener">leastauthority.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://leastauthority.com/product-development/" target="_blank" rel="noopener nofollow">https://leastauthority.com/product-development/</a> (product page, 2026-12-09)</li><li> <a href="https://leastauthority.com/product-development/winden/" target="_blank" rel="noopener nofollow">https://leastauthority.com/product-development/winden/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Least Authority</h2><ul class="src"><li><a href="../../products/least-authority-privatestorage/">PrivateStorage</a> · Consumer privacy</li><li><a href="../../products/least-authority-zkaps/">ZKAPs</a> · Privacy engineering</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

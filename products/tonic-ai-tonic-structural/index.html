@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tonic Structural: de-identification &amp; vaults product by Tonic.ai | Privacy Tech Directory</title>
-<meta name="description" content="Tonic Structural: De-identifies structured data such as production databases, including masking and subsetting, for test and development use.">
+<meta name="description" content="Tonic Structural: Detects PII and PHI in structured and semi-structured data and masks or synthesizes values consistently, so relationships and referential…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/tonic-ai-tonic-structural/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Tonic Structural: de-identification &amp; vaults product by Tonic.ai | Privacy Tech Directory">
-<meta property="og:description" content="Tonic Structural: De-identifies structured data such as production databases, including masking and subsetting, for test and development use.">
+<meta property="og:description" content="Tonic Structural: Detects PII and PHI in structured and semi-structured data and masks or synthesizes values consistently, so relationships and referential…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/tonic-ai-tonic-structural/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tonic Structural", "description": "De-identifies structured data such as production databases, including masking and subsetting, for test and development use.", "url": "https://www.tonic.ai/", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Tonic.ai"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/tonic-ai-tonic-structural/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tonic Structural", "description": "Detects PII and PHI in structured and semi-structured data and masks or synthesizes values consistently, so relationships and referential integrity survive across test and development environments. It also cuts production databases into smaller, coherent subsets and provisions isolated test databases on demand. Native connectors cover relational and NoSQL databases, warehouses, lakehouses and files; it runs self-hosted or in Tonic's cloud.", "url": "https://www.tonic.ai/", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Tonic.ai"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/tonic-ai-tonic-structural/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Tonic Structural"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">TS</span>
   <div class="where">Tonic.ai · Product</div>
   <h1>Tonic Structural</h1>
-  <p class="lede">De-identifies structured data such as production databases, including masking and subsetting, for test and development use.</p>
+  <p class="lede">Detects PII and PHI in structured and semi-structured data and masks or synthesizes values consistently, so relationships and referential integrity survive across test and development environments. It also cuts production databases into smaller, coherent subsets and provisions isolated test databases on demand. Native connectors cover relational and NoSQL databases, warehouses, lakehouses and files; it runs self-hosted or in Tonic&#x27;s cloud.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/tonic-ai/">Tonic.ai</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>data masking, data subsetting, synthetic data</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.tonic.ai/" target="_blank" rel="noopener">tonic.ai</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.tonic.ai/" target="_blank" rel="noopener nofollow">https://www.tonic.ai/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/tonic-ai/">Tonic.ai</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>data masking, data subsetting, synthetic data, PII discovery, consistent masking, referential integrity preservation</dd><dt>How it works</dt><dd>Scans the source schema for sensitive data types, applies recommended generators that mask or synthesize each column consistently, and writes de-identified copies or subsets to target databases.</dd><dt>For</dt><dd>Businesses: developers, data teams, financial services, healthcare</dd><dt>Design strategy</dt><dd>Hide (dissociate); Abstract (perturb); Minimise (select)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>files</dd><dt>Deployment</dt><dd>self-hosted, SaaS, API</dd><dt>Works with</dt><dd>Snowflake</dd><dt>Regulations named</dt><dd>HIPAA Safe Harbor</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.tonic.ai/" target="_blank" rel="noopener">tonic.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.tonic.ai/" target="_blank" rel="noopener nofollow">https://www.tonic.ai/</a> (product page, 2026-12-09)</li><li> <a href="https://www.tonic.ai/products/tonic-structural" target="_blank" rel="noopener nofollow">https://www.tonic.ai/products/tonic-structural</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Tonic.ai</h2><ul class="src"><li><a href="../../products/tonic-ai-tonic-textual/">Tonic Textual</a> · De-identification &amp; vaults</li><li><a href="../../products/tonic-ai-tonic-fabricate/">Tonic Fabricate</a> · Synthetic data</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

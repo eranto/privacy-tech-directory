@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linux SVSM (Secure VM Service Module): privacy-enhancing computation open source by AMD | Privacy Tech Directory</title>
-<meta name="description" content="Linux SVSM (Secure VM Service Module): Rust implementation of a Secure VM Service Module that provides secure services to SEV-SNP confidential VM guests.">
+<meta name="description" content="Linux SVSM (Secure VM Service Module): Rust implementation of a Secure VM Service Module for AMD SEV-SNP confidential VMs. It runs at the highest VM…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/amd-linux-svsm/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Linux SVSM (Secure VM Service Module): privacy-enhancing computation open source by AMD | Privacy Tech Directory">
-<meta property="og:description" content="Linux SVSM (Secure VM Service Module): Rust implementation of a Secure VM Service Module that provides secure services to SEV-SNP confidential VM guests.">
+<meta property="og:description" content="Linux SVSM (Secure VM Service Module): Rust implementation of a Secure VM Service Module for AMD SEV-SNP confidential VMs. It runs at the highest VM…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/amd-linux-svsm/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Linux SVSM (Secure VM Service Module)", "description": "Rust implementation of a Secure VM Service Module that provides secure services to SEV-SNP confidential VM guests.", "url": "https://github.com/AMDESE/linux-svsm", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "AMD"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/amd-linux-svsm/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Linux SVSM (Secure VM Service Module)", "description": "Rust implementation of a Secure VM Service Module for AMD SEV-SNP confidential VMs. It runs at the highest VM privilege level (VMPL0) and offers a guest communication interface so that guests can offload sensitive operations, such as changing access permissions on protected pages, to it; the privilege separation also allows a virtual TPM. No longer actively developed: users are directed to COCONUT SVSM.", "url": "https://github.com/AMDESE/linux-svsm", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "AMD"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/amd-linux-svsm/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Linux SVSM (Secure VM Service Module)"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">LS</span>
   <div class="where">AMD · Open source</div>
   <h1>Linux SVSM (Secure VM Service Module)</h1>
-  <p class="lede">Rust implementation of a Secure VM Service Module that provides secure services to SEV-SNP confidential VM guests.</p>
+  <p class="lede">Rust implementation of a Secure VM Service Module for AMD SEV-SNP confidential VMs. It runs at the highest VM privilege level (VMPL0) and offers a guest communication interface so that guests can offload sensitive operations, such as changing access permissions on protected pages, to it; the privilege separation also allows a virtual TPM. No longer actively developed: users are directed to COCONUT SVSM.</p>
   <div class="pills"><span class="p st-shut"><span class="dot"></span>Discontinued</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>AMD</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>TEE</dd><dt>Stage</dt><dd>Discontinued</dd><dt>Product page</dt><dd><a href="https://github.com/AMDESE/linux-svsm" target="_blank" rel="noopener">github.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>AMD</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>TEE, AMD SEV-SNP</dd><dt>How it works</dt><dd>Running at VMPL0 under AMD SEV-SNP, the module performs privileged operations that are architecturally impossible for guests at lower privilege levels and serves them through a guest communication interface.</dd><dt>For</dt><dd>Businesses: developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Deployment</dt><dd>self-hosted</dd><dt>Works with</dt><dd>QEMU, OVMF</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/AMDESE/linux-svsm" target="_blank" rel="noopener">AMDESE/linux-svsm</a> (license MIT)</dd><dt>Stage</dt><dd>Discontinued</dd><dt>Product page</dt><dd><a href="https://github.com/AMDESE/linux-svsm" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://github.com/AMDESE/linux-svsm" target="_blank" rel="noopener nofollow">https://github.com/AMDESE/linux-svsm</a> (product page, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from AMD</h2><ul class="src"><li><a href="../../products/amd-sev/">AMD Secure Encrypted Virtualization (SEV)</a> · Privacy-enhancing computation</li><li><a href="../../products/amd-sev-tool/">AMD SEV Tool</a> · Privacy-enhancing computation</li><li><a href="../../products/amd-sev-es/">AMD SEV-ES (Encrypted State)</a> · Privacy-enhancing computation</li><li><a href="../../products/amd-sev-snp/">AMD SEV-SNP (Secure Nested Paging)</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

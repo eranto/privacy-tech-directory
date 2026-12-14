@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ShardSecure MCP: ai / llm privacy feature by ShardSecure | Privacy Tech Directory</title>
-<meta name="description" content="ShardSecure MCP: Server giving AI agents least-privilege data access with identity-aware dynamic redaction so models never see raw data.">
+<meta name="description" content="ShardSecure MCP: Gateway (Model Context Protocol Secure Gateway) that sits between authenticated AI agents or users and protected data, enforces…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/shardsecure-mcp/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="ShardSecure MCP: ai / llm privacy feature by ShardSecure | Privacy Tech Directory">
-<meta property="og:description" content="ShardSecure MCP: Server giving AI agents least-privilege data access with identity-aware dynamic redaction so models never see raw data.">
+<meta property="og:description" content="ShardSecure MCP: Gateway (Model Context Protocol Secure Gateway) that sits between authenticated AI agents or users and protected data, enforces…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/shardsecure-mcp/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ShardSecure MCP", "description": "Server giving AI agents least-privilege data access with identity-aware dynamic redaction so models never see raw data.", "url": "https://shardsecure.com/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "ShardSecure"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/shardsecure-mcp/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ShardSecure MCP", "description": "Gateway (Model Context Protocol Secure Gateway) that sits between authenticated AI agents or users and protected data, enforces least-privilege policies at the data level, and injects only the minimum authorized context into the model. It redacts or masks data based on the requester's identity and returns only authorized fragments, never full documents. Runs as Docker containers or an OVA appliance, with AWS S3 and SharePoint as sources.", "url": "https://shardsecure.com/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "ShardSecure"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/shardsecure-mcp/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "ShardSecure MCP"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">SM</span>
   <div class="where">ShardSecure · Feature</div>
   <h1>ShardSecure MCP</h1>
-  <p class="lede">Server giving AI agents least-privilege data access with identity-aware dynamic redaction so models never see raw data.</p>
+  <p class="lede">Gateway (Model Context Protocol Secure Gateway) that sits between authenticated AI agents or users and protected data, enforces least-privilege policies at the data level, and injects only the minimum authorized context into the model. It redacts or masks data based on the requester&#x27;s identity and returns only authorized fragments, never full documents. Runs as Docker containers or an OVA appliance, with AWS S3 and SharePoint as sources.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/shardsecure/">ShardSecure</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>ShardSecure</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>dynamic redaction, least privilege</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://shardsecure.com/" target="_blank" rel="noopener">shardsecure.com</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://shardsecure.com/" target="_blank" rel="noopener nofollow">https://shardsecure.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/shardsecure/">ShardSecure</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>ShardSecure</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>dynamic redaction, least privilege, Model Context Protocol, data fragmentation, zero trust</dd><dt>How it works</dt><dd>Each MCP query passes a policy and identity check, after which object-level metadata is used to retrieve only authorized data, redacted per identity, for injection into the model&#x27;s context.</dd><dt>For</dt><dd>Businesses: AI builders, security teams</dd><dt>Design strategy</dt><dd>Hide (restrict, dissociate); Enforce (uphold); Minimise (select)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>unstructured data, documents</dd><dt>Deployment</dt><dd>self-hosted</dd><dt>Works with</dt><dd>Auth0, Okta, Ping, Keycloak, ForgeRock, AWS S3, Microsoft SharePoint</dd><dt>Regulations named</dt><dd>GDPR, HIPAA</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://shardsecure.com/" target="_blank" rel="noopener">shardsecure.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://shardsecure.com/" target="_blank" rel="noopener nofollow">https://shardsecure.com/</a> (product page, 2026-12-09)</li><li> <a href="https://shardsecure.com/mcp-server" target="_blank" rel="noopener nofollow">https://shardsecure.com/mcp-server</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from ShardSecure</h2><ul class="src"><li><a href="../../products/shardsecure/">ShardSecure</a> · De-identification &amp; vaults</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

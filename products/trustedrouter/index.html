@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TrustedRouter: ai / llm privacy product by TrustedRouter | Privacy Tech Directory</title>
-<meta name="description" content="TrustedRouter: Gateway to many AI models through one OpenAI-compatible API, with end-to-end encrypted routes for confidential runs.">
+<meta name="description" content="TrustedRouter: Routes requests to 900+ AI models from many providers through one OpenAI-compatible API, without logging prompt or output content. Each route…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/trustedrouter/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="TrustedRouter: ai / llm privacy product by TrustedRouter | Privacy Tech Directory">
-<meta property="og:description" content="TrustedRouter: Gateway to many AI models through one OpenAI-compatible API, with end-to-end encrypted routes for confidential runs.">
+<meta property="og:description" content="TrustedRouter: Routes requests to 900+ AI models from many providers through one OpenAI-compatible API, without logging prompt or output content. Each route…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/trustedrouter/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TrustedRouter", "description": "Gateway to many AI models through one OpenAI-compatible API, with end-to-end encrypted routes for confidential runs.", "url": "https://trustedrouter.com/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "TrustedRouter"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/trustedrouter/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TrustedRouter", "description": "Routes requests to 900+ AI models from many providers through one OpenAI-compatible API, without logging prompt or output content. Each route is labeled with its retention and privacy tier, such as zero data retention or end-to-end encryption, and a request can require a minimum privacy level; if no route meets it, the request stops instead of falling back. The gateway runs in a trusted execution environment and its source is public.", "url": "https://trustedrouter.com/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "TrustedRouter"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/trustedrouter/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "TrustedRouter"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">TR</span>
   <div class="where">TrustedRouter · Product</div>
   <h1>TrustedRouter</h1>
-  <p class="lede">Gateway to many AI models through one OpenAI-compatible API, with end-to-end encrypted routes for confidential runs.</p>
+  <p class="lede">Routes requests to 900+ AI models from many providers through one OpenAI-compatible API, without logging prompt or output content. Each route is labeled with its retention and privacy tier, such as zero data retention or end-to-end encryption, and a request can require a minimum privacy level; if no route meets it, the request stops instead of falling back. The gateway runs in a trusted execution environment and its source is public.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/trustedrouter/">TrustedRouter</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>end-to-end encryption, zero data retention</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://trustedrouter.com/" target="_blank" rel="noopener">trustedrouter.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/trustedrouter/">TrustedRouter</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>end-to-end encryption, zero data retention, TEE, attestation</dd><dt>How it works</dt><dd>Prompts pass through a gateway running in a Trusted Execution Environment that publishes attestation evidence tying the running image to its public source, and requests fail closed if attestation or the privacy minimum is not met.</dd><dt>For</dt><dd>Businesses: developers, AI builders</dd><dt>Design strategy</dt><dd>Minimise (exclude); Hide (obfuscate); Enforce (uphold)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>prompts, model outputs</dd><dt>Deployment</dt><dd>API, library/SDK</dd><dt>Works with</dt><dd>OpenAI SDK, Claude Code</dd><dt>Pricing</dt><dd>Paid</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://trustedrouter.com/" target="_blank" rel="noopener">trustedrouter.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://trustedrouter.com/" target="_blank" rel="noopener nofollow">https://trustedrouter.com/</a> (product page, 2026-12-09)</li></ul>
 </div>
 

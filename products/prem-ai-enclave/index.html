@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enclave: ai / llm privacy product by Prem AI | Privacy Tech Directory</title>
-<meta name="description" content="Enclave: API for running open models on encrypted GPUs with hardware-verified attestation, so inference data stays private.">
+<meta name="description" content="Enclave: OpenAI-compatible inference API for open models in which every payload is processed in isolated enclaves with keys only the customer controls, and…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/prem-ai-enclave/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Enclave: ai / llm privacy product by Prem AI | Privacy Tech Directory">
-<meta property="og:description" content="Enclave: API for running open models on encrypted GPUs with hardware-verified attestation, so inference data stays private.">
+<meta property="og:description" content="Enclave: OpenAI-compatible inference API for open models in which every payload is processed in isolated enclaves with keys only the customer controls, and…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/prem-ai-enclave/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Enclave", "description": "API for running open models on encrypted GPUs with hardware-verified attestation, so inference data stays private.", "url": "https://www.premai.io/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Prem AI"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/prem-ai-enclave/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Enclave", "description": "OpenAI-compatible inference API for open models in which every payload is processed in isolated enclaves with keys only the customer controls, and each request carries cryptographic attestation that the user can verify. It covers language models, vision-language models and voice transcription, keeps no data, and runs on dedicated GPU clusters hosted in Switzerland. Also licensed to run on-premises or in the customer's own cloud.", "url": "https://www.premai.io/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Prem AI"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/prem-ai-enclave/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Enclave"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">EN</span>
   <div class="where">Prem AI · Product</div>
   <h1>Enclave</h1>
-  <p class="lede">API for running open models on encrypted GPUs with hardware-verified attestation, so inference data stays private.</p>
+  <p class="lede">OpenAI-compatible inference API for open models in which every payload is processed in isolated enclaves with keys only the customer controls, and each request carries cryptographic attestation that the user can verify. It covers language models, vision-language models and voice transcription, keeps no data, and runs on dedicated GPU clusters hosted in Switzerland. Also licensed to run on-premises or in the customer&#x27;s own cloud.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/prem-ai/">Prem AI</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>encrypted GPUs, attestation, confidential inference</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.premai.io/" target="_blank" rel="noopener">premai.io</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.premai.io/" target="_blank" rel="noopener nofollow">https://www.premai.io/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/prem-ai/">Prem AI</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>encrypted GPUs, attestation, confidential inference, cryptographic attestation, customer-managed keys</dd><dt>How it works</dt><dd>Each request is processed inside an isolated enclave secured with customer-controlled keys, and the service returns cryptographic attestation so the client can verify the environment&#x27;s integrity.</dd><dt>For</dt><dd>Businesses: AI builders, developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (isolate); Minimise (destroy)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>text, documents, images, voice</dd><dt>Deployment</dt><dd>API, self-hosted</dd><dt>Regulations named</dt><dd>FADP, GDPR</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.premai.io/" target="_blank" rel="noopener">premai.io</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.premai.io/" target="_blank" rel="noopener nofollow">https://www.premai.io/</a> (product page, 2026-12-09)</li><li> <a href="https://www.premai.io/enclave-api" target="_blank" rel="noopener nofollow">https://www.premai.io/enclave-api</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

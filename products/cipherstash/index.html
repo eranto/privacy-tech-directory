@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CipherStash: de-identification &amp; vaults product by CipherStash | Privacy Tech Directory</title>
-<meta name="description" content="CipherStash: Platform that encrypts Postgres values with identity-bound keys, supports searching ciphertext, and logs every decryption.">
+<meta name="description" content="CipherStash: Encrypts each sensitive Postgres value with a unique key bound to the caller&#x27;s identity and policy, and lets applications run equality, range…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cipherstash/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="CipherStash: de-identification &amp; vaults product by CipherStash | Privacy Tech Directory">
-<meta property="og:description" content="CipherStash: Platform that encrypts Postgres values with identity-bound keys, supports searching ciphertext, and logs every decryption.">
+<meta property="og:description" content="CipherStash: Encrypts each sensitive Postgres value with a unique key bound to the caller&#x27;s identity and policy, and lets applications run equality, range…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cipherstash/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CipherStash", "description": "Platform that encrypts Postgres values with identity-bound keys, supports searching ciphertext, and logs every decryption.", "url": "https://cipherstash.com/platform", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "CipherStash"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cipherstash/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CipherStash", "description": "Encrypts each sensitive Postgres value with a unique key bound to the caller's identity and policy, and lets applications run equality, range and free-text queries over the ciphertext using ordinary Postgres indexes. Decryption happens in the application only for values the requesting identity may see, and every decryption is logged. It works with managed Postgres providers through open-source SDKs, with plugins for Drizzle and Prisma.", "url": "https://cipherstash.com/platform", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "CipherStash"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cipherstash/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "CipherStash"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">CI</span>
   <div class="where">CipherStash · Product</div>
   <h1>CipherStash</h1>
-  <p class="lede">Platform that encrypts Postgres values with identity-bound keys, supports searching ciphertext, and logs every decryption.</p>
+  <p class="lede">Encrypts each sensitive Postgres value with a unique key bound to the caller&#x27;s identity and policy, and lets applications run equality, range and free-text queries over the ciphertext using ordinary Postgres indexes. Decryption happens in the application only for values the requesting identity may see, and every decryption is logged. It works with managed Postgres providers through open-source SDKs, with plugins for Drizzle and Prisma.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cipherstash/">CipherStash</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>searchable encryption, data-level access control, cryptographic audit</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cipherstash.com/platform" target="_blank" rel="noopener">cipherstash.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cipherstash/">CipherStash</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>searchable encryption, data-level access control, cryptographic audit, field-level encryption</dd><dt>How it works</dt><dd>An SDK encrypts each value with a key that ZeroKMS derives on demand for that value and never stores, writes the ciphertext and its EQL index terms to Postgres, and decrypts in the application only under policy.</dd><dt>For</dt><dd>Businesses: developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate, restrict); Demonstrate (record)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>databases</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Regulations named</dt><dd>PCI DSS 4, HIPAA, BDSG</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cipherstash.com/platform" target="_blank" rel="noopener">cipherstash.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://cipherstash.com/platform" target="_blank" rel="noopener nofollow">https://cipherstash.com/platform</a> (product page, 2026-12-09)</li></ul>
 </div>
 <section class="related"><h2>More from CipherStash</h2><ul class="src"><li><a href="../../products/cipherstash-eql/">EQL</a> · De-identification &amp; vaults</li><li><a href="../../products/cipherstash-zerokms/">ZeroKMS</a> · De-identification &amp; vaults</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

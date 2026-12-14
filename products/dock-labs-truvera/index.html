@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Truvera: privacy-preserving identity product by Dock Labs (Truvera) | Privacy Tech Directory</title>
-<meta name="description" content="Truvera: Platform that issues and verifies reusable verifiable ID credentials through a web app, API, wallet and SDK.">
+<meta name="description" content="Truvera: Turns verified identity data into reusable digital ID credentials that internal systems and partners can verify, so users need not scan documents…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/dock-labs-truvera/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Truvera: privacy-preserving identity product by Dock Labs (Truvera) | Privacy Tech Directory">
-<meta property="og:description" content="Truvera: Platform that issues and verifies reusable verifiable ID credentials through a web app, API, wallet and SDK.">
+<meta property="og:description" content="Truvera: Turns verified identity data into reusable digital ID credentials that internal systems and partners can verify, so users need not scan documents…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/dock-labs-truvera/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Truvera", "description": "Platform that issues and verifies reusable verifiable ID credentials through a web app, API, wallet and SDK.", "url": "https://www.dock.io/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Dock Labs (Truvera)"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/dock-labs-truvera/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Truvera", "description": "Turns verified identity data into reusable digital ID credentials that internal systems and partners can verify, so users need not scan documents or fill in forms again. Credentials are issued, verified and revoked through a REST API, held in a wallet embedded in an existing app or a cloud web wallet, and can be bound to a biometric. Zero-knowledge proofs and selective disclosure let holders prove facts without revealing the underlying data.", "url": "https://www.dock.io/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Dock Labs (Truvera)"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/dock-labs-truvera/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Truvera"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">TR</span>
   <div class="where">Dock Labs (Truvera) · Product</div>
   <h1>Truvera</h1>
-  <p class="lede">Platform that issues and verifies reusable verifiable ID credentials through a web app, API, wallet and SDK.</p>
+  <p class="lede">Turns verified identity data into reusable digital ID credentials that internal systems and partners can verify, so users need not scan documents or fill in forms again. Credentials are issued, verified and revoked through a REST API, held in a wallet embedded in an existing app or a cloud web wallet, and can be bound to a biometric. Zero-knowledge proofs and selective disclosure let holders prove facts without revealing the underlying data.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/dock-labs/">Dock Labs (Truvera)</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>verifiable credentials, zero-knowledge proofs</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.dock.io/" target="_blank" rel="noopener">dock.io</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.dock.io/" target="_blank" rel="noopener nofollow">https://www.dock.io/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/dock-labs/">Dock Labs (Truvera)</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>verifiable credentials, zero-knowledge proofs, selective disclosure, range proofs, BBS+ signatures, verifiable encryption, threshold anonymous credentials, biometric-bound credentials</dd><dt>How it works</dt><dd>Credentials are signed with BBS+ signatures, and a Rust cryptographic library combines them with accumulators, range proofs, verifiable encryption and Circom-based conditions into composite zero-knowledge proofs.</dd><dt>For</dt><dd>Businesses: any organisation, developers</dd><dt>Design strategy</dt><dd>Minimise (select); Separate (isolate); Control (choose)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device and the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>identity documents, verifiable credentials</dd><dt>Deployment</dt><dd>API, library/SDK, SaaS</dd><dt>Works with</dt><dd>React Native</dd><dt>Regulations named</dt><dd>GDPR</dd><dt>Pricing</dt><dd>Freemium</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.dock.io/" target="_blank" rel="noopener">dock.io</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.dock.io/" target="_blank" rel="noopener nofollow">https://www.dock.io/</a> (product page, 2026-12-09)</li><li> <a href="https://www.dock.io/feature/zero-knowledge-proofs" target="_blank" rel="noopener nofollow">https://www.dock.io/feature/zero-knowledge-proofs</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

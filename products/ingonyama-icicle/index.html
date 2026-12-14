@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ICICLE: privacy-enhancing computation product by Ingonyama | Privacy Tech Directory</title>
-<meta name="description" content="ICICLE: Cryptography library that accelerates zero-knowledge proof algorithms across CPUs, GPUs and other backends.">
+<meta name="description" content="ICICLE: Open-source library that accelerates compute-heavy cryptography, starting with zero-knowledge proofs, on CPUs, NVIDIA GPUs, Apple Silicon and other…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/ingonyama-icicle/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="ICICLE: privacy-enhancing computation product by Ingonyama | Privacy Tech Directory">
-<meta property="og:description" content="ICICLE: Cryptography library that accelerates zero-knowledge proof algorithms across CPUs, GPUs and other backends.">
+<meta property="og:description" content="ICICLE: Open-source library that accelerates compute-heavy cryptography, starting with zero-knowledge proofs, on CPUs, NVIDIA GPUs, Apple Silicon and other…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/ingonyama-icicle/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ICICLE", "description": "Cryptography library that accelerates zero-knowledge proof algorithms across CPUs, GPUs and other backends.", "url": "https://www.ingonyama.com/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Ingonyama"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/ingonyama-icicle/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ICICLE", "description": "Open-source library that accelerates compute-heavy cryptography, starting with zero-knowledge proofs, on CPUs, NVIDIA GPUs, Apple Silicon and other accelerators. It speeds up core operations such as multi-scalar multiplication (MSM) and number-theoretic transforms (NTT), with bindings for C++, Rust and Go. A mobile proving framework built on it, IMP1, generates zero-knowledge proofs on iOS and Android devices.", "url": "https://www.ingonyama.com/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Ingonyama"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/ingonyama-icicle/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "ICICLE"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">IC</span>
   <div class="where">Ingonyama · Product</div>
   <h1>ICICLE</h1>
-  <p class="lede">Cryptography library that accelerates zero-knowledge proof algorithms across CPUs, GPUs and other backends.</p>
+  <p class="lede">Open-source library that accelerates compute-heavy cryptography, starting with zero-knowledge proofs, on CPUs, NVIDIA GPUs, Apple Silicon and other accelerators. It speeds up core operations such as multi-scalar multiplication (MSM) and number-theoretic transforms (NTT), with bindings for C++, Rust and Go. A mobile proving framework built on it, IMP1, generates zero-knowledge proofs on iOS and Android devices.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/ingonyama/">Ingonyama</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>zero-knowledge proofs, GPU acceleration</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.ingonyama.com/" target="_blank" rel="noopener">ingonyama.com</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.ingonyama.com/" target="_blank" rel="noopener nofollow">https://www.ingonyama.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/ingonyama/">Ingonyama</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>zero-knowledge proofs, GPU acceleration, multi-scalar multiplication, number-theoretic transform</dd><dt>How it works</dt><dd>Provides hardware backends for cryptographic primitives such as MSM and NTT that exploit the parallel structure of zero-knowledge computations, so existing provers can offload them to GPUs or other accelerators.</dd><dt>For</dt><dd>Businesses: developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Works with</dt><dd>gnark, CUDA</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/moonmath-ai/icicle" target="_blank" rel="noopener">moonmath-ai/icicle</a> (license MIT, last release Jul 2025)</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.ingonyama.com/" target="_blank" rel="noopener">ingonyama.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.ingonyama.com/" target="_blank" rel="noopener nofollow">https://www.ingonyama.com/</a> (product page, 2026-12-09)</li><li> <a href="https://github.com/ingonyama-zk/icicle" target="_blank" rel="noopener nofollow">https://github.com/ingonyama-zk/icicle</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Ingonyama</h2><ul class="src"><li><a href="../../products/ingonyama-imp1/">IMP1</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

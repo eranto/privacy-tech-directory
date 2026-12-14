@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vault: de-identification &amp; vaults product by Seven Layer | Privacy Tech Directory</title>
-<meta name="description" content="Vault: Hardware-bound file encryption where custody is split across a t-of-n quorum so no single party can open files.">
+<meta name="description" content="Vault: Encrypts files so they open only on the machine that sealed them and only when a t-of-n quorum of independent parties cooperates; no single holder…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/seven-layer-vault/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Vault: de-identification &amp; vaults product by Seven Layer | Privacy Tech Directory">
-<meta property="og:description" content="Vault: Hardware-bound file encryption where custody is split across a t-of-n quorum so no single party can open files.">
+<meta property="og:description" content="Vault: Encrypts files so they open only on the machine that sealed them and only when a t-of-n quorum of independent parties cooperates; no single holder…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/seven-layer-vault/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vault", "description": "Hardware-bound file encryption where custody is split across a t-of-n quorum so no single party can open files.", "url": "https://www.sevenlayer.io/products", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Seven Layer"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/seven-layer-vault/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Vault", "description": "Encrypts files so they open only on the machine that sealed them and only when a t-of-n quorum of independent parties cooperates; no single holder, including the operator, can unseal alone, and any party can revoke. Keys derive from hardware measurements (Intel TDX or AMD SEV-SNP, TPM2, NVIDIA GPU attestation). Each seal writes recovery shards. A REST API adds time-locked or quorum-approved release with a hash-chained, tamper-evident audit log.", "url": "https://www.sevenlayer.io/products", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Seven Layer"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/seven-layer-vault/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Vault"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">VA</span>
   <div class="where">Seven Layer · Product</div>
   <h1>Vault</h1>
-  <p class="lede">Hardware-bound file encryption where custody is split across a t-of-n quorum so no single party can open files.</p>
+  <p class="lede">Encrypts files so they open only on the machine that sealed them and only when a t-of-n quorum of independent parties cooperates; no single holder, including the operator, can unseal alone, and any party can revoke. Keys derive from hardware measurements (Intel TDX or AMD SEV-SNP, TPM2, NVIDIA GPU attestation). Each seal writes recovery shards. A REST API adds time-locked or quorum-approved release with a hash-chained, tamper-evident audit log.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/seven-layer/">Seven Layer</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>threshold custody, encryption</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.sevenlayer.io/products" target="_blank" rel="noopener">sevenlayer.io</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.sevenlayer.io/products" target="_blank" rel="noopener nofollow">https://www.sevenlayer.io/products</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/seven-layer/">Seven Layer</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>threshold custody, encryption, hardware attestation, time-lock encryption, secret sharing, tamper-evident logging</dd><dt>How it works</dt><dd>The encryption key is derived from an attested hardware measurement, so a copied file cannot be decrypted elsewhere, and opening it requires a threshold quorum of custodians.</dd><dt>For</dt><dd>Businesses: security teams, any organisation</dd><dt>Design strategy</dt><dd>Hide (obfuscate, restrict); Separate (distribute)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>files</dd><dt>Deployment</dt><dd>API</dd><dt>Works with</dt><dd>Intel TDX, AMD SEV-SNP, TPM2, NVIDIA H100</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.sevenlayer.io/products" target="_blank" rel="noopener">sevenlayer.io</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.sevenlayer.io/products" target="_blank" rel="noopener nofollow">https://www.sevenlayer.io/products</a> (product page, 2026-12-09)</li><li> <a href="https://www.sevenlayer.io/vault" target="_blank" rel="noopener nofollow">https://www.sevenlayer.io/vault</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Seven Layer</h2><ul class="src"><li><a href="../../products/seven-layer-syntheticcc/">SyntheticCC</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>
