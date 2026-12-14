@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trap and Trace Shield: consent management product by PieEye | Privacy Tech Directory</title>
-<meta name="description" content="Trap and Trace Shield: Blocks third-party scripts until the visitor consents, to prevent unconsented data capture.">
+<meta name="description" content="Trap and Trace Shield: Blocks third-party scripts, pixels and tags on a website until the visitor consents, so visitor data does not reach third parties…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/pieeye-trap-and-trace-shield/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Trap and Trace Shield: consent management product by PieEye | Privacy Tech Directory">
-<meta property="og:description" content="Trap and Trace Shield: Blocks third-party scripts until the visitor consents, to prevent unconsented data capture.">
+<meta property="og:description" content="Trap and Trace Shield: Blocks third-party scripts, pixels and tags on a website until the visitor consents, so visitor data does not reach third parties…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/pieeye-trap-and-trace-shield/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Trap and Trace Shield", "description": "Blocks third-party scripts until the visitor consents, to prevent unconsented data capture.", "url": "https://www.pii.ai/", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "PieEye"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/pieeye-trap-and-trace-shield/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Trap and Trace Shield", "description": "Blocks third-party scripts, pixels and tags on a website until the visitor consents, so visitor data does not reach third parties before that choice. It crawls the site to inventory scripts, pixels and iframes, classifies them by purpose, and enforces the visitor's consent with region-specific rules, keeping exportable logs as audit evidence. Built for eCommerce sites on platforms such as Shopify, Magento and BigCommerce.", "url": "https://www.pii.ai/", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "PieEye"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/pieeye-trap-and-trace-shield/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Trap and Trace Shield"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">TA</span>
   <div class="where">PieEye · Product</div>
   <h1>Trap and Trace Shield</h1>
-  <p class="lede">Blocks third-party scripts until the visitor consents, to prevent unconsented data capture.</p>
+  <p class="lede">Blocks third-party scripts, pixels and tags on a website until the visitor consents, so visitor data does not reach third parties before that choice. It crawls the site to inventory scripts, pixels and iframes, classifies them by purpose, and enforces the visitor&#x27;s consent with region-specific rules, keeping exportable logs as audit evidence. Built for eCommerce sites on platforms such as Shopify, Magento and BigCommerce.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Consent management</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/pieeye/">PieEye</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Consent management</dd><dt>Techniques</dt><dd>script blocking</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.pii.ai/" target="_blank" rel="noopener">pii.ai</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.pii.ai/" target="_blank" rel="noopener nofollow">https://www.pii.ai/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/pieeye/">PieEye</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Consent management</dd><dt>Techniques</dt><dd>script blocking, consent enforcement, tracker discovery, geo-aware enforcement</dd><dt>How it works</dt><dd>Detects and classifies scripts, pixels and iframes on the site, then blocks or conditionally allows each one only after explicit consent, before third-party initialization runs.</dd><dt>For</dt><dd>Businesses: retail</dd><dt>Design strategy</dt><dd>Minimise (exclude); Control (consent); Demonstrate (record)</dd><dt>Approach</dt><dd>Privacy by policy, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>website visitor data</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Works with</dt><dd>Shopify, Magento, BigCommerce, WooCommerce, Google Tag Manager, Tealium, Segment, Adobe Launch</dd><dt>Regulations named</dt><dd>GDPR, CCPA/CPRA, LGPD, VCDPA, ColoPA, CIPA, FSCA</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.pii.ai/" target="_blank" rel="noopener">pii.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.pii.ai/" target="_blank" rel="noopener nofollow">https://www.pii.ai/</a> (product page, 2026-12-09)</li><li> <a href="https://www.pii.ai/products/trap-and-trace-shield" target="_blank" rel="noopener nofollow">https://www.pii.ai/products/trap-and-trace-shield</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from PieEye</h2><ul class="src"><li><a href="../../products/pieeye-cookie-compliance/">Cookie Compliance</a> · Consent management</li><li><a href="../../products/pieeye-data-mapping-dpia/">Data Mapping &amp; DPIA</a> · Data subject rights &amp; mapping</li><li><a href="../../products/pieeye-data-subject-requests/">Data Subject Requests</a> · Data subject rights &amp; mapping</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

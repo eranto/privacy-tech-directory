@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leakage Testing: ai / llm privacy feature by Secludy | Privacy Tech Directory</title>
-<meta name="description" content="Leakage Testing: Product module for stress testing whether models or data leak injected sensitive values.">
+<meta name="description" content="Leakage Testing: Tests every synthetic data replica for leakage of sensitive values before it is released for AI training. It runs membership inference…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/secludy-leakage-testing/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Leakage Testing: ai / llm privacy feature by Secludy | Privacy Tech Directory">
-<meta property="og:description" content="Leakage Testing: Product module for stress testing whether models or data leak injected sensitive values.">
+<meta property="og:description" content="Leakage Testing: Tests every synthetic data replica for leakage of sensitive values before it is released for AI training. It runs membership inference…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/secludy-leakage-testing/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Leakage Testing", "description": "Product module for stress testing whether models or data leak injected sensitive values.", "url": "https://secludy.com/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Secludy"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/secludy-leakage-testing/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Leakage Testing", "description": "Tests every synthetic data replica for leakage of sensitive values before it is released for AI training. It runs membership inference attacks and canary insertion and extraction checks, scores leakage by category, and blocks a dataset that exposes sensitive values. Each run produces an audit-ready report with protection settings, data lineage and utility benchmarks for legal, security and compliance teams.", "url": "https://secludy.com/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Secludy"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/secludy-leakage-testing/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Leakage Testing"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">LT</span>
   <div class="where">Secludy · Feature</div>
   <h1>Leakage Testing</h1>
-  <p class="lede">Product module for stress testing whether models or data leak injected sensitive values.</p>
+  <p class="lede">Tests every synthetic data replica for leakage of sensitive values before it is released for AI training. It runs membership inference attacks and canary insertion and extraction checks, scores leakage by category, and blocks a dataset that exposes sensitive values. Each run produces an audit-ready report with protection settings, data lineage and utility benchmarks for legal, security and compliance teams.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/secludy/">Secludy</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>GraphReplica</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>leakage stress test</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://secludy.com/" target="_blank" rel="noopener">secludy.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://secludy.com/" target="_blank" rel="noopener nofollow">https://secludy.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/secludy/">Secludy</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>GraphReplica</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>leakage stress test, membership inference testing, canary insertion</dd><dt>How it works</dt><dd>Unique canary values are injected into the source data, the replica is generated, and the number of values that survive into the output is measured alongside membership inference attacks.</dd><dt>For</dt><dd>Businesses: AI builders, privacy and compliance teams, security teams</dd><dt>Design strategy</dt><dd>Demonstrate (audit, report); Enforce (uphold)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>synthetic datasets</dd><dt>Deployment</dt><dd>managed service</dd><dt>Regulations named</dt><dd>GDPR, CCPA, HIPAA</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://secludy.com/" target="_blank" rel="noopener">secludy.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://secludy.com/" target="_blank" rel="noopener nofollow">https://secludy.com/</a> (product page, 2026-12-09)</li><li> <a href="https://secludy.com/products/leakage-testing" target="_blank" rel="noopener nofollow">https://secludy.com/products/leakage-testing</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Secludy</h2><ul class="src"><li><a href="../../products/secludy-differentially-private-synthetic-data/">Differentially Private Synthetic Data</a> · Synthetic data</li><li><a href="../../products/secludy-graphreplica/">GraphReplica</a> · Synthetic data</li><li><a href="../../products/secludy-pii-phi-entity-replacement/">PII/PHI Entity Replacement</a> · Synthetic data</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

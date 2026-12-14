@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Synthetic Data Masking: de-identification &amp; vaults feature by Syntho | Privacy Tech Directory</title>
-<meta name="description" content="Synthetic Data Masking: Removes or modifies sensitive data while keeping referential integrity across databases.">
+<meta name="description" content="Synthetic Data Masking: De-identifies databases by removing or modifying sensitive data while keeping referential integrity across databases and systems. A…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/syntho-synthetic-data-masking/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Synthetic Data Masking: de-identification &amp; vaults feature by Syntho | Privacy Tech Directory">
-<meta property="og:description" content="Synthetic Data Masking: Removes or modifies sensitive data while keeping referential integrity across databases.">
+<meta property="og:description" content="Synthetic Data Masking: De-identifies databases by removing or modifying sensitive data while keeping referential integrity across databases and systems. A…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/syntho-synthetic-data-masking/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Synthetic Data Masking", "description": "Removes or modifies sensitive data while keeping referential integrity across databases.", "url": "https://www.syntho.ai/synthetic-data-masking/", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Syntho"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/syntho-synthetic-data-masking/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Synthetic Data Masking", "description": "De-identifies databases by removing or modifying sensitive data while keeping referential integrity across databases and systems. A sensitivity scanner detects sensitive data automatically, mock data replaces identifiers and PHI with representative values that follow business logic, and consistent mapping keeps replacements matched across jobs. Runs inside the customer's environment, including air-gapped networks, for test and development data.", "url": "https://www.syntho.ai/synthetic-data-masking/", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Syntho"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/syntho-synthetic-data-masking/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Synthetic Data Masking"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">SD</span>
   <div class="where">Syntho · Feature</div>
   <h1>Synthetic Data Masking</h1>
-  <p class="lede">Removes or modifies sensitive data while keeping referential integrity across databases.</p>
+  <p class="lede">De-identifies databases by removing or modifying sensitive data while keeping referential integrity across databases and systems. A sensitivity scanner detects sensitive data automatically, mock data replaces identifiers and PHI with representative values that follow business logic, and consistent mapping keeps replacements matched across jobs. Runs inside the customer&#x27;s environment, including air-gapped networks, for test and development data.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/syntho/">Syntho</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Syntho platform</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>data masking</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.syntho.ai/synthetic-data-masking/" target="_blank" rel="noopener">syntho.ai</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.syntho.ai/synthetic-data-masking/" target="_blank" rel="noopener nofollow">https://www.syntho.ai/synthetic-data-masking/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/syntho/">Syntho</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Syntho platform</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>data masking, synthetic mock data, consistent mapping, sensitive data detection</dd><dt>How it works</dt><dd>Detected sensitive values are replaced with synthetic mock values, and a consistent mapping applies the same substitution across tables, databases and generation jobs so keys still join.</dd><dt>For</dt><dd>Businesses: developers, data teams</dd><dt>Design strategy</dt><dd>Hide (dissociate); Minimise (strip)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>databases, file systems</dd><dt>Deployment</dt><dd>self-hosted, API</dd><dt>Works with</dt><dd>Docker Compose, Kubernetes</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.syntho.ai/synthetic-data-masking/" target="_blank" rel="noopener">syntho.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.syntho.ai/synthetic-data-masking/" target="_blank" rel="noopener nofollow">https://www.syntho.ai/synthetic-data-masking/</a> (product page, 2026-12-09)</li><li> <a href="https://www.syntho.ai/integration/" target="_blank" rel="noopener nofollow">https://www.syntho.ai/integration/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Syntho</h2><ul class="src"><li><a href="../../products/syntho-ai-generated-synthetic-data/">AI-Generated Synthetic Data</a> · Synthetic data</li><li><a href="../../products/syntho-consistent-mapping/">Consistent Mapping</a> · Synthetic data</li><li><a href="../../products/syntho-rule-based-synthetic-data/">Rule-Based Synthetic Data</a> · Synthetic data</li><li><a href="../../products/syntho-sensitivity-scanner/">Sensitivity Scanner</a> · Data discovery / DSPM</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agentic OBO: access governance &amp; masking feature by Immuta | Privacy Tech Directory</title>
-<meta name="description" content="Agentic OBO: On-behalf-of data access for AI agents, with each agent&#x27;s access scoped to the user it acts for.">
+<meta name="description" content="Agentic OBO: Gives each AI agent its own identity and lets it access data on behalf of a person without using that person&#x27;s login. For each task, policies…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/immuta-agentic-obo/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Agentic OBO: access governance &amp; masking feature by Immuta | Privacy Tech Directory">
-<meta property="og:description" content="Agentic OBO: On-behalf-of data access for AI agents, with each agent&#x27;s access scoped to the user it acts for.">
+<meta property="og:description" content="Agentic OBO: Gives each AI agent its own identity and lets it access data on behalf of a person without using that person&#x27;s login. For each task, policies…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/immuta-agentic-obo/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Agentic OBO", "description": "On-behalf-of data access for AI agents, with each agent's access scoped to the user it acts for.", "url": "https://www.immuta.com/", "applicationCategory": "Access governance & masking", "publisher": {"@type": "Organization", "name": "Immuta"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/immuta-agentic-obo/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Agentic OBO", "description": "Gives each AI agent its own identity and lets it access data on behalf of a person without using that person's login. For each task, policies evaluate attributes of both the person and the agent, and a short-lived role is created in the data platform, which applies grants, masks and row filters and drops the role when the task ends. Every grant records the agent, the person and the reason.", "url": "https://www.immuta.com/", "applicationCategory": "Access governance & masking", "publisher": {"@type": "Organization", "name": "Immuta"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/immuta-agentic-obo/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Agentic OBO"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">AO</span>
   <div class="where">Immuta · Feature</div>
   <h1>Agentic OBO</h1>
-  <p class="lede">On-behalf-of data access for AI agents, with each agent&#x27;s access scoped to the user it acts for.</p>
+  <p class="lede">Gives each AI agent its own identity and lets it access data on behalf of a person without using that person&#x27;s login. For each task, policies evaluate attributes of both the person and the agent, and a short-lived role is created in the data platform, which applies grants, masks and row filters and drops the role when the task ends. Every grant records the agent, the person and the reason.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Access governance &amp; masking</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/immuta/">Immuta</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Immuta platform</dd><dt>Category</dt><dd>Access governance &amp; masking</dd><dt>Techniques</dt><dd>on-behalf-of access</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.immuta.com/" target="_blank" rel="noopener">immuta.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.immuta.com/" target="_blank" rel="noopener nofollow">https://www.immuta.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/immuta/">Immuta</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Immuta platform</dd><dt>Category</dt><dd>Access governance &amp; masking</dd><dt>Techniques</dt><dd>on-behalf-of access, just-in-time access, attribute-based access control, data masking, row-level security, audit logging</dd><dt>How it works</dt><dd>The agent authenticates with its own token and names the person it acts for; policy evaluates both sets of attributes and vends a short-lived role in the data platform for that task only.</dd><dt>For</dt><dd>Businesses: data teams, AI builders, security teams</dd><dt>Design strategy</dt><dd>Hide (restrict); Enforce (uphold)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>databases</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.immuta.com/" target="_blank" rel="noopener">immuta.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.immuta.com/" target="_blank" rel="noopener nofollow">https://www.immuta.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.immuta.com/platform/agentic-data-access" target="_blank" rel="noopener nofollow">https://www.immuta.com/platform/agentic-data-access</a> (vendor page, 2026-12-14)</li><li> <a href="https://www.immuta.com/platform/agentic-obo" target="_blank" rel="noopener nofollow">https://www.immuta.com/platform/agentic-obo</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Immuta</h2><ul class="src"><li><a href="../../products/immuta-comply/">Comply</a> · Access governance &amp; masking</li><li><a href="../../products/immuta-govern/">Govern</a> · Access governance &amp; masking</li><li><a href="../../products/immuta-provision/">Provision</a> · Access governance &amp; masking</li><li><a href="../../products/immuta-universal-access-controls/">Universal Access Controls</a> · Access governance &amp; masking</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

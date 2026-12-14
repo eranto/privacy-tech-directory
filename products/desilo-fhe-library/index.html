@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DESILO FHE Library: privacy-enhancing computation product by DESILO | Privacy Tech Directory</title>
-<meta name="description" content="DESILO FHE Library: Homomorphic encryption computation engine that processes data while it stays encrypted.">
+<meta name="description" content="DESILO FHE Library: Library for computing on data while it stays encrypted under fully homomorphic encryption. It supports the RNS-CKKS scheme for vector…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/desilo-fhe-library/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="DESILO FHE Library: privacy-enhancing computation product by DESILO | Privacy Tech Directory">
-<meta property="og:description" content="DESILO FHE Library: Homomorphic encryption computation engine that processes data while it stays encrypted.">
+<meta property="og:description" content="DESILO FHE Library: Library for computing on data while it stays encrypted under fully homomorphic encryption. It supports the RNS-CKKS scheme for vector…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/desilo-fhe-library/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DESILO FHE Library", "description": "Homomorphic encryption computation engine that processes data while it stays encrypted.", "url": "https://desilo.ai", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "DESILO"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/desilo-fhe-library/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DESILO FHE Library", "description": "Library for computing on data while it stays encrypted under fully homomorphic encryption. It supports the RNS-CKKS scheme for vector operations and the GL scheme for large matrix operations, runs on NVIDIA GPUs or parallel CPUs, and has a Python wrapper that encrypts PyTorch tensors directly. Joint key generation and distributed decryption support multi-party uses such as data clean rooms; it is aimed at researchers and private AI inference.", "url": "https://desilo.ai", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "DESILO"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/desilo-fhe-library/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "DESILO FHE Library"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">DF</span>
   <div class="where">DESILO · Product</div>
   <h1>DESILO FHE Library</h1>
-  <p class="lede">Homomorphic encryption computation engine that processes data while it stays encrypted.</p>
+  <p class="lede">Library for computing on data while it stays encrypted under fully homomorphic encryption. It supports the RNS-CKKS scheme for vector operations and the GL scheme for large matrix operations, runs on NVIDIA GPUs or parallel CPUs, and has a Python wrapper that encrypts PyTorch tensors directly. Joint key generation and distributed decryption support multi-party uses such as data clean rooms; it is aimed at researchers and private AI inference.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/desilo/">DESILO</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>fully homomorphic encryption</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://desilo.ai" target="_blank" rel="noopener">desilo.ai</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://desilo.ai" target="_blank" rel="noopener nofollow">https://desilo.ai</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/desilo/">DESILO</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>fully homomorphic encryption, CKKS, bootstrapping, threshold decryption, multi-party computation, GPU acceleration</dd><dt>How it works</dt><dd>Data is encrypted under RNS-CKKS or the GL scheme and computed on in C++/CUDA without decryption, with bootstrapping variants to manage accuracy and performance.</dd><dt>For</dt><dd>Businesses: developers, researchers, AI builders</dd><dt>Design strategy</dt><dd>Hide (obfuscate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>numeric vectors and matrices, ML model inputs</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Works with</dt><dd>PyTorch, NVIDIA GPUs, Google Colab</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://desilo.ai" target="_blank" rel="noopener">desilo.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://desilo.ai" target="_blank" rel="noopener nofollow">https://desilo.ai</a> (product page, 2026-12-09)</li><li> <a href="https://desilo.ai/en/solutions/desilo-fhe-library" target="_blank" rel="noopener nofollow">https://desilo.ai/en/solutions/desilo-fhe-library</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from DESILO</h2><ul class="src"><li><a href="../../products/desilo-data-clean-room/">DESILO Data Clean Room</a> · Clean rooms &amp; collaboration</li><li><a href="../../products/desilo-private-ai/">DESILO Private AI</a> · AI / LLM privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

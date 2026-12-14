@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WeData dynamic data masking (动态脱敏): de-identification &amp; vaults feature by Tencent Cloud | Privacy Tech Directory</title>
-<meta name="description" content="WeData dynamic data masking (动态脱敏): User-level dynamic masking policies applied to query results inside WeData, for EMR engines (Hive SQL, Spark SQL, Kyuubi).">
+<meta name="description" content="WeData dynamic data masking (动态脱敏): Applies user-level masking policies to query results inside WeData, for EMR engines running Hive SQL, Spark SQL and…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/tencent-wedata-dynamic-masking/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="WeData dynamic data masking (动态脱敏): de-identification &amp; vaults feature by Tencent Cloud | Privacy Tech Directory">
-<meta property="og:description" content="WeData dynamic data masking (动态脱敏): User-level dynamic masking policies applied to query results inside WeData, for EMR engines (Hive SQL, Spark SQL, Kyuubi).">
+<meta property="og:description" content="WeData dynamic data masking (动态脱敏): Applies user-level masking policies to query results inside WeData, for EMR engines running Hive SQL, Spark SQL and…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/tencent-wedata-dynamic-masking/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "WeData dynamic data masking (动态脱敏)", "description": "User-level dynamic masking policies applied to query results inside WeData, for EMR engines (Hive SQL, Spark SQL, Kyuubi).", "url": "https://cloud.tencent.com/document/product/1267/109012", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Tencent Cloud"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/tencent-wedata-dynamic-masking/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "WeData dynamic data masking (动态脱敏)", "description": "Applies user-level masking policies to query results inside WeData, for EMR engines running Hive SQL, Spark SQL and Kyuubi. Masking covers task-result display and download, data previews, data-catalog previews and API responses. Algorithm types are encryption, hashing, cover, transformation and replacement, and include the Chinese national algorithms SM1 and SM3; accounts can be exempted and policies built from classification templates.", "url": "https://cloud.tencent.com/document/product/1267/109012", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Tencent Cloud"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/tencent-wedata-dynamic-masking/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "WeData dynamic data masking (动态脱敏)"}]}</script>
 </head>
 <body>
@@ -75,11 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">WD</span>
   <div class="where">Tencent Cloud · Feature</div>
   <h1>WeData dynamic data masking (动态脱敏)</h1>
-  <p class="lede">User-level dynamic masking policies applied to query results inside WeData, for EMR engines (Hive SQL, Spark SQL, Kyuubi).</p>
+  <p class="lede">Applies user-level masking policies to query results inside WeData, for EMR engines running Hive SQL, Spark SQL and Kyuubi. Masking covers task-result display and download, data previews, data-catalog previews and API responses. Algorithm types are encryption, hashing, cover, transformation and replacement, and include the Chinese national algorithms SM1 and SM3; accounts can be exempted and policies built from classification templates.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Tencent Cloud</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>WeData</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>masking, dynamic data masking</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cloud.tencent.com/document/product/1267/109012" target="_blank" rel="noopener">cloud.tencent.com</a></dd></dl>
+<dl class="facts"><dt>Vendor</dt><dd>Tencent Cloud</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>WeData</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>masking, dynamic data masking, hashing, encryption</dd><dt>How it works</dt><dd>After the project-level switch is turned on, a policy assigns masking algorithms to chosen database, table and column fields and applies them to the accounts linked to the policy when results are shown.</dd><dt>For</dt><dd>Businesses: data teams</dd><dt>Design strategy</dt><dd>Hide (dissociate, restrict)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Works with</dt><dd>EMR, Kyuubi</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cloud.tencent.com/document/product/1267/109012" target="_blank" rel="noopener">cloud.tencent.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://cloud.tencent.com/document/product/1267/109012" target="_blank" rel="noopener nofollow">https://cloud.tencent.com/document/product/1267/109012</a> (product page, 2026-12-10)</li></ul>
 </div>
 <section class="related"><h2>More from Tencent Cloud</h2><ul class="src"><li><a href="../../products/tencent-casb/">Data Security Gateway (CASB, 数据安全网关)</a> · De-identification &amp; vaults</li><li><a href="../../products/tencent-casb-data-masking/">Data Security Gateway dynamic data masking (数据脱敏)</a> · De-identification &amp; vaults</li><li><a href="../../products/tencent-casb-static-masking/">Data Security Gateway static data masking (静态脱敏)</a> · De-identification &amp; vaults</li><li><a href="../../products/tencent-wedata-static-masking/">WeData static data masking (静态脱敏)</a> · De-identification &amp; vaults</li><li><a href="../../products/tencent-bi-row-column-permissions/">Business Intelligence Data Row/Column Level Permissions</a> · Access governance &amp; masking</li><li><a href="../../products/tencent-dlc-data-desensitization/">Data Lake Compute Data Desensitization</a> · Access governance &amp; masking</li><li><a href="../../products/tencent-dsgc/">Data Security Governance Center (DSGC, 数据安全治理中心)</a> · Data discovery / DSPM</li><li><a href="../../products/tencent-fele/">Federated Learning (FELE, 联邦学习)</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

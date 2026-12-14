@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contrast: privacy-enhancing computation product by Edgeless Systems | Privacy Tech Directory</title>
-<meta name="description" content="Contrast: Tool to build, manage and scale confidential containers on SEV-SNP and TDX hardware.">
+<meta name="description" content="Contrast: Runs Kubernetes containers inside confidential micro VMs on AMD SEV-SNP or Intel TDX hardware, so data stays encrypted during processing and is…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/edgeless-systems-contrast/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Contrast: privacy-enhancing computation product by Edgeless Systems | Privacy Tech Directory">
-<meta property="og:description" content="Contrast: Tool to build, manage and scale confidential containers on SEV-SNP and TDX hardware.">
+<meta property="og:description" content="Contrast: Runs Kubernetes containers inside confidential micro VMs on AMD SEV-SNP or Intel TDX hardware, so data stays encrypted during processing and is…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/edgeless-systems-contrast/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Contrast", "description": "Tool to build, manage and scale confidential containers on SEV-SNP and TDX hardware.", "url": "https://www.edgeless.systems/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Edgeless Systems"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/edgeless-systems-contrast/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Contrast", "description": "Runs Kubernetes containers inside confidential micro VMs on AMD SEV-SNP or Intel TDX hardware, so data stays encrypted during processing and is shielded even from the cluster's own administrators. It installs into existing managed Kubernetes clusters, gives one attestation statement proving a deployment matches its manifest, and manages keys, certificates and mTLS. It runs on bare-metal nodes, for example on AWS EKS or OVH.", "url": "https://www.edgeless.systems/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Edgeless Systems"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/edgeless-systems-contrast/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Contrast"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">CO</span>
   <div class="where">Edgeless Systems · Product</div>
   <h1>Contrast</h1>
-  <p class="lede">Tool to build, manage and scale confidential containers on SEV-SNP and TDX hardware.</p>
+  <p class="lede">Runs Kubernetes containers inside confidential micro VMs on AMD SEV-SNP or Intel TDX hardware, so data stays encrypted during processing and is shielded even from the cluster&#x27;s own administrators. It installs into existing managed Kubernetes clusters, gives one attestation statement proving a deployment matches its manifest, and manages keys, certificates and mTLS. It runs on bare-metal nodes, for example on AWS EKS or OVH.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/edgeless-systems/">Edgeless Systems</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>confidential containers, TEE</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.edgeless.systems/" target="_blank" rel="noopener">edgeless.systems</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.edgeless.systems/" target="_blank" rel="noopener nofollow">https://www.edgeless.systems/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/edgeless-systems/">Edgeless Systems</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>confidential containers, TEE, remote attestation, AMD SEV-SNP, Intel TDX, Kata Containers, mTLS</dd><dt>How it works</dt><dd>A CLI turns the Kubernetes YAML into a manifest that an in-cluster attestation service enforces, while Kata-based confidential containers run each workload in an encrypted micro VM.</dd><dt>For</dt><dd>Businesses: developers, security teams</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>container workloads</dd><dt>Deployment</dt><dd>self-hosted</dd><dt>Works with</dt><dd>Kubernetes, AWS EKS, OVH, Scaleway, Google GKE, Azure AKS, Helm, ArgoCD</dd><dt>Regulations named</dt><dd>GDPR, DORA</dd><dt>Pricing</dt><dd>Paid</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.edgeless.systems/" target="_blank" rel="noopener">edgeless.systems</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.edgeless.systems/" target="_blank" rel="noopener nofollow">https://www.edgeless.systems/</a> (product page, 2026-12-09)</li><li> <a href="https://www.edgeless.systems/products/contrast" target="_blank" rel="noopener nofollow">https://www.edgeless.systems/products/contrast</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Edgeless Systems</h2><ul class="src"><li><a href="../../products/edgeless-systems-constellation/">Constellation</a> · Privacy-enhancing computation</li><li><a href="../../products/edgeless-systems-marblerun/">MarbleRun</a> · Privacy-enhancing computation</li><li><a href="../../products/edgeless-systems-privatemode-ai/">Privatemode AI</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

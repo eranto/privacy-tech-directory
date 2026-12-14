@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Liveness detection: privacy-preserving identity product by Private Identity | Privacy Tech Directory</title>
-<meta name="description" content="Liveness detection: Passive on-device liveness check that prevents spoofing without images leaving the device.">
+<meta name="description" content="Liveness detection: Checks that a real person is present during facial enrollment and authentication, stopping spoofs made with paper, screens, 3D printed…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/private-identity-liveness-detection/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Liveness detection: privacy-preserving identity product by Private Identity | Privacy Tech Directory">
-<meta property="og:description" content="Liveness detection: Passive on-device liveness check that prevents spoofing without images leaving the device.">
+<meta property="og:description" content="Liveness detection: Checks that a real person is present during facial enrollment and authentication, stopping spoofs made with paper, screens, 3D printed…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/private-identity-liveness-detection/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Liveness detection", "description": "Passive on-device liveness check that prevents spoofing without images leaving the device.", "url": "https://privateid.com/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Private Identity"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/private-identity-liveness-detection/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Liveness detection", "description": "Checks that a real person is present during facial enrollment and authentication, stopping spoofs made with paper, screens, 3D printed masks and deepfake videos. The check is passive, so the user does not have to move their head or eyes, and runs entirely on the device: no images are stored or transmitted. Works with any camera above 480p and ships as SDKs for WebAssembly, Python, .NET, C++, Android and iOS.", "url": "https://privateid.com/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Private Identity"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/private-identity-liveness-detection/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Liveness detection"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">LD</span>
   <div class="where">Private Identity · Product</div>
   <h1>Liveness detection</h1>
-  <p class="lede">Passive on-device liveness check that prevents spoofing without images leaving the device.</p>
+  <p class="lede">Checks that a real person is present during facial enrollment and authentication, stopping spoofs made with paper, screens, 3D printed masks and deepfake videos. The check is passive, so the user does not have to move their head or eyes, and runs entirely on the device: no images are stored or transmitted. Works with any camera above 480p and ships as SDKs for WebAssembly, Python, .NET, C++, Android and iOS.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/private-identity/">Private Identity</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>on-device processing</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://privateid.com/" target="_blank" rel="noopener">privateid.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://privateid.com/" target="_blank" rel="noopener nofollow">https://privateid.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/private-identity/">Private Identity</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>on-device processing, passive liveness detection, edge processing</dd><dt>How it works</dt><dd>Liveness and anti-spoofing checks run at the edge on the user&#x27;s device, so the selfie is never sent to a server for processing.</dd><dt>For</dt><dd>Businesses: developers, security teams</dd><dt>Design strategy</dt><dd>Separate (isolate); Minimise (destroy)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device</dd><dt>Data it handles</dt><dd>facial images</dd><dt>Deployment</dt><dd>library/SDK, on-device</dd><dt>Works with</dt><dd>WebAssembly, Python, C# .NET, C++, Android, iOS</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://privateid.com/" target="_blank" rel="noopener">privateid.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://privateid.com/" target="_blank" rel="noopener nofollow">https://privateid.com/</a> (product page, 2026-12-09)</li><li> <a href="https://privateid.com/liveness-detection/" target="_blank" rel="noopener nofollow">https://privateid.com/liveness-detection/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Private Identity</h2><ul class="src"><li><a href="../../products/private-identity-biometric-authenticator-face-passkey/">Biometric Authenticator (Face + Passkey)</a> · Privacy-preserving identity</li><li><a href="../../products/private-identity-document-verify-suite/">Document Verify Suite</a> · Privacy-preserving identity</li><li><a href="../../products/private-identity-facial-age-estimation/">Facial Age Estimation</a> · Privacy-preserving identity</li><li><a href="../../products/private-identity-verifiable-credentials/">Verifiable Credentials</a> · Privacy-preserving identity</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

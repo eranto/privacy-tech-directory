@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VEDS for Search: privacy-enhancing computation feature by Vaultree | Privacy Tech Directory</title>
-<meta name="description" content="VEDS for Search: Runs encrypted search operations over data without decrypting it.">
+<meta name="description" content="VEDS for Search: Runs prefix, wildcard, Soundex and date-range searches directly over encrypted datasets, so data never has to be decrypted to be searched…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/vaultree-veds-for-search/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="VEDS for Search: privacy-enhancing computation feature by Vaultree | Privacy Tech Directory">
-<meta property="og:description" content="VEDS for Search: Runs encrypted search operations over data without decrypting it.">
+<meta property="og:description" content="VEDS for Search: Runs prefix, wildcard, Soundex and date-range searches directly over encrypted datasets, so data never has to be decrypted to be searched…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/vaultree-veds-for-search/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VEDS for Search", "description": "Runs encrypted search operations over data without decrypting it.", "url": "https://www.vaultree.com/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Vaultree"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/vaultree-veds-for-search/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VEDS for Search", "description": "Runs prefix, wildcard, Soundex and date-range searches directly over encrypted datasets, so data never has to be decrypted to be searched. Data is encrypted and indexed on the client before it leaves the customer's environment, and each search can be cryptographically signed for an audit trail. It is delivered as an SDK and APIs that drop into Postgres or existing applications, with healthcare and financial services as the named use cases.", "url": "https://www.vaultree.com/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Vaultree"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/vaultree-veds-for-search/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "VEDS for Search"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">VF</span>
   <div class="where">Vaultree · Feature</div>
   <h1>VEDS for Search</h1>
-  <p class="lede">Runs encrypted search operations over data without decrypting it.</p>
+  <p class="lede">Runs prefix, wildcard, Soundex and date-range searches directly over encrypted datasets, so data never has to be decrypted to be searched. Data is encrypted and indexed on the client before it leaves the customer&#x27;s environment, and each search can be cryptographically signed for an audit trail. It is delivered as an SDK and APIs that drop into Postgres or existing applications, with healthcare and financial services as the named use cases.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/vaultree/">Vaultree</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Vaultree Encrypted Data Suite (VEDS)</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>encrypted search</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.vaultree.com/" target="_blank" rel="noopener">vaultree.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.vaultree.com/" target="_blank" rel="noopener nofollow">https://www.vaultree.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/vaultree/">Vaultree</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Vaultree Encrypted Data Suite (VEDS)</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>encrypted search, client-side encryption, signed audit trail</dd><dt>How it works</dt><dd>Client-side encryption and lightweight cryptographic encodings build a searchable encrypted index, so the server processes queries without seeing plaintext or holding the keys.</dd><dt>For</dt><dd>Businesses: healthcare, financial services, developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>databases, documents, transaction logs, patient records</dd><dt>Deployment</dt><dd>library/SDK, API</dd><dt>Works with</dt><dd>Postgres</dd><dt>Regulations named</dt><dd>GDPR, HIPAA</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.vaultree.com/" target="_blank" rel="noopener">vaultree.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.vaultree.com/" target="_blank" rel="noopener nofollow">https://www.vaultree.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.vaultree.com/solutions/veds-search" target="_blank" rel="noopener nofollow">https://www.vaultree.com/solutions/veds-search</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Vaultree</h2><ul class="src"><li><a href="../../products/vaultree-encrypted-data-suite-veds/">Vaultree Encrypted Data Suite (VEDS)</a> · Privacy-enhancing computation</li><li><a href="../../products/vaultree-veds-for-analytics/">VEDS for Analytics</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AgeKit+: privacy-preserving identity product by k-ID | Privacy Tech Directory</title>
-<meta name="description" content="AgeKit+: High-assurance age verification product that lets apps and games confirm a user&#x27;s age.">
+<meta name="description" content="AgeKit+: Verifies age through one API that picks and cascades through methods by jurisdiction: facial age estimation (on device or server-side), ID…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/k-id-agekit/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="AgeKit+: privacy-preserving identity product by k-ID | Privacy Tech Directory">
-<meta property="og:description" content="AgeKit+: High-assurance age verification product that lets apps and games confirm a user&#x27;s age.">
+<meta property="og:description" content="AgeKit+: Verifies age through one API that picks and cascades through methods by jurisdiction: facial age estimation (on device or server-side), ID…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/k-id-agekit/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AgeKit+", "description": "High-assurance age verification product that lets apps and games confirm a user's age.", "url": "https://k-id.com/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "k-ID"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/k-id-agekit/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AgeKit+", "description": "Verifies age through one API that picks and cascades through methods by jurisdiction: facial age estimation (on device or server-side), ID documents, credit cards, open banking or email-based estimation. On-device estimation sends no images or biometric data off the device; the server-side path processes, decides and deletes. Covers 200+ jurisdictions, with models tuned for under-13 and under-16 checks, for games, social media and AI platforms.", "url": "https://k-id.com/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "k-ID"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/k-id-agekit/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "AgeKit+"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">AG</span>
   <div class="where">k-ID · Product</div>
   <h1>AgeKit+</h1>
-  <p class="lede">High-assurance age verification product that lets apps and games confirm a user&#x27;s age.</p>
+  <p class="lede">Verifies age through one API that picks and cascades through methods by jurisdiction: facial age estimation (on device or server-side), ID documents, credit cards, open banking or email-based estimation. On-device estimation sends no images or biometric data off the device; the server-side path processes, decides and deletes. Covers 200+ jurisdictions, with models tuned for under-13 and under-16 checks, for games, social media and AI platforms.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/k-id/">k-ID</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>age verification</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://k-id.com/" target="_blank" rel="noopener">k-id.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://k-id.com/" target="_blank" rel="noopener nofollow">https://k-id.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/k-id/">k-ID</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>age verification, facial age estimation, on-device processing, data minimization, multi-vendor orchestration</dd><dt>How it works</dt><dd>An API call with a jurisdiction code returns an embeddable verification URL; the flow falls back from the lowest-friction method to face scan, ID scan or credit card until the user passes, and reports the result by DOM events, webhooks or a status API.</dd><dt>For</dt><dd>Businesses: privacy and compliance teams, developers, publishers and app makers</dd><dt>Design strategy</dt><dd>Abstract (summarise); Separate (isolate); Minimise (destroy)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the user&#x27;s device and the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>face images, ID documents, payment cards</dd><dt>Deployment</dt><dd>API, on-device</dd><dt>Works with</dt><dd>ConnectID</dd><dt>Regulations named</dt><dd>COPPA, UK Online Safety Act, Australia Online Safety Act, DPDP</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://k-id.com/" target="_blank" rel="noopener">k-id.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://k-id.com/" target="_blank" rel="noopener nofollow">https://k-id.com/</a> (product page, 2026-12-09)</li><li> <a href="https://k-id.com/products/agekit-plus" target="_blank" rel="noopener nofollow">https://k-id.com/products/agekit-plus</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from k-ID</h2><ul class="src"><li><a href="../../products/k-id-agekey/">AgeKey</a> · Privacy-preserving identity</li><li><a href="../../products/k-id-cdk/">CDK</a> · Privacy-preserving identity</li><li><a href="../../products/k-id-family-connect/">Family Connect</a> · Consumer privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

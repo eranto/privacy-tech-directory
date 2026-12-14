@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Constellation: privacy-enhancing computation open source by Edgeless Systems | Privacy Tech Directory</title>
-<meta name="description" content="Constellation: Confidential Kubernetes offering integrated by STACKIT into its sovereign cloud.">
+<meta name="description" content="Constellation: Kubernetes engine that uses confidential computing to isolate whole clusters from the underlying infrastructure. Data stays encrypted in use…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/edgeless-systems-constellation/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Constellation: privacy-enhancing computation open source by Edgeless Systems | Privacy Tech Directory">
-<meta property="og:description" content="Constellation: Confidential Kubernetes offering integrated by STACKIT into its sovereign cloud.">
+<meta property="og:description" content="Constellation: Kubernetes engine that uses confidential computing to isolate whole clusters from the underlying infrastructure. Data stays encrypted in use…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/edgeless-systems-constellation/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Constellation", "description": "Confidential Kubernetes offering integrated by STACKIT into its sovereign cloud.", "url": "https://www.edgeless.systems/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Edgeless Systems"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/edgeless-systems-constellation/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Constellation", "description": "Kubernetes engine that uses confidential computing to isolate whole clusters from the underlying infrastructure. Data stays encrypted in use inside confidential VMs, at rest through transparently encrypted storage and in transit with attested TLS, and cluster security can be verified by CPU-based remote attestation. CNCF-certified, it needs no code changes and has a Terraform provider; STACKIT builds its Confidential Kubernetes on it.", "url": "https://www.edgeless.systems/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Edgeless Systems"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/edgeless-systems-constellation/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Constellation"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">CO</span>
   <div class="where">Edgeless Systems · Open source</div>
   <h1>Constellation</h1>
-  <p class="lede">Confidential Kubernetes offering integrated by STACKIT into its sovereign cloud.</p>
+  <p class="lede">Kubernetes engine that uses confidential computing to isolate whole clusters from the underlying infrastructure. Data stays encrypted in use inside confidential VMs, at rest through transparently encrypted storage and in transit with attested TLS, and cluster security can be verified by CPU-based remote attestation. CNCF-certified, it needs no code changes and has a Terraform provider; STACKIT builds its Confidential Kubernetes on it.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/edgeless-systems/">Edgeless Systems</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>confidential computing</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.edgeless.systems/" target="_blank" rel="noopener">edgeless.systems</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.edgeless.systems/" target="_blank" rel="noopener nofollow">https://www.edgeless.systems/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/edgeless-systems/">Edgeless Systems</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>confidential computing, remote attestation, encryption in use</dd><dt>How it works</dt><dd>Cluster nodes run as confidential VMs, so workloads are encrypted in memory, while storage is encrypted transparently and node traffic uses attested TLS.</dd><dt>For</dt><dd>Businesses: developers, security teams</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>container workloads</dd><dt>Works with</dt><dd>Terraform, OpenStack, STACKIT</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.edgeless.systems/" target="_blank" rel="noopener">edgeless.systems</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.edgeless.systems/" target="_blank" rel="noopener nofollow">https://www.edgeless.systems/</a> (product page, 2026-12-09)</li><li> <a href="https://www.edgeless.systems/resource-library/stackit" target="_blank" rel="noopener nofollow">https://www.edgeless.systems/resource-library/stackit</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Edgeless Systems</h2><ul class="src"><li><a href="../../products/edgeless-systems-contrast/">Contrast</a> · Privacy-enhancing computation</li><li><a href="../../products/edgeless-systems-marblerun/">MarbleRun</a> · Privacy-enhancing computation</li><li><a href="../../products/edgeless-systems-privatemode-ai/">Privatemode AI</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

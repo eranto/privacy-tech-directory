@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cryptee: consumer privacy open source by Cryptee | Privacy Tech Directory</title>
-<meta name="description" content="Cryptee: Browser-based encrypted cloud storage for photos, videos, documents and notes, with client-side encryption, anonymous sign-up and hidden ghost…">
+<meta name="description" content="Cryptee: Encrypted cloud storage for photos, videos, documents, notes and journals, with a built-in encrypted document editor. Files are encrypted with…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cryptee/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Cryptee: consumer privacy open source by Cryptee | Privacy Tech Directory">
-<meta property="og:description" content="Cryptee: Browser-based encrypted cloud storage for photos, videos, documents and notes, with client-side encryption, anonymous sign-up and hidden ghost…">
+<meta property="og:description" content="Cryptee: Encrypted cloud storage for photos, videos, documents, notes and journals, with a built-in encrypted document editor. Files are encrypted with…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cryptee/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cryptee", "description": "Browser-based encrypted cloud storage for photos, videos, documents and notes, with client-side encryption, anonymous sign-up and hidden ghost folders.", "url": "https://crypt.ee/", "applicationCategory": "Consumer privacy", "publisher": {"@type": "Organization", "name": "Cryptee"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cryptee/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cryptee", "description": "Encrypted cloud storage for photos, videos, documents, notes and journals, with a built-in encrypted document editor. Files are encrypted with AES-256 on the device before upload, with a key the service does not hold, and stored on its own servers in Europe. Runs in the browser or as an installable progressive web app; sign-up needs only a username, and 'ghost' folders hide chosen files until their name is typed again.", "url": "https://crypt.ee/", "applicationCategory": "Consumer privacy", "publisher": {"@type": "Organization", "name": "Cryptee"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cryptee/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Cryptee"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">CR</span>
   <div class="where">Cryptee · Open source</div>
   <h1>Cryptee</h1>
-  <p class="lede">Browser-based encrypted cloud storage for photos, videos, documents and notes, with client-side encryption, anonymous sign-up and hidden ghost folders.</p>
+  <p class="lede">Encrypted cloud storage for photos, videos, documents, notes and journals, with a built-in encrypted document editor. Files are encrypted with AES-256 on the device before upload, with a key the service does not hold, and stored on its own servers in Europe. Runs in the browser or as an installable progressive web app; sign-up needs only a username, and &#x27;ghost&#x27; folders hide chosen files until their name is typed again.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Consumer privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cryptee/">Cryptee</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Consumer privacy</dd><dt>Techniques</dt><dd>end-to-end encryption, AES256, client-side encryption</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://crypt.ee/" target="_blank" rel="noopener">crypt.ee</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://crypt.ee/" target="_blank" rel="noopener nofollow">https://crypt.ee/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cryptee/">Cryptee</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Consumer privacy</dd><dt>Techniques</dt><dd>end-to-end encryption, AES256, client-side encryption, OpenPGP, plausible deniability</dd><dt>How it works</dt><dd>Client-side AES-256 encryption with the user&#x27;s key, using OpenPGP.js or the browser&#x27;s built-in encryption algorithms, so the server holds only encrypted data.</dd><dt>For</dt><dd>Consumers: individuals</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Minimise (exclude)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on a service hosting people&#x27;s data and the user&#x27;s device</dd><dt>Data it handles</dt><dd>photos, videos, documents, notes</dd><dt>Deployment</dt><dd>SaaS, progressive web app</dd><dt>Works with</dt><dd>Evernote (import)</dd><dt>Regulations named</dt><dd>GDPR</dd><dt>Pricing</dt><dd>Freemium</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://crypt.ee/" target="_blank" rel="noopener">crypt.ee</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://crypt.ee/" target="_blank" rel="noopener nofollow">https://crypt.ee/</a> (product page, 2026-12-09)</li><li> <a href="https://crypt.ee/security" target="_blank" rel="noopener nofollow">https://crypt.ee/security</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

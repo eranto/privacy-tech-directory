@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CookieYes MCP Server: consent management feature by CookieYes | Privacy Tech Directory</title>
-<meta name="description" content="CookieYes MCP Server: Lets users manage consent settings from AI assistants such as Claude and ChatGPT.">
+<meta name="description" content="CookieYes MCP Server: Connects a CookieYes account to AI assistants such as Claude, ChatGPT, Cursor and VS Code through the Model Context Protocol, so users…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cookieyes-mcp-server/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="CookieYes MCP Server: consent management feature by CookieYes | Privacy Tech Directory">
-<meta property="og:description" content="CookieYes MCP Server: Lets users manage consent settings from AI assistants such as Claude and ChatGPT.">
+<meta property="og:description" content="CookieYes MCP Server: Connects a CookieYes account to AI assistants such as Claude, ChatGPT, Cursor and VS Code through the Model Context Protocol, so users…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cookieyes-mcp-server/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CookieYes MCP Server", "description": "Lets users manage consent settings from AI assistants such as Claude and ChatGPT.", "url": "https://www.cookieyes.com/", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "CookieYes"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cookieyes-mcp-server/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CookieYes MCP Server", "description": "Connects a CookieYes account to AI assistants such as Claude, ChatGPT, Cursor and VS Code through the Model Context Protocol, so users can check banner status, run cookie scans and change banner design in a conversation. The assistant can read banner settings and scan results but not consent logs, visitor data or cookie values. It is a hosted service available on every CookieYes plan, including Free.", "url": "https://www.cookieyes.com/", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "CookieYes"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cookieyes-mcp-server/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "CookieYes MCP Server"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">CM</span>
   <div class="where">CookieYes · Feature</div>
   <h1>CookieYes MCP Server</h1>
-  <p class="lede">Lets users manage consent settings from AI assistants such as Claude and ChatGPT.</p>
+  <p class="lede">Connects a CookieYes account to AI assistants such as Claude, ChatGPT, Cursor and VS Code through the Model Context Protocol, so users can check banner status, run cookie scans and change banner design in a conversation. The assistant can read banner settings and scan results but not consent logs, visitor data or cookie values. It is a hosted service available on every CookieYes plan, including Free.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Consent management</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cookieyes/">CookieYes</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>CookieYes CMP</dd><dt>Category</dt><dd>Consent management</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.cookieyes.com/" target="_blank" rel="noopener">cookieyes.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.cookieyes.com/" target="_blank" rel="noopener nofollow">https://www.cookieyes.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cookieyes/">CookieYes</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>CookieYes CMP</dd><dt>Category</dt><dd>Consent management</dd><dt>Techniques</dt><dd>Model Context Protocol, OAuth</dd><dt>How it works</dt><dd>A hosted MCP server, authorized by OAuth from the CookieYes account, exposes banner and scan tools to the assistant, which asks the user to approve changes.</dd><dt>For</dt><dd>Businesses: publishers and app makers</dd><dt>Design strategy</dt><dd>Control (consent)</dd><dt>Approach</dt><dd>Privacy by policy, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>cookie scan results, banner settings</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Works with</dt><dd>Claude, ChatGPT, Claude Code, Codex, Cursor, Visual Studio Code, Lovable, Vercel</dd><dt>Pricing</dt><dd>Free</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.cookieyes.com/" target="_blank" rel="noopener">cookieyes.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.cookieyes.com/" target="_blank" rel="noopener nofollow">https://www.cookieyes.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.cookieyes.com/mcp-server/" target="_blank" rel="noopener nofollow">https://www.cookieyes.com/mcp-server/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from CookieYes</h2><ul class="src"><li><a href="../../products/cookieyes-cmp/">CookieYes CMP</a> · Consent management</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CookieLet: consent management product by CookieLet | Privacy Tech Directory</title>
-<meta name="description" content="CookieLet: Cookie consent platform with scanner, banner, timestamped consent logs and generated policies.">
+<meta name="description" content="CookieLet: Cookie consent platform that crawls a website in a real browser to find the cookies, pixels and third-party scripts it sets, sorts them into…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cookielet/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="CookieLet: consent management product by CookieLet | Privacy Tech Directory">
-<meta property="og:description" content="CookieLet: Cookie consent platform with scanner, banner, timestamped consent logs and generated policies.">
+<meta property="og:description" content="CookieLet: Cookie consent platform that crawls a website in a real browser to find the cookies, pixels and third-party scripts it sets, sorts them into…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cookielet/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CookieLet", "description": "Cookie consent platform with scanner, banner, timestamped consent logs and generated policies.", "url": "https://www.cookielet.com/", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "CookieLet"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cookielet/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CookieLet", "description": "Cookie consent platform that crawls a website in a real browser to find the cookies, pixels and third-party scripts it sets, sorts them into categories, and keeps the banner and cookie policy in sync. Each visitor sees a banner suited to their location (opt-in in the EU, opt-out in California); non-essential scripts are blocked until consent and every choice is logged with a timestamp. A free plan covers 5,000 pageviews a month.", "url": "https://www.cookielet.com/", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "CookieLet"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cookielet/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "CookieLet"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">CO</span>
   <div class="where">CookieLet · Product</div>
   <h1>CookieLet</h1>
-  <p class="lede">Cookie consent platform with scanner, banner, timestamped consent logs and generated policies.</p>
+  <p class="lede">Cookie consent platform that crawls a website in a real browser to find the cookies, pixels and third-party scripts it sets, sorts them into categories, and keeps the banner and cookie policy in sync. Each visitor sees a banner suited to their location (opt-in in the EU, opt-out in California); non-essential scripts are blocked until consent and every choice is logged with a timestamp. A free plan covers 5,000 pageviews a month.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Consent management</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cookielet/">CookieLet</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Consent management</dd><dt>Techniques</dt><dd>cookie scanning</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.cookielet.com/" target="_blank" rel="noopener">cookielet.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.cookielet.com/" target="_blank" rel="noopener nofollow">https://www.cookielet.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cookielet/">CookieLet</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Consent management</dd><dt>Techniques</dt><dd>cookie scanning, script blocking, geo-targeting, consent logs, Global Privacy Control, IAB TCF v2.4</dd><dt>How it works</dt><dd>A scheduled real-browser crawl inventories cookies and scripts, and a header script geo-targets the banner, auto-blocks scripts before consent and logs each choice with a timestamp.</dd><dt>For</dt><dd>Businesses: publishers and app makers, small businesses</dd><dt>Design strategy</dt><dd>Control (consent); Inform (supply)</dd><dt>Approach</dt><dd>Privacy by policy, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>cookies and trackers</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Works with</dt><dd>Google Consent Mode v2, Google Tag Manager, WordPress, Shopify</dd><dt>Regulations named</dt><dd>GDPR, CCPA/CPRA, PIPEDA, ePrivacy, LGPD, POPIA, Law 25, nFADP</dd><dt>Pricing</dt><dd>Freemium</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.cookielet.com/" target="_blank" rel="noopener">cookielet.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.cookielet.com/" target="_blank" rel="noopener nofollow">https://www.cookielet.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.cookielet.com/cookie-scanner" target="_blank" rel="noopener nofollow">https://www.cookielet.com/cookie-scanner</a> (vendor page, 2026-12-14)</li><li> <a href="https://www.cookielet.com/pricing" target="_blank" rel="noopener nofollow">https://www.cookielet.com/pricing</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

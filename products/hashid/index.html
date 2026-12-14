@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>hashID: privacy-preserving identity product by hashID | Privacy Tech Directory</title>
-<meta name="description" content="hashID: Identity wallet, age check and messenger from one provider.">
+<meta name="description" content="hashID: iPhone app that combines an identity wallet, a credential issuer and a verifier with an end-to-end encrypted messenger. The user scans the chip in…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/hashid/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="hashID: privacy-preserving identity product by hashID | Privacy Tech Directory">
-<meta property="og:description" content="hashID: Identity wallet, age check and messenger from one provider.">
+<meta property="og:description" content="hashID: iPhone app that combines an identity wallet, a credential issuer and a verifier with an end-to-end encrypted messenger. The user scans the chip in…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/hashid/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "hashID", "description": "Identity wallet, age check and messenger from one provider.", "url": "https://hashid.eu/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "hashID"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/hashid/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "hashID", "description": "iPhone app that combines an identity wallet, a credential issuer and a verifier with an end-to-end encrypted messenger. The user scans the chip in an ID document once via NFC, then shows only what is asked for, such as a yes or no answer to 'over 18?'. It follows the EUDI wallet standards (OpenID4VCI, OpenID4VP, SD-JWT VC, mdoc) and can chat with opted-in WhatsApp users under the EU Digital Markets Act. Android is in development.", "url": "https://hashid.eu/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "hashID"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/hashid/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "hashID"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">HA</span>
   <div class="where">hashID · Product</div>
   <h1>hashID</h1>
-  <p class="lede">Identity wallet, age check and messenger from one provider.</p>
+  <p class="lede">iPhone app that combines an identity wallet, a credential issuer and a verifier with an end-to-end encrypted messenger. The user scans the chip in an ID document once via NFC, then shows only what is asked for, such as a yes or no answer to &#x27;over 18?&#x27;. It follows the EUDI wallet standards (OpenID4VCI, OpenID4VP, SD-JWT VC, mdoc) and can chat with opted-in WhatsApp users under the EU Digital Markets Act. Android is in development.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/hashid/">hashID</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>age verification</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://hashid.eu/" target="_blank" rel="noopener">hashid.eu</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://hashid.eu/" target="_blank" rel="noopener nofollow">https://hashid.eu/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/hashid/">hashID</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>age verification, selective disclosure, end-to-end encryption, verifiable credentials</dd><dt>How it works</dt><dd>Reads the state-written data from the ID document&#x27;s chip via NFC, keeps credentials in the phone&#x27;s secure hardware, and answers verifiers with only the requested attribute (for age, a single bit).</dd><dt>For</dt><dd>Consumers: individuals</dd><dt>Design strategy</dt><dd>Minimise (select); Abstract (summarise); Hide (obfuscate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device; data left anonymous</dd><dt>Data it handles</dt><dd>identity documents, messages</dd><dt>Deployment</dt><dd>mobile app, on-device</dd><dt>Works with</dt><dd>WhatsApp</dd><dt>Regulations named</dt><dd>eIDAS 2.0, DMA</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://hashid.eu/" target="_blank" rel="noopener">hashid.eu</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://hashid.eu/" target="_blank" rel="noopener nofollow">https://hashid.eu/</a> (product page, 2026-12-09)</li><li> <a href="https://hashid.eu/en/" target="_blank" rel="noopener nofollow">https://hashid.eu/en/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>

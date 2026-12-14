@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DESILO Private AI: ai / llm privacy product by DESILO | Privacy Tech Directory</title>
-<meta name="description" content="DESILO Private AI: Private AI infrastructure that lets organisations use AI on sensitive data without leaking it.">
+<meta name="description" content="DESILO Private AI: Runs AI inference, including LLMs, entirely on fully homomorphically encrypted data, so user input is never exposed in plaintext. Input…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/desilo-private-ai/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="DESILO Private AI: ai / llm privacy product by DESILO | Privacy Tech Directory">
-<meta property="og:description" content="DESILO Private AI: Private AI infrastructure that lets organisations use AI on sensitive data without leaking it.">
+<meta property="og:description" content="DESILO Private AI: Runs AI inference, including LLMs, entirely on fully homomorphically encrypted data, so user input is never exposed in plaintext. Input…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/desilo-private-ai/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DESILO Private AI", "description": "Private AI infrastructure that lets organisations use AI on sensitive data without leaking it.", "url": "https://desilo.ai", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "DESILO"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/desilo-private-ai/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DESILO Private AI", "description": "Runs AI inference, including LLMs, entirely on fully homomorphically encrypted data, so user input is never exposed in plaintext. Input is encrypted on the user's device and the model computes on the ciphertext; LLMs ported to FHE come as a package without customer retraining. It uses the GL scheme co-developed with Craig Gentry and deploys on premises, in the cloud or hybrid, for finance, healthcare, public-sector and defense data.", "url": "https://desilo.ai", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "DESILO"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/desilo-private-ai/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "DESILO Private AI"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">DP</span>
   <div class="where">DESILO · Product</div>
   <h1>DESILO Private AI</h1>
-  <p class="lede">Private AI infrastructure that lets organisations use AI on sensitive data without leaking it.</p>
+  <p class="lede">Runs AI inference, including LLMs, entirely on fully homomorphically encrypted data, so user input is never exposed in plaintext. Input is encrypted on the user&#x27;s device and the model computes on the ciphertext; LLMs ported to FHE come as a package without customer retraining. It uses the GL scheme co-developed with Craig Gentry and deploys on premises, in the cloud or hybrid, for finance, healthcare, public-sector and defense data.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/desilo/">DESILO</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>FHE</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://desilo.ai" target="_blank" rel="noopener">desilo.ai</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://desilo.ai" target="_blank" rel="noopener nofollow">https://desilo.ai</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/desilo/">DESILO</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>FHE, encrypted LLM inference, GL scheme</dd><dt>How it works</dt><dd>Data is encrypted on the client device and sent to the server, where an FHE-ported model performs inference on the ciphertext and returns an encrypted result.</dd><dt>For</dt><dd>Businesses and government: financial services, healthcare, public sector, AI builders</dd><dt>Design strategy</dt><dd>Hide (obfuscate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device and the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>financial data, medical records, confidential documents</dd><dt>Deployment</dt><dd>self-hosted, SaaS</dd><dt>Regulations named</dt><dd>GDPR, EU AI Act, PIPA (Korea)</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://desilo.ai" target="_blank" rel="noopener">desilo.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://desilo.ai" target="_blank" rel="noopener nofollow">https://desilo.ai</a> (product page, 2026-12-09)</li><li> <a href="https://desilo.ai/solutions/private-ai" target="_blank" rel="noopener nofollow">https://desilo.ai/solutions/private-ai</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from DESILO</h2><ul class="src"><li><a href="../../products/desilo-data-clean-room/">DESILO Data Clean Room</a> · Clean rooms &amp; collaboration</li><li><a href="../../products/desilo-fhe-library/">DESILO FHE Library</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

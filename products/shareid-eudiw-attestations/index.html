@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EUDIW Attestations: privacy-preserving identity feature by ShareID | Privacy Tech Directory</title>
-<meta name="description" content="EUDIW Attestations: Issuance and verification of EAA and QEAA attestations for the EU digital identity wallet.">
+<meta name="description" content="EUDIW Attestations: Lets a relying party accept the EU Digital Identity Wallet for onboarding and issue attestations to it. It verifies PID attestations…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/shareid-eudiw-attestations/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="EUDIW Attestations: privacy-preserving identity feature by ShareID | Privacy Tech Directory">
-<meta property="og:description" content="EUDIW Attestations: Issuance and verification of EAA and QEAA attestations for the EU digital identity wallet.">
+<meta property="og:description" content="EUDIW Attestations: Lets a relying party accept the EU Digital Identity Wallet for onboarding and issue attestations to it. It verifies PID attestations…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/shareid-eudiw-attestations/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "EUDIW Attestations", "description": "Issuance and verification of EAA and QEAA attestations for the EU digital identity wallet.", "url": "https://www.shareid.ai/en", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "ShareID"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/shareid-eudiw-attestations/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "EUDIW Attestations", "description": "Lets a relying party accept the EU Digital Identity Wallet for onboarding and issue attestations to it. It verifies PID attestations, checks issuer legitimacy, authenticates the user and extracts only the required attributes, and verifies other attestations such as age over 16, 18 or 21. It also issues qualified (QEAA) or non-qualified (EAA) attestations, with fallback to document-based onboarding. Delivered as an SDK, as SaaS or on premises.", "url": "https://www.shareid.ai/en", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "ShareID"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/shareid-eudiw-attestations/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "EUDIW Attestations"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">EA</span>
   <div class="where">ShareID · Feature</div>
   <h1>EUDIW Attestations</h1>
-  <p class="lede">Issuance and verification of EAA and QEAA attestations for the EU digital identity wallet.</p>
+  <p class="lede">Lets a relying party accept the EU Digital Identity Wallet for onboarding and issue attestations to it. It verifies PID attestations, checks issuer legitimacy, authenticates the user and extracts only the required attributes, and verifies other attestations such as age over 16, 18 or 21. It also issues qualified (QEAA) or non-qualified (EAA) attestations, with fallback to document-based onboarding. Delivered as an SDK, as SaaS or on premises.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/shareid/">ShareID</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>ShareID</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>EUDI Wallet attestation</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.shareid.ai/en" target="_blank" rel="noopener">shareid.ai</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.shareid.ai/en" target="_blank" rel="noopener nofollow">https://www.shareid.ai/en</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/shareid/">ShareID</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>ShareID</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>EUDI Wallet attestation, verifiable credentials, age verification</dd><dt>How it works</dt><dd>An SDK in the relying party&#x27;s app receives attestations from the user&#x27;s EUDI Wallet, checks the issuer&#x27;s legitimacy, authenticates the user and extracts the required attributes.</dd><dt>For</dt><dd>Businesses: financial services, automotive and mobility</dd><dt>Design strategy</dt><dd>Minimise (select); Control (consent)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on a service hosting people&#x27;s data</dd><dt>Data it handles</dt><dd>identity attestations, personal identification data (PID)</dd><dt>Deployment</dt><dd>library/SDK, SaaS, self-hosted</dd><dt>Works with</dt><dd>EUDI Wallet</dd><dt>Regulations named</dt><dd>eIDAS 2.0, GDPR</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.shareid.ai/en" target="_blank" rel="noopener">shareid.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.shareid.ai/en" target="_blank" rel="noopener nofollow">https://www.shareid.ai/en</a> (product page, 2026-12-09)</li><li> <a href="https://www.shareid.ai/en/product-pages/eudiw-attestation" target="_blank" rel="noopener nofollow">https://www.shareid.ai/en/product-pages/eudiw-attestation</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from ShareID</h2><ul class="src"><li><a href="../../products/shareid/">ShareID</a> · Privacy-preserving identity</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

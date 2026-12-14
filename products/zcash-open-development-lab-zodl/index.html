@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zodl: privacy blockchains / zk product by Zcash Open Development Lab | Privacy Tech Directory</title>
-<meta name="description" content="Zodl: Mobile wallet for shielded Zcash payments, self-custodied, with cross-chain payments and swaps.">
+<meta name="description" content="Zodl: Self-custody mobile wallet for shielded Zcash (ZEC), formerly named Zashi. Besides private ZEC-to-ZEC payments, it offers CrossPay, which pays…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/zcash-open-development-lab-zodl/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Zodl: privacy blockchains / zk product by Zcash Open Development Lab | Privacy Tech Directory">
-<meta property="og:description" content="Zodl: Mobile wallet for shielded Zcash payments, self-custodied, with cross-chain payments and swaps.">
+<meta property="og:description" content="Zodl: Self-custody mobile wallet for shielded Zcash (ZEC), formerly named Zashi. Besides private ZEC-to-ZEC payments, it offers CrossPay, which pays…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/zcash-open-development-lab-zodl/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Zodl", "description": "Mobile wallet for shielded Zcash payments, self-custodied, with cross-chain payments and swaps.", "url": "https://zodl.com/", "applicationCategory": "Privacy blockchains / ZK", "publisher": {"@type": "Organization", "name": "Zcash Open Development Lab"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/zcash-open-development-lab-zodl/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Zodl", "description": "Self-custody mobile wallet for shielded Zcash (ZEC), formerly named Zashi. Besides private ZEC-to-ZEC payments, it offers CrossPay, which pays recipients in another asset such as BTC or a stablecoin, swaps via NEAR Intents, one-tap shielding of transparent balances, encrypted notes, Keystone hardware-wallet signing and in-store payments through Flexa. The app collects no in-app analytics, only anonymized crash reports.", "url": "https://zodl.com/", "applicationCategory": "Privacy blockchains / ZK", "publisher": {"@type": "Organization", "name": "Zcash Open Development Lab"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/zcash-open-development-lab-zodl/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Zodl"}]}</script>
 </head>
 <body>
@@ -75,11 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">ZO</span>
   <div class="where">Zcash Open Development Lab · Product</div>
   <h1>Zodl</h1>
-  <p class="lede">Mobile wallet for shielded Zcash payments, self-custodied, with cross-chain payments and swaps.</p>
+  <p class="lede">Self-custody mobile wallet for shielded Zcash (ZEC), formerly named Zashi. Besides private ZEC-to-ZEC payments, it offers CrossPay, which pays recipients in another asset such as BTC or a stablecoin, swaps via NEAR Intents, one-tap shielding of transparent balances, encrypted notes, Keystone hardware-wallet signing and in-store payments through Flexa. The app collects no in-app analytics, only anonymized crash reports.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy blockchains / ZK</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/zcash-open-development-lab/">Zcash Open Development Lab</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy blockchains / ZK</dd><dt>Techniques</dt><dd>shielded Zcash</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://zodl.com/" target="_blank" rel="noopener">zodl.com</a></dd></dl>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/zcash-open-development-lab/">Zcash Open Development Lab</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy blockchains / ZK</dd><dt>Techniques</dt><dd>shielded Zcash, self-custody, encrypted memos, no analytics</dd><dt>How it works</dt><dd>Payments use Zcash&#x27;s shielded pool, which keeps transaction details hidden on the blockchain; transparent ZEC received from exchanges is moved into the shielded pool with a single tap.</dd><dt>For</dt><dd>Consumers: individuals</dd><dt>Design strategy</dt><dd>Hide (obfuscate, mix); Minimise (exclude)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device; data left pseudonymous</dd><dt>Data it handles</dt><dd>cryptocurrency transactions, payment memos</dd><dt>Deployment</dt><dd>mobile app</dd><dt>Works with</dt><dd>NEAR Intents, Keystone, Flexa</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://zodl.com/" target="_blank" rel="noopener">zodl.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://zodl.com/" target="_blank" rel="noopener nofollow">https://zodl.com/</a> (product page, 2026-12-09)</li></ul>
 </div>
 <section class="related"><h2>More from Zcash Open Development Lab</h2><ul class="src"><li><a href="../../products/zcash-open-development-lab-crosspay/">CrossPay</a> · Privacy blockchains / ZK</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

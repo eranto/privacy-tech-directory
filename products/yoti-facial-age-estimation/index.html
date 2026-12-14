@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Facial Age Estimation: privacy-preserving identity product by Yoti | Privacy Tech Directory</title>
-<meta name="description" content="Facial Age Estimation: Estimates a person&#x27;s age from a selfie so age checks can be done without identity documents.">
+<meta name="description" content="Facial Age Estimation: Estimates a person&#x27;s age from a live selfie taken on a phone, laptop or terminal, so age checks can be done without identity…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/yoti-facial-age-estimation/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Facial Age Estimation: privacy-preserving identity product by Yoti | Privacy Tech Directory">
-<meta property="og:description" content="Facial Age Estimation: Estimates a person&#x27;s age from a selfie so age checks can be done without identity documents.">
+<meta property="og:description" content="Facial Age Estimation: Estimates a person&#x27;s age from a live selfie taken on a phone, laptop or terminal, so age checks can be done without identity…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/yoti-facial-age-estimation/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Facial Age Estimation", "description": "Estimates a person's age from a selfie so age checks can be done without identity documents.", "url": "https://www.yoti.com/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Yoti"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/yoti-facial-age-estimation/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Facial Age Estimation", "description": "Estimates a person's age from a live selfie taken on a phone, laptop or terminal, so age checks can be done without identity documents, name or date of birth. A liveness check guards against deepfakes, masks and injection attacks, the result returns through an API in under a second, and images are deleted immediately and permanently. Stated accuracy is 1.3 years for 13-17 year olds, and the method has been evaluated by NIST.", "url": "https://www.yoti.com/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Yoti"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/yoti-facial-age-estimation/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Facial Age Estimation"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">FA</span>
   <div class="where">Yoti · Product</div>
   <h1>Facial Age Estimation</h1>
-  <p class="lede">Estimates a person&#x27;s age from a selfie so age checks can be done without identity documents.</p>
+  <p class="lede">Estimates a person&#x27;s age from a live selfie taken on a phone, laptop or terminal, so age checks can be done without identity documents, name or date of birth. A liveness check guards against deepfakes, masks and injection attacks, the result returns through an API in under a second, and images are deleted immediately and permanently. Stated accuracy is 1.3 years for 13-17 year olds, and the method has been evaluated by NIST.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/yoti/">Yoti</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>facial age estimation</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.yoti.com/" target="_blank" rel="noopener">yoti.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.yoti.com/" target="_blank" rel="noopener nofollow">https://www.yoti.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/yoti/">Yoti</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>facial age estimation, liveness detection, data deletion after processing</dd><dt>How it works</dt><dd>A face-capture module takes a selfie, a model estimates age from the image and runs a liveness check, and the result is returned via API before the image is deleted.</dd><dt>For</dt><dd>Businesses: any organisation</dd><dt>Design strategy</dt><dd>Minimise (exclude, destroy); Abstract (summarise)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left anonymous</dd><dt>Data it handles</dt><dd>facial images</dd><dt>Deployment</dt><dd>API</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.yoti.com/" target="_blank" rel="noopener">yoti.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.yoti.com/" target="_blank" rel="noopener nofollow">https://www.yoti.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.yoti.com/business/facial-age-estimation/" target="_blank" rel="noopener nofollow">https://www.yoti.com/business/facial-age-estimation/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Yoti</h2><ul class="src"><li><a href="../../products/yoti-id/">Yoti ID</a> · Privacy-preserving identity</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

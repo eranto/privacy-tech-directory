@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iTrustee SDK: privacy-enhancing computation open source by Huawei | Privacy Tech Directory</title>
-<meta name="description" content="iTrustee SDK: Open-source SDK (interfaces and libraries) for building trusted applications that run in the iTrustee secure OS on Arm TrustZone servers such…">
+<meta name="description" content="iTrustee SDK: Interfaces, function libraries and dependencies for compiling trusted applications (TAs) that run on the iTrustee secure OS on Arm-based…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/huawei-itrustee-sdk/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="iTrustee SDK: privacy-enhancing computation open source by Huawei | Privacy Tech Directory">
-<meta property="og:description" content="iTrustee SDK: Open-source SDK (interfaces and libraries) for building trusted applications that run in the iTrustee secure OS on Arm TrustZone servers such…">
+<meta property="og:description" content="iTrustee SDK: Interfaces, function libraries and dependencies for compiling trusted applications (TAs) that run on the iTrustee secure OS on Arm-based…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/huawei-itrustee-sdk/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "iTrustee SDK", "description": "Open-source SDK (interfaces and libraries) for building trusted applications that run in the iTrustee secure OS on Arm TrustZone servers such as Kunpeng 920.", "url": "https://github.com/openeuler-mirror/itrustee_sdk", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Huawei"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/huawei-itrustee-sdk/", "datePublished": "2021-05-08"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "iTrustee SDK", "description": "Interfaces, function libraries and dependencies for compiling trusted applications (TAs) that run on the iTrustee secure OS on Arm-based servers such as Kunpeng 920. Includes demo trusted and client applications that build with Make or CMake; a compiled TA is installed on the server and invoked by a client application (CA). Released under the Mulan Permissive Software License v2.", "url": "https://github.com/openeuler-mirror/itrustee_sdk", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Huawei"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/huawei-itrustee-sdk/", "datePublished": "2021-05-08"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "iTrustee SDK"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">IS</span>
   <div class="where">Huawei · Open source</div>
   <h1>iTrustee SDK</h1>
-  <p class="lede">Open-source SDK (interfaces and libraries) for building trusted applications that run in the iTrustee secure OS on Arm TrustZone servers such as Kunpeng 920.</p>
+  <p class="lede">Interfaces, function libraries and dependencies for compiling trusted applications (TAs) that run on the iTrustee secure OS on Arm-based servers such as Kunpeng 920. Includes demo trusted and client applications that build with Make or CMake; a compiled TA is installed on the server and invoked by a client application (CA). Released under the Mulan Permissive Software License v2.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Huawei</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>TEE</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>May 2021</dd><dt>Dates</dt><dd>The date is the repository&#x27;s first tagged release.</dd><dt>Product page</dt><dd><a href="https://github.com/openeuler-mirror/itrustee_sdk" target="_blank" rel="noopener">github.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://github.com/openeuler-mirror/itrustee_sdk" target="_blank" rel="noopener nofollow">https://github.com/openeuler-mirror/itrustee_sdk</a> (product page, 2026-12-09)</li><li> <a href="https://api.github.com/repos/openeuler-mirror/itrustee_sdk/tags" target="_blank" rel="noopener nofollow">https://api.github.com/repos/openeuler-mirror/itrustee_sdk/tags</a> (tags v0.1.0 to v7.9.0; the v0.1.0 tag points to a commit dated 2021-05-08, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd>Huawei</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>TEE</dd><dt>How it works</dt><dd>A TA compiled against the SDK is copied as a .sec binary to /var/itrustee/ta on the server, and a client application in /vendor/bin calls it.</dd><dt>For</dt><dd>Businesses: developers</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/openeuler-mirror/itrustee_sdk" target="_blank" rel="noopener">openeuler-mirror/itrustee_sdk</a> (license MulanPSL-2.0)</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>May 2021</dd><dt>Dates</dt><dd>The date is the repository&#x27;s first tagged release.</dd><dt>Product page</dt><dd><a href="https://github.com/openeuler-mirror/itrustee_sdk" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://github.com/openeuler-mirror/itrustee_sdk" target="_blank" rel="noopener nofollow">https://github.com/openeuler-mirror/itrustee_sdk</a> (product page, 2026-12-09)</li><li> <a href="https://api.github.com/repos/openeuler-mirror/itrustee_sdk/tags" target="_blank" rel="noopener nofollow">https://api.github.com/repos/openeuler-mirror/itrustee_sdk/tags</a> (tags v0.1.0 to v7.9.0; the v0.1.0 tag points to a commit dated 2021-05-08, 2026-12-09)</li><li> <a href="https://github.com/openeuler-mirror/itrustee_sdk/blob/master/License/LICENSE" target="_blank" rel="noopener nofollow">https://github.com/openeuler-mirror/itrustee_sdk/blob/master/License/LICENSE</a> (vendor page, 2026-12-14)</li><li> <a href="https://github.com/openeuler-mirror/itrustee_sdk/blob/master/README_EN.md" target="_blank" rel="noopener nofollow">https://github.com/openeuler-mirror/itrustee_sdk/blob/master/README_EN.md</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Huawei</h2><ul class="src"><li><a href="../../products/huawei-secgear/">secGear</a> · Privacy-enhancing computation</li><li><a href="../../products/huawei-mindspore-armour/">MindSpore Armour (MindArmour)</a> · AI / LLM privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

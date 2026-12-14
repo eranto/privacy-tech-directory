@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Consent Management: consent management product by Cloud Compliance | Privacy Tech Directory</title>
-<meta name="description" content="Consent Management: Tracks consent across channels for Salesforce contacts.">
+<meta name="description" content="Consent Management: Stores opt-in and opt-out records for each Salesforce contact by channel, purpose and timestamp, with a versioned audit trail that can…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cloud-compliance-consent-management/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Consent Management: consent management product by Cloud Compliance | Privacy Tech Directory">
-<meta property="og:description" content="Consent Management: Tracks consent across channels for Salesforce contacts.">
+<meta property="og:description" content="Consent Management: Stores opt-in and opt-out records for each Salesforce contact by channel, purpose and timestamp, with a versioned audit trail that can…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cloud-compliance-consent-management/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Consent Management", "description": "Tracks consent across channels for Salesforce contacts.", "url": "https://cloudcompliance.app/", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "Cloud Compliance"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cloud-compliance-consent-management/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Consent Management", "description": "Stores opt-in and opt-out records for each Salesforce contact by channel, purpose and timestamp, with a versioned audit trail that can be exported for regulators. Opted-out contacts are suppressed automatically from Salesforce campaigns, Marketing Cloud journeys and data exports, with separate rules per jurisdiction. Runs as a managed package inside the customer's Salesforce org.", "url": "https://cloudcompliance.app/", "applicationCategory": "Consent management", "publisher": {"@type": "Organization", "name": "Cloud Compliance"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cloud-compliance-consent-management/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Consent Management"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">CM</span>
   <div class="where">Cloud Compliance · Product</div>
   <h1>Consent Management</h1>
-  <p class="lede">Tracks consent across channels for Salesforce contacts.</p>
+  <p class="lede">Stores opt-in and opt-out records for each Salesforce contact by channel, purpose and timestamp, with a versioned audit trail that can be exported for regulators. Opted-out contacts are suppressed automatically from Salesforce campaigns, Marketing Cloud journeys and data exports, with separate rules per jurisdiction. Runs as a managed package inside the customer&#x27;s Salesforce org.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Consent management</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cloud-compliance/">Cloud Compliance</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Consent management</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cloudcompliance.app/" target="_blank" rel="noopener">cloudcompliance.app</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://cloudcompliance.app/" target="_blank" rel="noopener nofollow">https://cloudcompliance.app/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/cloud-compliance/">Cloud Compliance</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Consent management</dd><dt>Techniques</dt><dd>consent management</dd><dt>How it works</dt><dd>Consent events are written as native Salesforce records linked to the Individual object, and suppression rules read them to exclude opted-out contacts from campaigns.</dd><dt>For</dt><dd>Businesses: privacy and compliance teams, advertisers and marketers</dd><dt>Design strategy</dt><dd>Control (consent); Demonstrate (record)</dd><dt>Approach</dt><dd>Privacy by policy, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>CRM records</dd><dt>Deployment</dt><dd>Salesforce managed package</dd><dt>Works with</dt><dd>Salesforce, Marketing Cloud, Pardot</dd><dt>Regulations named</dt><dd>GDPR, CCPA, CASL, CAN-SPAM</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cloudcompliance.app/" target="_blank" rel="noopener">cloudcompliance.app</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://cloudcompliance.app/" target="_blank" rel="noopener nofollow">https://cloudcompliance.app/</a> (product page, 2026-12-09)</li><li> <a href="https://cloudcompliance.app/products/consent-management" target="_blank" rel="noopener nofollow">https://cloudcompliance.app/products/consent-management</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Cloud Compliance</h2><ul class="src"><li><a href="../../products/cloud-compliance-data-retention/">Data Retention</a> · Privacy program &amp; compliance</li><li><a href="../../products/cloud-compliance-personal-data-discovery/">Personal Data Discovery</a> · Data discovery / DSPM</li><li><a href="../../products/cloud-compliance-policy-notice-management/">Policy &amp; Notice Management</a> · Privacy program &amp; compliance</li><li><a href="../../products/cloud-compliance-privacy-rights-automation/">Privacy Rights Automation</a> · Data subject rights &amp; mapping</li><li><a href="../../products/cloud-compliance-sandbox-datamasker/">Sandbox DataMasker</a> · De-identification &amp; vaults</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

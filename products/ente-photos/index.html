@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ente Photos: consumer privacy open source by Ente | Privacy Tech Directory</title>
-<meta name="description" content="Ente Photos: End-to-end encrypted, open-source photo storage and sharing app with on-device face recognition.">
+<meta name="description" content="Ente Photos: Photo and video backup and sharing app in which files and their metadata are encrypted on the user&#x27;s device before upload. It runs face…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/ente-photos/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Ente Photos: consumer privacy open source by Ente | Privacy Tech Directory">
-<meta property="og:description" content="Ente Photos: End-to-end encrypted, open-source photo storage and sharing app with on-device face recognition.">
+<meta property="og:description" content="Ente Photos: Photo and video backup and sharing app in which files and their metadata are encrypted on the user&#x27;s device before upload. It runs face…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/ente-photos/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ente Photos", "description": "End-to-end encrypted, open-source photo storage and sharing app with on-device face recognition.", "url": "https://ente.com/", "applicationCategory": "Consumer privacy", "publisher": {"@type": "Organization", "name": "Ente"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/ente-photos/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ente Photos", "description": "Photo and video backup and sharing app in which files and their metadata are encrypted on the user's device before upload. It runs face detection and grouping on the device, offers natural-language search, shared albums and public links, family plans, and import from Google Photos. The source code is open, has been audited, and the server can be self-hosted. A 10 GB plan is free.", "url": "https://ente.com/", "applicationCategory": "Consumer privacy", "publisher": {"@type": "Organization", "name": "Ente"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/ente-photos/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Ente Photos"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">EP</span>
   <div class="where">Ente · Open source</div>
   <h1>Ente Photos</h1>
-  <p class="lede">End-to-end encrypted, open-source photo storage and sharing app with on-device face recognition.</p>
+  <p class="lede">Photo and video backup and sharing app in which files and their metadata are encrypted on the user&#x27;s device before upload. It runs face detection and grouping on the device, offers natural-language search, shared albums and public links, family plans, and import from Google Photos. The source code is open, has been audited, and the server can be self-hosted. A 10 GB plan is free.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Consumer privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/ente/">Ente</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Consumer privacy</dd><dt>Techniques</dt><dd>end-to-end encryption, on-device ML</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://ente.com/" target="_blank" rel="noopener">ente.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://ente.com/" target="_blank" rel="noopener nofollow">https://ente.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/ente/">Ente</a></dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Consumer privacy</dd><dt>Techniques</dt><dd>end-to-end encryption, on-device ML, client-side encryption, public-key sharing, cryptographic audit</dd><dt>How it works</dt><dd>Each file is encrypted with a random file key, file keys with a per-album collection key, and collection keys with a master key that is itself encrypted with a password-derived key, so the server stores only ciphertext; sharing encrypts the collection key with the recipient&#x27;s public key.</dd><dt>For</dt><dd>Consumers: individuals, families</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (isolate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device and a service hosting people&#x27;s data</dd><dt>Data it handles</dt><dd>photos, videos, metadata</dd><dt>Deployment</dt><dd>mobile app, self-hosted, SaaS</dd><dt>Works with</dt><dd>Google Photos</dd><dt>Pricing</dt><dd>Freemium</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://ente.com/" target="_blank" rel="noopener">ente.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://ente.com/" target="_blank" rel="noopener nofollow">https://ente.com/</a> (product page, 2026-12-09)</li><li> <a href="https://ente.com/architecture/" target="_blank" rel="noopener nofollow">https://ente.com/architecture/</a> (vendor page, 2026-12-14)</li><li> <a href="https://ente.com/photos/" target="_blank" rel="noopener nofollow">https://ente.com/photos/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Ente</h2><ul class="src"><li><a href="../../products/ente-auth/">Ente Auth</a> · Consumer privacy</li><li><a href="../../products/ente-locker/">Ente Locker</a> · Consumer privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

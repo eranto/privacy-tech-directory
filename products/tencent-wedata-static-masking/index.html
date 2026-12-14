@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WeData static data masking (静态脱敏): de-identification &amp; vaults feature by Tencent Cloud | Privacy Tech Directory</title>
-<meta name="description" content="WeData static data masking (静态脱敏): Offline tasks in WeData that write a masked copy of data according to a task policy.">
+<meta name="description" content="WeData static data masking (静态脱敏): Writes masked copies of data in WeData through offline tasks that apply a task policy. Masking can run as a transform…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/tencent-wedata-static-masking/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="WeData static data masking (静态脱敏): de-identification &amp; vaults feature by Tencent Cloud | Privacy Tech Directory">
-<meta property="og:description" content="WeData static data masking (静态脱敏): Offline tasks in WeData that write a masked copy of data according to a task policy.">
+<meta property="og:description" content="WeData static data masking (静态脱敏): Writes masked copies of data in WeData through offline tasks that apply a task policy. Masking can run as a transform…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/tencent-wedata-static-masking/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "WeData static data masking (静态脱敏)", "description": "Offline tasks in WeData that write a masked copy of data according to a task policy.", "url": "https://cloud.tencent.com/document/product/1267/109013", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Tencent Cloud"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/tencent-wedata-static-masking/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "WeData static data masking (静态脱敏)", "description": "Writes masked copies of data in WeData through offline tasks that apply a task policy. Masking can run as a transform step inside a data integration sync task (the recommended route, since it can be scheduled with other tasks) or as a standalone static masking task over up to five EMR-Hive tables, with a masking algorithm chosen per field and scheduled or manual triggers.", "url": "https://cloud.tencent.com/document/product/1267/109013", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Tencent Cloud"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/tencent-wedata-static-masking/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "WeData static data masking (静态脱敏)"}]}</script>
 </head>
 <body>
@@ -75,11 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">WS</span>
   <div class="where">Tencent Cloud · Feature</div>
   <h1>WeData static data masking (静态脱敏)</h1>
-  <p class="lede">Offline tasks in WeData that write a masked copy of data according to a task policy.</p>
+  <p class="lede">Writes masked copies of data in WeData through offline tasks that apply a task policy. Masking can run as a transform step inside a data integration sync task (the recommended route, since it can be scheduled with other tasks) or as a standalone static masking task over up to five EMR-Hive tables, with a masking algorithm chosen per field and scheduled or manual triggers.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Tencent Cloud</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>WeData</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>masking, static data masking</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cloud.tencent.com/document/product/1267/109013" target="_blank" rel="noopener">cloud.tencent.com</a></dd></dl>
+<dl class="facts"><dt>Vendor</dt><dd>Tencent Cloud</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>WeData</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>masking, static data masking</dd><dt>How it works</dt><dd>An offline task reads the selected tables, applies the masking algorithm configured for each field, and writes the result to a target table, on a schedule or when triggered manually.</dd><dt>For</dt><dd>Businesses: data teams</dd><dt>Design strategy</dt><dd>Hide (dissociate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>databases</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Works with</dt><dd>EMR-Hive</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://cloud.tencent.com/document/product/1267/109013" target="_blank" rel="noopener">cloud.tencent.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://cloud.tencent.com/document/product/1267/109013" target="_blank" rel="noopener nofollow">https://cloud.tencent.com/document/product/1267/109013</a> (product page, 2026-12-10)</li></ul>
 </div>
 <section class="related"><h2>More from Tencent Cloud</h2><ul class="src"><li><a href="../../products/tencent-casb/">Data Security Gateway (CASB, 数据安全网关)</a> · De-identification &amp; vaults</li><li><a href="../../products/tencent-casb-data-masking/">Data Security Gateway dynamic data masking (数据脱敏)</a> · De-identification &amp; vaults</li><li><a href="../../products/tencent-casb-static-masking/">Data Security Gateway static data masking (静态脱敏)</a> · De-identification &amp; vaults</li><li><a href="../../products/tencent-wedata-dynamic-masking/">WeData dynamic data masking (动态脱敏)</a> · De-identification &amp; vaults</li><li><a href="../../products/tencent-bi-row-column-permissions/">Business Intelligence Data Row/Column Level Permissions</a> · Access governance &amp; masking</li><li><a href="../../products/tencent-dlc-data-desensitization/">Data Lake Compute Data Desensitization</a> · Access governance &amp; masking</li><li><a href="../../products/tencent-dsgc/">Data Security Governance Center (DSGC, 数据安全治理中心)</a> · Data discovery / DSPM</li><li><a href="../../products/tencent-fele/">Federated Learning (FELE, 联邦学习)</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

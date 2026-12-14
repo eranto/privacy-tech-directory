@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SitePass: privacy-preserving identity product by Partisia | Privacy Tech Directory</title>
-<meta name="description" content="SitePass: Verified digital ID for site workers, held in the worker&#x27;s own wallet.">
+<meta name="description" content="SitePass: Gives workers, contractors and temporary staff on a work site a verified digital credential held in their own wallet, used to check in and open…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/partisia-sitepass/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="SitePass: privacy-preserving identity product by Partisia | Privacy Tech Directory">
-<meta property="og:description" content="SitePass: Verified digital ID for site workers, held in the worker&#x27;s own wallet.">
+<meta property="og:description" content="SitePass: Gives workers, contractors and temporary staff on a work site a verified digital credential held in their own wallet, used to check in and open…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/partisia-sitepass/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SitePass", "description": "Verified digital ID for site workers, held in the worker's own wallet.", "url": "https://www.partisia.com/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Partisia"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/partisia-sitepass/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "SitePass", "description": "Gives workers, contractors and temporary staff on a work site a verified digital credential held in their own wallet, used to check in and open the gates and doors their access covers. Workers verify with AltID, the Danish EUDI wallet, or a passport scan, and give GDPR consent digitally before arrival. It connects to existing supplier management and access control systems, logs every check-in and check-out, and access expires when the job ends.", "url": "https://www.partisia.com/", "applicationCategory": "Privacy-preserving identity", "publisher": {"@type": "Organization", "name": "Partisia"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/partisia-sitepass/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "SitePass"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">SI</span>
   <div class="where">Partisia · Product</div>
   <h1>SitePass</h1>
-  <p class="lede">Verified digital ID for site workers, held in the worker&#x27;s own wallet.</p>
+  <p class="lede">Gives workers, contractors and temporary staff on a work site a verified digital credential held in their own wallet, used to check in and open the gates and doors their access covers. Workers verify with AltID, the Danish EUDI wallet, or a passport scan, and give GDPR consent digitally before arrival. It connects to existing supplier management and access control systems, logs every check-in and check-out, and access expires when the job ends.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-preserving identity</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/partisia/">Partisia</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>verifiable credentials</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.partisia.com/" target="_blank" rel="noopener">partisia.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.partisia.com/" target="_blank" rel="noopener nofollow">https://www.partisia.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/partisia/">Partisia</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy-preserving identity</dd><dt>Techniques</dt><dd>verifiable credentials, digital identity wallet, EUDI wallet</dd><dt>How it works</dt><dd>After identity verification and consent, a credential is issued to Partisia ID Wallet or the site&#x27;s own app via an SDK, and presented at the gate to the existing access control system.</dd><dt>For</dt><dd>Businesses: HR and employers, any organisation</dd><dt>Design strategy</dt><dd>Separate (distribute); Control (consent)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device</dd><dt>Data it handles</dt><dd>identity documents, work permits and certifications, access logs</dd><dt>Deployment</dt><dd>mobile app, library/SDK</dd><dt>Works with</dt><dd>AltID</dd><dt>Regulations named</dt><dd>GDPR, NIS2</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.partisia.com/" target="_blank" rel="noopener">partisia.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.partisia.com/" target="_blank" rel="noopener nofollow">https://www.partisia.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.partisia.com/products/sitepass/" target="_blank" rel="noopener nofollow">https://www.partisia.com/products/sitepass/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Partisia</h2><ul class="src"><li><a href="../../products/partisia-ageverify/">AgeVerify</a> · Privacy-preserving identity</li><li><a href="../../products/partisia-credential-apis/">Credential APIs</a> · Privacy-preserving identity</li><li><a href="../../products/partisia-visitorpass/">VisitorPass</a> · Privacy-preserving identity</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

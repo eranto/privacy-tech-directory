@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>App: de-identification &amp; vaults product by Celantur | Privacy Tech Directory</title>
-<meta name="description" content="App: Web interface for blurring images, with data processed in the EU.">
+<meta name="description" content="App: Blurs faces, license plates, people and vehicles in uploaded images through a web interface, with images processed in GDPR-certified data centers in…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/celantur-app/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="App: de-identification &amp; vaults product by Celantur | Privacy Tech Directory">
-<meta property="og:description" content="App: Web interface for blurring images, with data processed in the EU.">
+<meta property="og:description" content="App: Blurs faces, license plates, people and vehicles in uploaded images through a web interface, with images processed in GDPR-certified data centers in…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/celantur-app/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "App", "description": "Web interface for blurring images, with data processed in the EU.", "url": "https://www.celantur.com/", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Celantur"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/celantur-app/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "App", "description": "Blurs faces, license plates, people and vehicles in uploaded images through a web interface, with images processed in GDPR-certified data centers in the EU. It is the no-integration option in a product line that also includes a Docker container, an edge SDK and a pay-per-use REST API.", "url": "https://www.celantur.com/", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Celantur"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/celantur-app/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "App"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">AP</span>
   <div class="where">Celantur · Product</div>
   <h1>App</h1>
-  <p class="lede">Web interface for blurring images, with data processed in the EU.</p>
+  <p class="lede">Blurs faces, license plates, people and vehicles in uploaded images through a web interface, with images processed in GDPR-certified data centers in the EU. It is the no-integration option in a product line that also includes a Docker container, an edge SDK and a pay-per-use REST API.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/celantur/">Celantur</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.celantur.com/" target="_blank" rel="noopener">celantur.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.celantur.com/" target="_blank" rel="noopener nofollow">https://www.celantur.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/celantur/">Celantur</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>image blurring, object detection</dd><dt>How it works</dt><dd>Deep convolutional neural networks (instance segmentation with Mask R-CNN and keypoint detection based on Faster R-CNN) detect the objects to anonymize, which are then blurred.</dd><dt>For</dt><dd>Businesses: automotive and mobility, any organisation</dd><dt>Design strategy</dt><dd>Minimise (strip); Hide (obfuscate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left anonymous</dd><dt>Data it handles</dt><dd>images</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Regulations named</dt><dd>GDPR</dd><dt>Pricing</dt><dd>Freemium</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.celantur.com/" target="_blank" rel="noopener">celantur.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.celantur.com/" target="_blank" rel="noopener nofollow">https://www.celantur.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.celantur.com/technology/" target="_blank" rel="noopener nofollow">https://www.celantur.com/technology/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Celantur</h2><ul class="src"><li><a href="../../products/celantur-cloud-api/">Cloud API</a> · De-identification &amp; vaults</li><li><a href="../../products/celantur-container/">Container</a> · De-identification &amp; vaults</li><li><a href="../../products/celantur-sdk/">SDK</a> · De-identification &amp; vaults</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

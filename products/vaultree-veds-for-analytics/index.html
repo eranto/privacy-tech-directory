@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VEDS for Analytics: privacy-enhancing computation feature by Vaultree | Privacy Tech Directory</title>
-<meta name="description" content="VEDS for Analytics: Deploys and trains analytical models on data while keeping it secure.">
+<meta name="description" content="VEDS for Analytics: Runs analytics and machine learning directly on encrypted data using the VENum fully homomorphic encryption library, without decrypting…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/vaultree-veds-for-analytics/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="VEDS for Analytics: privacy-enhancing computation feature by Vaultree | Privacy Tech Directory">
-<meta property="og:description" content="VEDS for Analytics: Deploys and trains analytical models on data while keeping it secure.">
+<meta property="og:description" content="VEDS for Analytics: Runs analytics and machine learning directly on encrypted data using the VENum fully homomorphic encryption library, without decrypting…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/vaultree-veds-for-analytics/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VEDS for Analytics", "description": "Deploys and trains analytical models on data while keeping it secure.", "url": "https://www.vaultree.com/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Vaultree"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/vaultree-veds-for-analytics/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VEDS for Analytics", "description": "Runs analytics and machine learning directly on encrypted data using the VENum fully homomorphic encryption library, without decrypting it. Supports encrypted model training (regression, classification, deep learning), encrypted inference, time-series analysis and Fast Fourier Transforms, and federated analytics across organizations that each keep their own keys through multi-key cryptography. The VENum and VENumML libraries are open source.", "url": "https://www.vaultree.com/", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Vaultree"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/vaultree-veds-for-analytics/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "VEDS for Analytics"}]}</script>
 </head>
 <body>
@@ -75,12 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">VF</span>
   <div class="where">Vaultree · Feature</div>
   <h1>VEDS for Analytics</h1>
-  <p class="lede">Deploys and trains analytical models on data while keeping it secure.</p>
+  <p class="lede">Runs analytics and machine learning directly on encrypted data using the VENum fully homomorphic encryption library, without decrypting it. Supports encrypted model training (regression, classification, deep learning), encrypted inference, time-series analysis and Fast Fourier Transforms, and federated analytics across organizations that each keep their own keys through multi-key cryptography. The VENum and VENumML libraries are open source.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/vaultree/">Vaultree</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Vaultree Encrypted Data Suite (VEDS)</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.vaultree.com/" target="_blank" rel="noopener">vaultree.com</a></dd></dl>
-<h2>Sources</h2><ul class="src"><li> <a href="https://www.vaultree.com/" target="_blank" rel="noopener nofollow">https://www.vaultree.com/</a> (product page, 2026-12-09)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/vaultree/">Vaultree</a></dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Vaultree Encrypted Data Suite (VEDS)</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>fully homomorphic encryption, federated analytics, multi-key cryptography, encrypted inference</dd><dt>How it works</dt><dd>Data is encrypted at the source with fully homomorphic encryption, and models are trained and run on the ciphertext; multi-key cryptography lets several parties compute jointly while holding their own keys.</dd><dt>For</dt><dd>Businesses: healthcare, financial services, researchers, data teams</dd><dt>Design strategy</dt><dd>Hide (obfuscate); Separate (distribute)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Deployment</dt><dd>library/SDK</dd><dt>Regulations named</dt><dd>HIPAA, GDPR</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.vaultree.com/" target="_blank" rel="noopener">vaultree.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://www.vaultree.com/" target="_blank" rel="noopener nofollow">https://www.vaultree.com/</a> (product page, 2026-12-09)</li><li> <a href="https://www.vaultree.com/solutions/veds-analytics" target="_blank" rel="noopener nofollow">https://www.vaultree.com/solutions/veds-analytics</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Vaultree</h2><ul class="src"><li><a href="../../products/vaultree-encrypted-data-suite-veds/">Vaultree Encrypted Data Suite (VEDS)</a> · Privacy-enhancing computation</li><li><a href="../../products/vaultree-veds-for-search/">VEDS for Search</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

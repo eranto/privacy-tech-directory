@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HEIR (Homomorphic Encryption Intermediate Representation): privacy-enhancing computation open source by Google | Privacy Tech Directory</title>
-<meta name="description" content="HEIR (Homomorphic Encryption Intermediate Representation): An MLIR-based compiler toolchain for homomorphic encryption. Generally available since Jul 2025.">
+<meta name="description" content="HEIR (Homomorphic Encryption Intermediate Representation): Open-source compiler toolchain, built on MLIR, that turns programs into code that runs on…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/google-heir/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="HEIR (Homomorphic Encryption Intermediate Representation): privacy-enhancing computation open source by Google | Privacy Tech Directory">
-<meta property="og:description" content="HEIR (Homomorphic Encryption Intermediate Representation): An MLIR-based compiler toolchain for homomorphic encryption. Generally available since Jul 2025.">
+<meta property="og:description" content="HEIR (Homomorphic Encryption Intermediate Representation): Open-source compiler toolchain, built on MLIR, that turns programs into code that runs on…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/google-heir/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,8 +54,9 @@ table.pr td.nm a:hover{text-decoration:underline}
 table.pr td.nm small{display:block;color:var(--muted);font-size:12px}
 table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
+.fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HEIR (Homomorphic Encryption Intermediate Representation)", "description": "An MLIR-based compiler toolchain for homomorphic encryption.", "url": "https://github.com/google/heir", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Google"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/google-heir/", "datePublished": "2025-07-08"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HEIR (Homomorphic Encryption Intermediate Representation)", "description": "Open-source compiler toolchain, built on MLIR, that turns programs into code that runs on homomorphically encrypted data. It emits code for the OpenFHE and Lattigo libraries (BGV, BFV and CKKS schemes) and for tfhe-rs and Jaxite (CGGI). It can be used through Bazel rules, a Python package (heir_py) or the heir-opt and heir-translate command-line tools. The repository says it is not an officially supported Google product.", "url": "https://github.com/google/heir", "applicationCategory": "Privacy-enhancing computation", "publisher": {"@type": "Organization", "name": "Google"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/google-heir/", "datePublished": "2025-07-08"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "HEIR (Homomorphic Encryption Intermediate Representation)"}]}</script>
 </head>
 <body>
@@ -75,11 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">HE</span>
   <div class="where">Google · Open source</div>
   <h1>HEIR (Homomorphic Encryption Intermediate Representation)</h1>
-  <p class="lede">An MLIR-based compiler toolchain for homomorphic encryption.</p>
+  <p class="lede">Open-source compiler toolchain, built on MLIR, that turns programs into code that runs on homomorphically encrypted data. It emits code for the OpenFHE and Lattigo libraries (BGV, BFV and CKKS schemes) and for tfhe-rs and Jaxite (CGGI). It can be used through Bazel rules, a Python package (heir_py) or the heir-opt and heir-translate command-line tools. The repository says it is not an officially supported Google product.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy-enhancing computation</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Google</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>FHE</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>Jul 2025</dd><dt>Dates</dt><dd>The date is the repository&#x27;s first tagged release.</dd><dt>Product page</dt><dd><a href="https://github.com/google/heir" target="_blank" rel="noopener">github.com</a></dd></dl>
+<dl class="facts"><dt>Vendor</dt><dd>Google</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>Privacy-enhancing computation</dd><dt>Techniques</dt><dd>FHE, compiler</dd><dt>How it works</dt><dd>Represents homomorphic encryption programs as MLIR dialects and passes, then emits code for a chosen FHE backend library.</dd><dt>For</dt><dd>Businesses: developers, researchers</dd><dt>Design strategy</dt><dd>Hide (obfuscate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems</dd><dt>Deployment</dt><dd>library/SDK, command-line tool</dd><dt>Works with</dt><dd>OpenFHE, Lattigo, tfhe-rs, Jaxite</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/google/heir" target="_blank" rel="noopener">google/heir</a> (license Apache-2.0, last release Dec 2026)</dd><dt>Stage</dt><dd>Available</dd><dt>Generally available</dt><dd>Jul 2025</dd><dt>Dates</dt><dd>The date is the repository&#x27;s first tagged release.</dd><dt>Product page</dt><dd><a href="https://github.com/google/heir" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://github.com/google/heir" target="_blank" rel="noopener nofollow">https://github.com/google/heir</a> (product page, 2026-12-09)</li></ul>
 </div>
 <section class="related"><h2>More from Google</h2><ul class="src"><li><a href="../../products/google-bigquery-differential-privacy/">BigQuery differential privacy</a> · Privacy-enhancing computation</li><li><a href="../../products/google-confidential-federated-compute/">Confidential Federated Compute</a> · Privacy-enhancing computation</li><li><a href="../../products/google-confidential-gke-nodes/">Confidential GKE Nodes</a> · Privacy-enhancing computation</li><li><a href="../../products/google-ads-confidential-matching/">Confidential matching</a> · Privacy-enhancing computation</li><li><a href="../../products/google-confidential-space/">Confidential Space</a> · Privacy-enhancing computation</li><li><a href="../../products/google-confidential-vm/">Confidential VM</a> · Privacy-enhancing computation</li><li><a href="../../products/google-dataproc-confidential-compute/">Dataproc Confidential Compute</a> · Privacy-enhancing computation</li><li><a href="../../products/google-federated-compute-platform/">Federated Compute Platform</a> · Privacy-enhancing computation</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
