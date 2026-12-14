@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oblivious HTTP Relay: privacy engineering product by Fastly | Privacy Tech Directory</title>
-<meta name="description" content="Oblivious HTTP Relay: Managed relay for Oblivious HTTP that forwards encrypted requests from clients to a separately operated gateway without passing on…">
+<meta name="description" content="Oblivious HTTP Relay: Managed relay for the Oblivious HTTP protocol: clients send encrypted, encapsulated requests to the relay, which forwards them to a…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/fastly-ohttp-relay/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Oblivious HTTP Relay: privacy engineering product by Fastly | Privacy Tech Directory">
-<meta property="og:description" content="Oblivious HTTP Relay: Managed relay for Oblivious HTTP that forwards encrypted requests from clients to a separately operated gateway without passing on…">
+<meta property="og:description" content="Oblivious HTTP Relay: Managed relay for the Oblivious HTTP protocol: clients send encrypted, encapsulated requests to the relay, which forwards them to a…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/fastly-ohttp-relay/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Oblivious HTTP Relay", "description": "Managed relay for Oblivious HTTP that forwards encrypted requests from clients to a separately operated gateway without passing on identifying information about the user; Fastly cannot decrypt the messages or log personal data.", "url": "https://docs.fastly.com/products/oblivious-http-relay", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Fastly"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/fastly-ohttp-relay/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Oblivious HTTP Relay", "description": "Managed relay for the Oblivious HTTP protocol: clients send encrypted, encapsulated requests to the relay, which forwards them to a separately operated OHTTP gateway without passing on identifying information about the user. The relay strips all request headers not needed for operation, cannot decrypt messages and logs no personal data. Customers onboard through Fastly Professional Services and cannot change the configuration themselves.", "url": "https://docs.fastly.com/products/oblivious-http-relay", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Fastly"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/fastly-ohttp-relay/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Oblivious HTTP Relay"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">OH</span>
   <div class="where">Fastly · Product</div>
   <h1>Oblivious HTTP Relay</h1>
-  <p class="lede">Managed relay for Oblivious HTTP that forwards encrypted requests from clients to a separately operated gateway without passing on identifying information about the user; Fastly cannot decrypt the messages or log personal data.</p>
+  <p class="lede">Managed relay for the Oblivious HTTP protocol: clients send encrypted, encapsulated requests to the relay, which forwards them to a separately operated OHTTP gateway without passing on identifying information about the user. The relay strips all request headers not needed for operation, cannot decrypt messages and logs no personal data. Customers onboard through Fastly Professional Services and cannot change the configuration themselves.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy engineering</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Fastly</dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>OHTTP, IP blinding</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://docs.fastly.com/products/oblivious-http-relay" target="_blank" rel="noopener">docs.fastly.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Fastly</dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>OHTTP, IP blinding</dd><dt>How it works</dt><dd>The relay routes encrypted, encapsulated messages between clients and the configured OHTTP gateway and strips non-essential headers, so the gateway never learns who sent a request and the relay never sees its content.</dd><dt>For</dt><dd>Businesses: developers, any organisation</dd><dt>Design strategy</dt><dd>Hide (mix); Separate (distribute)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>HTTP requests</dd><dt>Deployment</dt><dd>managed service</dd><dt>Pricing</dt><dd>Paid</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://docs.fastly.com/products/oblivious-http-relay" target="_blank" rel="noopener">docs.fastly.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://docs.fastly.com/products/oblivious-http-relay" target="_blank" rel="noopener nofollow">https://docs.fastly.com/products/oblivious-http-relay</a> (product page, 2026-12-13)</li><li> <a href="https://www.fastly.com/blog/enabling-privacy-on-the-internet-with-oblivious-http" target="_blank" rel="noopener nofollow">https://www.fastly.com/blog/enabling-privacy-on-the-internet-with-oblivious-http</a> (2023-03-15: announced &#x27;now in beta with availability for select partners&#x27;, 2026-12-13)</li><li> <a href="https://www.fastly.com/solutions/privacy-enablement" target="_blank" rel="noopener nofollow">https://www.fastly.com/solutions/privacy-enablement</a> (listed under Privacy Enablement solutions, 2026-12-13)</li></ul>
 </div>
 

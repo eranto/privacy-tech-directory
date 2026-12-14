@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dataset Analysis Rules: clean rooms &amp; collaboration feature by LiveRamp | Privacy Tech Directory</title>
-<meta name="description" content="Dataset Analysis Rules: Controls a dataset owner sets on how a dataset can be queried in a clean room: minimum aggregation thresholds, crowd-size…">
+<meta name="description" content="Dataset Analysis Rules: Governance controls a dataset owner sets on how a dataset may be queried in LiveRamp clean rooms, checked when the dataset is…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/liveramp-clean-room-dataset-analysis-rules/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Dataset Analysis Rules: clean rooms &amp; collaboration feature by LiveRamp | Privacy Tech Directory">
-<meta property="og:description" content="Dataset Analysis Rules: Controls a dataset owner sets on how a dataset can be queried in a clean room: minimum aggregation thresholds, crowd-size…">
+<meta property="og:description" content="Dataset Analysis Rules: Governance controls a dataset owner sets on how a dataset may be queried in LiveRamp clean rooms, checked when the dataset is…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/liveramp-clean-room-dataset-analysis-rules/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dataset Analysis Rules", "description": "Controls a dataset owner sets on how a dataset can be queried in a clean room: minimum aggregation thresholds, crowd-size suppression of small results, added noise, per-field join and projection limits, and a default block on projecting PII fields.", "url": "https://docs.liveramp.com/clean-room/en/set-dataset-analysis-rules.html", "applicationCategory": "Clean rooms & collaboration", "publisher": {"@type": "Organization", "name": "LiveRamp"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/liveramp-clean-room-dataset-analysis-rules/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dataset Analysis Rules", "description": "Governance controls a dataset owner sets on how a dataset may be queried in LiveRamp clean rooms, checked when the dataset is assigned to a question and again when the question runs. Analytical rules set required joins, minimum aggregation thresholds on identifier fields, per-column join and projection permissions and allowed aggregate functions; list rules cover row-level outputs. A default rule blocks projecting PII-labeled fields.", "url": "https://docs.liveramp.com/clean-room/en/set-dataset-analysis-rules.html", "applicationCategory": "Clean rooms & collaboration", "publisher": {"@type": "Organization", "name": "LiveRamp"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/liveramp-clean-room-dataset-analysis-rules/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Dataset Analysis Rules"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">DA</span>
   <div class="where">LiveRamp · Feature</div>
   <h1>Dataset Analysis Rules</h1>
-  <p class="lede">Controls a dataset owner sets on how a dataset can be queried in a clean room: minimum aggregation thresholds, crowd-size suppression of small results, added noise, per-field join and projection limits, and a default block on projecting PII fields.</p>
+  <p class="lede">Governance controls a dataset owner sets on how a dataset may be queried in LiveRamp clean rooms, checked when the dataset is assigned to a question and again when the question runs. Analytical rules set required joins, minimum aggregation thresholds on identifier fields, per-column join and projection permissions and allowed aggregate functions; list rules cover row-level outputs. A default rule blocks projecting PII-labeled fields.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Clean rooms &amp; collaboration</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>LiveRamp</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>LiveRamp Clean Room</dd><dt>Category</dt><dd>Clean rooms &amp; collaboration</dd><dt>Techniques</dt><dd>aggregation threshold, noise, access control</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://docs.liveramp.com/clean-room/en/set-dataset-analysis-rules.html" target="_blank" rel="noopener">docs.liveramp.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>LiveRamp</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>LiveRamp Clean Room</dd><dt>Category</dt><dd>Clean rooms &amp; collaboration</dd><dt>Techniques</dt><dd>aggregation threshold, noise, access control, query validation</dd><dt>How it works</dt><dd>Rules are validated against each question&#x27;s SQL at dataset assignment and at run time; a question that likely violates them does not run unless the dataset owner skips the rules.</dd><dt>For</dt><dd>Businesses: advertisers and marketers, data teams</dd><dt>Design strategy</dt><dd>Abstract (group); Enforce (uphold); Hide (restrict)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>databases</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://docs.liveramp.com/clean-room/en/set-dataset-analysis-rules.html" target="_blank" rel="noopener">docs.liveramp.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://docs.liveramp.com/clean-room/en/set-dataset-analysis-rules.html" target="_blank" rel="noopener nofollow">https://docs.liveramp.com/clean-room/en/set-dataset-analysis-rules.html</a> (product page, 2026-12-13)</li><li> <a href="https://docs.liveramp.com/clean-room/en/manage-clean-room-permissions-and-controls.html" target="_blank" rel="noopener nofollow">https://docs.liveramp.com/clean-room/en/manage-clean-room-permissions-and-controls.html</a> (crowd size, input k-min, noise and PII-projection controls, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from LiveRamp</h2><ul class="src"><li><a href="../../products/liveramp-clean-room/">LiveRamp Clean Room</a> · Clean rooms &amp; collaboration</li><li><a href="../../products/liveramp-safe-haven/">Safe Haven</a> · Clean rooms &amp; collaboration</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

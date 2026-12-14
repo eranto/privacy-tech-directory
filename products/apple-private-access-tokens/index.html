@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Private Access Tokens: privacy engineering feature by Apple | Privacy Tech Directory</title>
-<meta name="description" content="Private Access Tokens: Lets servers verify that an HTTP request comes from a genuine Apple device without learning who the user is, so sites can show fewer…">
+<meta name="description" content="Private Access Tokens: Lets a server verify that an HTTP request comes from a legitimate device without learning who the user is, so the site can show fewer…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/apple-private-access-tokens/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Private Access Tokens: privacy engineering feature by Apple | Privacy Tech Directory">
-<meta property="og:description" content="Private Access Tokens: Lets servers verify that an HTTP request comes from a genuine Apple device without learning who the user is, so sites can show fewer…">
+<meta property="og:description" content="Private Access Tokens: Lets a server verify that an HTTP request comes from a legitimate device without learning who the user is, so the site can show fewer…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/apple-private-access-tokens/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Private Access Tokens", "description": "Lets servers verify that an HTTP request comes from a genuine Apple device without learning who the user is, so sites can show fewer CAPTCHAs; based on the IETF Privacy Pass protocol.", "url": "https://developer.apple.com/news/?id=huqjyh7k", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Apple"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/apple-private-access-tokens/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Private Access Tokens", "description": "Lets a server verify that an HTTP request comes from a legitimate device without learning who the user is, so the site can show fewer CAPTCHAs. The server sends an HTTP 401 PrivateToken challenge naming a trusted issuer, the device returns a token the issuer signed with RSA blind signatures, and the server checks it with the issuer's public key. Supported from iOS 16 and macOS Ventura; Cloudflare and Fastly run test issuers.", "url": "https://developer.apple.com/news/?id=huqjyh7k", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Apple"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/apple-private-access-tokens/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Private Access Tokens"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">PA</span>
   <div class="where">Apple · Feature</div>
   <h1>Private Access Tokens</h1>
-  <p class="lede">Lets servers verify that an HTTP request comes from a genuine Apple device without learning who the user is, so sites can show fewer CAPTCHAs; based on the IETF Privacy Pass protocol.</p>
+  <p class="lede">Lets a server verify that an HTTP request comes from a legitimate device without learning who the user is, so the site can show fewer CAPTCHAs. The server sends an HTTP 401 PrivateToken challenge naming a trusted issuer, the device returns a token the issuer signed with RSA blind signatures, and the server checks it with the issuer&#x27;s public key. Supported from iOS 16 and macOS Ventura; Cloudflare and Fastly run test issuers.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy engineering</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Apple</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>iOS and macOS</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>Privacy Pass, anonymous credentials</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://developer.apple.com/news/?id=huqjyh7k" target="_blank" rel="noopener">developer.apple.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Apple</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>iOS and macOS</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>Privacy Pass, anonymous credentials, blind signatures</dd><dt>How it works</dt><dd>A trusted issuer signs tokens with RSA blind signatures, so the website can verify a token with the issuer&#x27;s public key without linking it to the user.</dd><dt>For</dt><dd>Consumers and businesses: individuals, developers, publishers and app makers</dd><dt>Design strategy</dt><dd>Hide (dissociate); Minimise (exclude)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device and the organisation&#x27;s systems; data left anonymous</dd><dt>Data it handles</dt><dd>HTTP requests</dd><dt>Deployment</dt><dd>on-device</dd><dt>Works with</dt><dd>Cloudflare, Fastly</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://developer.apple.com/news/?id=huqjyh7k" target="_blank" rel="noopener">developer.apple.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://developer.apple.com/news/?id=huqjyh7k" target="_blank" rel="noopener nofollow">https://developer.apple.com/news/?id=huqjyh7k</a> (product page, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Apple</h2><ul class="src"><li><a href="../../products/apple-live-caller-id-lookup/">Live Caller ID Lookup</a> · Privacy engineering</li><li><a href="../../products/apple-network-extension-url-filter/">Network Extension URL Filter</a> · Privacy engineering</li><li><a href="../../products/apple-private-click-measurement/">Private Click Measurement</a> · Privacy engineering</li><li><a href="../../products/apple-advanced-data-protection/">Advanced Data Protection for iCloud</a> · Consumer privacy</li><li><a href="../../products/apple-app-privacy-details/">App Privacy Details (privacy nutrition labels)</a> · Consumer privacy</li><li><a href="../../products/apple-app-privacy-report/">App Privacy Report</a> · Consumer privacy</li><li><a href="../../products/apple-app-tracking-transparency/">App Tracking Transparency</a> · Consent management</li><li><a href="../../products/apple-hide-my-email/">Hide My Email</a> · Consumer privacy</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

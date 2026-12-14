@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data security policies: dlp / data security feature by Atlassian | Privacy Tech Directory</title>
-<meta name="description" content="Data security policies: Organization-level policies that allow or block actions on Jira and Confluence content, such as exports, public links, anonymous…">
+<meta name="description" content="Data security policies: Organization-level policies that allow or block actions on Confluence pages and Jira work items, by users, Marketplace and custom…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/atlassian-data-security-policies/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Data security policies: dlp / data security feature by Atlassian | Privacy Tech Directory">
-<meta property="og:description" content="Data security policies: Organization-level policies that allow or block actions on Jira and Confluence content, such as exports, public links, anonymous…">
+<meta property="og:description" content="Data security policies: Organization-level policies that allow or block actions on Confluence pages and Jira work items, by users, Marketplace and custom…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/atlassian-data-security-policies/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Data security policies", "description": "Organization-level policies that allow or block actions on Jira and Confluence content, such as exports, public links, anonymous access, Marketplace app and Atlassian MCP server access, based on where the content sits or its classification level.", "url": "https://support.atlassian.com/security-and-access-policies/docs/what-is-a-data-security-policy/", "applicationCategory": "DLP / data security", "publisher": {"@type": "Organization", "name": "Atlassian"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/atlassian-data-security-policies/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Data security policies", "description": "Organization-level policies that allow or block actions on Confluence pages and Jira work items, by users, Marketplace and custom apps and people outside the organization, based on where content sits or its classification level rather than on user permissions. Controls cover data export, attachment downloads, public links, anonymous access, app access and the Atlassian MCP server. Most controls need an Atlassian Guard subscription.", "url": "https://support.atlassian.com/security-and-access-policies/docs/what-is-a-data-security-policy/", "applicationCategory": "DLP / data security", "publisher": {"@type": "Organization", "name": "Atlassian"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/atlassian-data-security-policies/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Data security policies"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">DS</span>
   <div class="where">Atlassian · Feature</div>
   <h1>Data security policies</h1>
-  <p class="lede">Organization-level policies that allow or block actions on Jira and Confluence content, such as exports, public links, anonymous access, Marketplace app and Atlassian MCP server access, based on where the content sits or its classification level.</p>
+  <p class="lede">Organization-level policies that allow or block actions on Confluence pages and Jira work items, by users, Marketplace and custom apps and people outside the organization, based on where content sits or its classification level rather than on user permissions. Controls cover data export, attachment downloads, public links, anonymous access, app access and the Atlassian MCP server. Most controls need an Atlassian Guard subscription.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">DLP / data security</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Atlassian</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Atlassian Guard</dd><dt>Category</dt><dd>DLP / data security</dd><dt>Techniques</dt><dd>access control</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://support.atlassian.com/security-and-access-policies/docs/what-is-a-data-security-policy/" target="_blank" rel="noopener">support.atlassian.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Atlassian</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Atlassian Guard</dd><dt>Category</dt><dd>DLP / data security</dd><dt>Techniques</dt><dd>access control, data classification</dd><dt>How it works</dt><dd>Each control has a default configuration (block or allow) per app, with overrides for specific spaces or classification levels.</dd><dt>For</dt><dd>Businesses: security teams, privacy and compliance teams</dd><dt>Design strategy</dt><dd>Enforce (uphold); Hide (restrict)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>documents</dd><dt>Deployment</dt><dd>SaaS</dd><dt>Works with</dt><dd>Jira, Confluence, Atlassian MCP server</dd><dt>Pricing</dt><dd>Paid</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://support.atlassian.com/security-and-access-policies/docs/what-is-a-data-security-policy/" target="_blank" rel="noopener">support.atlassian.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://support.atlassian.com/security-and-access-policies/docs/what-is-a-data-security-policy/" target="_blank" rel="noopener nofollow">https://support.atlassian.com/security-and-access-policies/docs/what-is-a-data-security-policy/</a> (product page, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Atlassian</h2><ul class="src"><li><a href="../../products/atlassian-guard-sensitive-data-detection/">Sensitive data detection (Guard Detect content scanning)</a> · DLP / data security</li><li><a href="../../products/atlassian-guard-classification-rules/">Classification rules</a> · Data discovery / DSPM</li><li><a href="../../products/atlassian-guard-data-classification/">Data classification</a> · Access governance &amp; masking</li><li><a href="../../products/atlassian-guard-sensitive-data-redaction/">Sensitive data redaction</a> · De-identification &amp; vaults</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

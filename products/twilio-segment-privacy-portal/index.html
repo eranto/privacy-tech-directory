@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Portal: data discovery / dspm feature by Twilio | Privacy Tech Directory</title>
-<meta name="description" content="Privacy Portal: Detects and classifies personal data as it enters Segment, keeps an inventory of classified fields, and blocks or allows data flowing to…">
+<meta name="description" content="Privacy Portal: Detects and classifies personal data in events from Segment&#x27;s web, mobile, server and cloud sources, using default PII matchers for fields…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/twilio-segment-privacy-portal/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Privacy Portal: data discovery / dspm feature by Twilio | Privacy Tech Directory">
-<meta property="og:description" content="Privacy Portal: Detects and classifies personal data as it enters Segment, keeps an inventory of classified fields, and blocks or allows data flowing to…">
+<meta property="og:description" content="Privacy Portal: Detects and classifies personal data in events from Segment&#x27;s web, mobile, server and cloud sources, using default PII matchers for fields…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/twilio-segment-privacy-portal/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Privacy Portal", "description": "Detects and classifies personal data as it enters Segment, keeps an inventory of classified fields, and blocks or allows data flowing to destinations according to its classification.", "url": "https://www.twilio.com/docs/segment/privacy/portal", "applicationCategory": "Data discovery / DSPM", "publisher": {"@type": "Organization", "name": "Twilio"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/twilio-segment-privacy-portal/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Privacy Portal", "description": "Detects and classifies personal data in events from Segment's web, mobile, server and cloud sources, using default PII matchers for fields such as social security, card and passport numbers, health conditions and email, plus up to 100 custom matchers with exact or fuzzy matching. Fields are rated Red, Yellow or Green; Red and Yellow are masked for users without PII access, and Red fields can be blocked from entering Segment.", "url": "https://www.twilio.com/docs/segment/privacy/portal", "applicationCategory": "Data discovery / DSPM", "publisher": {"@type": "Organization", "name": "Twilio"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/twilio-segment-privacy-portal/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Privacy Portal"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">PP</span>
   <div class="where">Twilio · Feature</div>
   <h1>Privacy Portal</h1>
-  <p class="lede">Detects and classifies personal data as it enters Segment, keeps an inventory of classified fields, and blocks or allows data flowing to destinations according to its classification.</p>
+  <p class="lede">Detects and classifies personal data in events from Segment&#x27;s web, mobile, server and cloud sources, using default PII matchers for fields such as social security, card and passport numbers, health conditions and email, plus up to 100 custom matchers with exact or fuzzy matching. Fields are rated Red, Yellow or Green; Red and Yellow are masked for users without PII access, and Red fields can be blocked from entering Segment.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Data discovery / DSPM</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Twilio</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Twilio Segment</dd><dt>Category</dt><dd>Data discovery / DSPM</dd><dt>Techniques</dt><dd>PII detection, classification, data discovery</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.twilio.com/docs/segment/privacy/portal" target="_blank" rel="noopener">twilio.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Twilio</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Twilio Segment</dd><dt>Category</dt><dd>Data discovery / DSPM</dd><dt>Techniques</dt><dd>PII detection, classification, data discovery, masking, data inventory, fuzzy matching</dd><dt>How it works</dt><dd>Matchers scan incoming event keys and values, suggest a classification in an Inbox, and approved classifications drive masking, blocking and a data inventory.</dd><dt>For</dt><dd>Businesses: data teams, privacy and compliance teams</dd><dt>Design strategy</dt><dd>Demonstrate (record); Hide (restrict); Minimise (exclude)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Regulations named</dt><dd>GDPR, CCPA, HIPAA</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://www.twilio.com/docs/segment/privacy/portal" target="_blank" rel="noopener">twilio.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://www.twilio.com/docs/segment/privacy/portal" target="_blank" rel="noopener nofollow">https://www.twilio.com/docs/segment/privacy/portal</a> (product page, 2026-12-13)</li><li> <a href="https://www.twilio.com/en-us/products/privacy-portal" target="_blank" rel="noopener nofollow">https://www.twilio.com/en-us/products/privacy-portal</a> (product page: available free to all Segment customers, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Twilio</h2><ul class="src"><li><a href="../../products/twilio-segment-analytics-consent-tools/">@segment/analytics-consent-tools</a> · Consent management</li><li><a href="../../products/twilio-segment-consent-management/">Consent Management</a> · Consent management</li><li><a href="../../products/twilio-consent-management-api/">Consent Management API</a> · Consent management</li><li><a href="../../products/twilio-segment-consent-manager/">consent-manager</a> · Consent management</li><li><a href="../../products/twilio-message-redaction/">Message Redaction</a> · De-identification &amp; vaults</li><li><a href="../../products/twilio-proxy/">Proxy</a> · Privacy engineering</li><li><a href="../../products/twilio-segment-user-deletion-suppression/">User Deletion and Suppression</a> · Data subject rights &amp; mapping</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

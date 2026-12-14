@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dynamic Masking (Data Access Manager): de-identification &amp; vaults feature by Commvault | Privacy Tech Directory</title>
-<meta name="description" content="Dynamic Masking (Data Access Manager): Real-time masking of sensitive fields such as payment card numbers, national ID numbers, names, addresses and phone…">
+<meta name="description" content="Dynamic Masking (Data Access Manager): Masks sensitive data in query results in real time, according to how fields are classified in the data inventory…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/commvault-data-access-manager-dynamic-masking/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Dynamic Masking (Data Access Manager): de-identification &amp; vaults feature by Commvault | Privacy Tech Directory">
-<meta property="og:description" content="Dynamic Masking (Data Access Manager): Real-time masking of sensitive fields such as payment card numbers, national ID numbers, names, addresses and phone…">
+<meta property="og:description" content="Dynamic Masking (Data Access Manager): Masks sensitive data in query results in real time, according to how fields are classified in the data inventory…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/commvault-data-access-manager-dynamic-masking/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dynamic Masking (Data Access Manager)", "description": "Real-time masking of sensitive fields such as payment card numbers, national ID numbers, names, addresses and phone numbers in query results, by masking profiles assigned to users and roles.", "url": "https://documentation.commvault.com/v11/software/dynamic_masking.html", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Commvault"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/commvault-data-access-manager-dynamic-masking/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dynamic Masking (Data Access Manager)", "description": "Masks sensitive data in query results in real time, according to how fields are classified in the data inventory. Masking profiles set a transformation for each classifier (fixed strings, hashing, removal, or type-specific masks such as hiding an email prefix), and security policies apply them by user, group, IdP group or custom attribute expression. Conditional rules can mask only some rows in Databricks and Snowflake.", "url": "https://documentation.commvault.com/v11/software/dynamic_masking.html", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "Commvault"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/commvault-data-access-manager-dynamic-masking/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Dynamic Masking (Data Access Manager)"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">DM</span>
   <div class="where">Commvault · Feature</div>
   <h1>Dynamic Masking (Data Access Manager)</h1>
-  <p class="lede">Real-time masking of sensitive fields such as payment card numbers, national ID numbers, names, addresses and phone numbers in query results, by masking profiles assigned to users and roles.</p>
+  <p class="lede">Masks sensitive data in query results in real time, according to how fields are classified in the data inventory. Masking profiles set a transformation for each classifier (fixed strings, hashing, removal, or type-specific masks such as hiding an email prefix), and security policies apply them by user, group, IdP group or custom attribute expression. Conditional rules can mask only some rows in Databricks and Snowflake.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Commvault</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Commvault Data Access Manager</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>masking</dd><dt>Stage</dt><dd>Available</dd><dt>Formerly</dt><dd>satori-cyber</dd><dt>Product page</dt><dd><a href="https://documentation.commvault.com/v11/software/dynamic_masking.html" target="_blank" rel="noopener">documentation.commvault.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>Commvault</dd><dt>Kind</dt><dd>Feature</dd><dt>Part of</dt><dd>Commvault Data Access Manager</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>masking, hashing, attribute-based access control, data classification</dd><dt>How it works</dt><dd>Security policies match the querying user to a masking profile, which transforms each classified field in the result set before it is returned.</dd><dt>For</dt><dd>Businesses: data teams, security teams</dd><dt>Design strategy</dt><dd>Hide (dissociate, restrict); Enforce (uphold)</dd><dt>Approach</dt><dd>Policy, enforced by technology, acting on the organisation&#x27;s systems</dd><dt>Data it handles</dt><dd>databases, semi-structured data (JSON)</dd><dt>Works with</dt><dd>Snowflake, Databricks</dd><dt>Stage</dt><dd>Available</dd><dt>Formerly</dt><dd>satori-cyber</dd><dt>Product page</dt><dd><a href="https://documentation.commvault.com/v11/software/dynamic_masking.html" target="_blank" rel="noopener">documentation.commvault.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://documentation.commvault.com/v11/software/dynamic_masking.html" target="_blank" rel="noopener nofollow">https://documentation.commvault.com/v11/software/dynamic_masking.html</a> (product page, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from Commvault</h2><ul class="src"><li><a href="../../products/commvault-data-access-manager/">Commvault Data Access Manager</a> · Access governance &amp; masking</li><li><a href="../../products/commvault-data-posture-360/">Data Posture 360</a> · Data discovery / DSPM</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

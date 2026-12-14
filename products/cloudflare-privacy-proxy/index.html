@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Proxy: privacy engineering product by Cloudflare | Privacy Tech Directory</title>
-<meta name="description" content="Privacy Proxy: Managed MASQUE forward proxy that separates a user&#x27;s identity from the sites they visit while preserving approximate geolocation; it runs…">
+<meta name="description" content="Privacy Proxy: Managed forward proxy on Cloudflare&#x27;s network that separates a user&#x27;s identity from the sites they visit, tunnelling TCP and UDP traffic with…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/cloudflare-privacy-proxy/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Privacy Proxy: privacy engineering product by Cloudflare | Privacy Tech Directory">
-<meta property="og:description" content="Privacy Proxy: Managed MASQUE forward proxy that separates a user&#x27;s identity from the sites they visit while preserving approximate geolocation; it runs…">
+<meta property="og:description" content="Privacy Proxy: Managed forward proxy on Cloudflare&#x27;s network that separates a user&#x27;s identity from the sites they visit, tunnelling TCP and UDP traffic with…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/cloudflare-privacy-proxy/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Privacy Proxy", "description": "Managed MASQUE forward proxy that separates a user's identity from the sites they visit while preserving approximate geolocation; it runs services such as Microsoft Edge Secure Network and the second hop of iCloud Private Relay.", "url": "https://developers.cloudflare.com/privacy-proxy/", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Cloudflare"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cloudflare-privacy-proxy/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Privacy Proxy", "description": "Managed forward proxy on Cloudflare's network that separates a user's identity from the sites they visit, tunnelling TCP and UDP traffic with the MASQUE protocols. The proxy sees the destination but not the content; destinations see a Cloudflare egress IP chosen by the user's geolocation. Users authenticate with a pre-shared key or Privacy Pass tokens. It powers Microsoft Edge Secure Network and the second hop of iCloud Private Relay.", "url": "https://developers.cloudflare.com/privacy-proxy/", "applicationCategory": "Privacy engineering", "publisher": {"@type": "Organization", "name": "Cloudflare"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/cloudflare-privacy-proxy/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Privacy Proxy"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">PP</span>
   <div class="where">Cloudflare · Product</div>
   <h1>Privacy Proxy</h1>
-  <p class="lede">Managed MASQUE forward proxy that separates a user&#x27;s identity from the sites they visit while preserving approximate geolocation; it runs services such as Microsoft Edge Secure Network and the second hop of iCloud Private Relay.</p>
+  <p class="lede">Managed forward proxy on Cloudflare&#x27;s network that separates a user&#x27;s identity from the sites they visit, tunnelling TCP and UDP traffic with the MASQUE protocols. The proxy sees the destination but not the content; destinations see a Cloudflare egress IP chosen by the user&#x27;s geolocation. Users authenticate with a pre-shared key or Privacy Pass tokens. It powers Microsoft Edge Secure Network and the second hop of iCloud Private Relay.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">Privacy engineering</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>Cloudflare</dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>MASQUE, IP blinding, Privacy Pass</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://developers.cloudflare.com/privacy-proxy/" target="_blank" rel="noopener">developers.cloudflare.com</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://developers.cloudflare.com/privacy-proxy/" target="_blank" rel="noopener nofollow">https://developers.cloudflare.com/privacy-proxy/</a> (product page, 2026-12-13)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd>Cloudflare</dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>Privacy engineering</dd><dt>Techniques</dt><dd>MASQUE, IP blinding, Privacy Pass</dd><dt>How it works</dt><dd>Clients authenticate, then open encrypted CONNECT tunnels through the proxy, which forwards bytes without inspection from a geolocation-matched egress IP, so the destination never learns the client&#x27;s real IP.</dd><dt>For</dt><dd>Businesses: any organisation</dd><dt>Design strategy</dt><dd>Hide (mix, dissociate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the user&#x27;s device; data left pseudonymous</dd><dt>Data it handles</dt><dd>network traffic</dd><dt>Deployment</dt><dd>managed service</dd><dt>Works with</dt><dd>Microsoft Edge Secure Network, iCloud Private Relay</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://developers.cloudflare.com/privacy-proxy/" target="_blank" rel="noopener">developers.cloudflare.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://developers.cloudflare.com/privacy-proxy/" target="_blank" rel="noopener nofollow">https://developers.cloudflare.com/privacy-proxy/</a> (product page, 2026-12-13)</li><li> <a href="https://developers.cloudflare.com/privacy-proxy/concepts/how-it-works/" target="_blank" rel="noopener nofollow">https://developers.cloudflare.com/privacy-proxy/concepts/how-it-works/</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 <section class="related"><h2>More from Cloudflare</h2><ul class="src"><li><a href="../../products/cloudflare-ohttp-gateway/">Cloudflare OHTTP Gateway</a> · Privacy engineering</li><li><a href="../../products/cloudflare-ohttp-relay/">Cloudflare OHTTP Relay</a> · Privacy engineering</li><li><a href="../../products/cloudflare-web-analytics/">Cloudflare Web Analytics</a> · Privacy engineering</li><li><a href="../../products/cloudflare-ech/">Encrypted Client Hello (ECH)</a> · Privacy engineering</li><li><a href="../../products/cloudflare-odoh/">Oblivious DNS over HTTPS (ODoH)</a> · Privacy engineering</li><li><a href="../../products/cloudflare-privacy-pass/">Privacy Pass</a> · Privacy engineering</li><li><a href="../../products/cloudflare-privacy-gateway-server-go/">privacy-gateway-server-go</a> · Privacy engineering</li><li><a href="../../products/cloudflare-private-access-tokens/">Private Access Tokens (PAT)</a> · Privacy engineering</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>
 </main>

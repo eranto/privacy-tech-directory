@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PII Log Redactor: de-identification &amp; vaults open source by SAS | Privacy Tech Directory</title>
-<meta name="description" content="PII Log Redactor: Regex-based tool that finds sensitive values in SAS log files, such as email addresses, IP addresses, user IDs and hostnames, and replaces…">
+<meta name="description" content="PII Log Redactor: Python command-line tool that scans SAS logs with configurable regular expressions and replaces sensitive values, like email and IP…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/sas-pii-log-redactor/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="PII Log Redactor: de-identification &amp; vaults open source by SAS | Privacy Tech Directory">
-<meta property="og:description" content="PII Log Redactor: Regex-based tool that finds sensitive values in SAS log files, such as email addresses, IP addresses, user IDs and hostnames, and replaces…">
+<meta property="og:description" content="PII Log Redactor: Python command-line tool that scans SAS logs with configurable regular expressions and replaces sensitive values, like email and IP…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/sas-pii-log-redactor/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PII Log Redactor", "description": "Regex-based tool that finds sensitive values in SAS log files, such as email addresses, IP addresses, user IDs and hostnames, and replaces them with consistent deterministic tokens.", "url": "https://github.com/sassoftware/pii-log-redactor", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "SAS"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/sas-pii-log-redactor/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PII Log Redactor", "description": "Python command-line tool that scans SAS logs with configurable regular expressions and replaces sensitive values, like email and IP addresses, session IDs, user IDs, process IDs and hostnames in URLs, with consistent tokens. A secret salt makes the tokens deterministic, so logs keep their structure for troubleshooting. Writes redacted copies of .log, .txt, .json and .csv files to a separate folder; it does not guarantee finding every PII value.", "url": "https://github.com/sassoftware/pii-log-redactor", "applicationCategory": "De-identification & vaults", "publisher": {"@type": "Organization", "name": "SAS"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/sas-pii-log-redactor/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "PII Log Redactor"}]}</script>
 </head>
 <body>
@@ -76,12 +76,12 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">PL</span>
   <div class="where">SAS · Open source</div>
   <h1>PII Log Redactor</h1>
-  <p class="lede">Regex-based tool that finds sensitive values in SAS log files, such as email addresses, IP addresses, user IDs and hostnames, and replaces them with consistent deterministic tokens.</p>
+  <p class="lede">Python command-line tool that scans SAS logs with configurable regular expressions and replaces sensitive values, like email and IP addresses, session IDs, user IDs, process IDs and hostnames in URLs, with consistent tokens. A secret salt makes the tokens deterministic, so logs keep their structure for troubleshooting. Writes redacted copies of .log, .txt, .json and .csv files to a separate folder; it does not guarantee finding every PII value.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">De-identification &amp; vaults</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd>SAS</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>redaction, tokenization, PII detection</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://github.com/sassoftware/pii-log-redactor" target="_blank" rel="noopener">github.com</a></dd></dl>
-
+<dl class="facts"><dt>Vendor</dt><dd>SAS</dd><dt>Kind</dt><dd>Open source</dd><dt>Category</dt><dd>De-identification &amp; vaults</dd><dt>Techniques</dt><dd>redaction, tokenization, PII detection, deterministic tokenization, salting</dd><dt>How it works</dt><dd>Regex patterns find sensitive values and a salted deterministic function replaces each with the same token every time, preserving the log structure.</dd><dt>For</dt><dd>Businesses: developers, security teams</dd><dt>Design strategy</dt><dd>Hide (dissociate)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>log files</dd><dt>Works with</dt><dd>SAS</dd><dt>Pricing</dt><dd>Open source</dd><dt>Source code</dt><dd><a href="https://github.com/sassoftware/pii-log-redactor" target="_blank" rel="noopener">sassoftware/pii-log-redactor</a> (license Apache-2.0)</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://github.com/sassoftware/pii-log-redactor" target="_blank" rel="noopener">github.com</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
 <h2>Sources</h2><ul class="src"><li> <a href="https://github.com/sassoftware/pii-log-redactor" target="_blank" rel="noopener nofollow">https://github.com/sassoftware/pii-log-redactor</a> (product page, 2026-12-13)</li></ul>
 </div>
 <section class="related"><h2>More from SAS</h2><ul class="src"><li><a href="../../products/sas-federation-server-data-masking/">SAS Federation Server data masking</a> · De-identification &amp; vaults</li><li><a href="../../products/sas-data-maker/">SAS Data Maker</a> · Synthetic data</li></ul><p class="more"><a href="../../products/">All products →</a></p></section>

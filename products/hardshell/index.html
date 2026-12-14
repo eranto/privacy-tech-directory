@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hardshell: ai / llm privacy product by Hardshell | Privacy Tech Directory</title>
-<meta name="description" content="Hardshell: Platform placed between enterprise data and AI models that records what each retrieval returns, flags extraction attempts and keeps content and…">
+<meta name="description" content="Hardshell: Sits between enterprise data and AI models to limit what reaches the model. A connector inherits existing permissions, returns only what the…">
 <link rel="canonical" href="https://eranto.github.io/privacy-tech-directory/products/hardshell/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Hardshell: ai / llm privacy product by Hardshell | Privacy Tech Directory">
-<meta property="og:description" content="Hardshell: Platform placed between enterprise data and AI models that records what each retrieval returns, flags extraction attempts and keeps content and…">
+<meta property="og:description" content="Hardshell: Sits between enterprise data and AI models to limit what reaches the model. A connector inherits existing permissions, returns only what the…">
 <meta property="og:url" content="https://eranto.github.io/privacy-tech-directory/products/hardshell/">
 <meta property="og:image" content="https://eranto.github.io/privacy-tech-directory/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -56,7 +56,7 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
 .pr-empty{padding:18px;color:var(--muted)}
 .fw-note{font-size:12.5px;color:#555;margin:6px 0 18px;max-width:62ch}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Hardshell", "description": "Platform placed between enterprise data and AI models that records what each retrieval returns, flags extraction attempts and keeps content and PII in the customer's environment behind opaque IDs.", "url": "https://hardshell.ai/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Hardshell"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/hardshell/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Hardshell", "description": "Sits between enterprise data and AI models to limit what reaches the model. A connector inherits existing permissions, returns only what the asking user is cleared to see, and replaces each sensitive value with a stand-in before text goes to the model provider; real values are restored in the user's window. It also logs each retrieval, flags extraction patterns, tests systems with demonstrated attacks and hardens training data.", "url": "https://hardshell.ai/", "applicationCategory": "AI / LLM privacy", "publisher": {"@type": "Organization", "name": "Hardshell"}, "mainEntityOfPage": "https://eranto.github.io/privacy-tech-directory/products/hardshell/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://eranto.github.io/privacy-tech-directory/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://eranto.github.io/privacy-tech-directory/products/"}, {"@type": "ListItem", "position": 3, "name": "Hardshell"}]}</script>
 </head>
 <body>
@@ -76,13 +76,13 @@ table.pr td.dt{white-space:nowrap;font-variant-numeric:tabular-nums}
   <span class="mono" aria-hidden="true">HA</span>
   <div class="where">Hardshell · Product</div>
   <h1>Hardshell</h1>
-  <p class="lede">Platform placed between enterprise data and AI models that records what each retrieval returns, flags extraction attempts and keeps content and PII in the customer&#x27;s environment behind opaque IDs.</p>
+  <p class="lede">Sits between enterprise data and AI models to limit what reaches the model. A connector inherits existing permissions, returns only what the asking user is cleared to see, and replaces each sensitive value with a stand-in before text goes to the model provider; real values are restored in the user&#x27;s window. It also logs each retrieval, flags extraction patterns, tests systems with demonstrated attacks and hardens training data.</p>
   <div class="pills"><span class="p st-active"><span class="dot"></span>Available</span><span class="p light">AI / LLM privacy</span></div>
 </header>
 <div class="pcontent">
-<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/hardshell/">Hardshell</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://hardshell.ai/" target="_blank" rel="noopener">hardshell.ai</a></dd></dl>
-
-<h2>Sources</h2><ul class="src"><li> <a href="https://hardshell.ai/" target="_blank" rel="noopener nofollow">https://hardshell.ai/</a> (product page, 2026-12-13)</li></ul>
+<dl class="facts"><dt>Vendor</dt><dd><a href="../../startups/hardshell/">Hardshell</a></dd><dt>Kind</dt><dd>Product</dd><dt>Category</dt><dd>AI / LLM privacy</dd><dt>Techniques</dt><dd>pseudonymization, access control</dd><dt>How it works</dt><dd>Sensitive values in retrieved content are substituted with stand-in identifiers before crossing to the model provider and restored locally afterwards, while a package in the retrieval path records which chunks each query returned.</dd><dt>For</dt><dd>Businesses: AI builders, security teams, any organisation</dd><dt>Design strategy</dt><dd>Hide (dissociate, restrict); Demonstrate (record)</dd><dt>Approach</dt><dd>Privacy by architecture, acting on the organisation&#x27;s systems; data left pseudonymous</dd><dt>Data it handles</dt><dd>documents, AI knowledge bases, training data</dd><dt>Deployment</dt><dd>private cloud, offline bundle</dd><dt>Works with</dt><dd>ChatGPT, Google Drive, SharePoint, OpenTelemetry</dd><dt>Pricing</dt><dd>Contact sales</dd><dt>Stage</dt><dd>Available</dd><dt>Product page</dt><dd><a href="https://hardshell.ai/" target="_blank" rel="noopener">hardshell.ai</a></dd></dl>
+<p class="fw-note">Design strategies follow J.-H. Hoepman, <a href="https://www.cs.ru.nl/~jhh/publications/pds-booklet.pdf" target="_blank" rel="noopener">Privacy Design Strategies</a> (2014; 2022); approach and sphere follow S. Spiekermann and L. F. Cranor, <a href="https://doi.org/10.1109/TSE.2008.88" target="_blank" rel="noopener">Engineering Privacy</a> (2009). They classify the product as its vendor describes it.</p>
+<h2>Sources</h2><ul class="src"><li> <a href="https://hardshell.ai/" target="_blank" rel="noopener nofollow">https://hardshell.ai/</a> (product page, 2026-12-13)</li><li> <a href="https://hardshell.ai/how-it-works" target="_blank" rel="noopener nofollow">https://hardshell.ai/how-it-works</a> (vendor page, 2026-12-14)</li></ul>
 </div>
 
 </main>
