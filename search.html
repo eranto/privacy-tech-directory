@@ -7,13 +7,13 @@
      sent anywhere. The only third party is Bunny Fonts (stylesheet and font files), which gets no referrer. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; connect-src 'self'; style-src 'unsafe-inline' https://fonts.bunny.net; font-src https://fonts.bunny.net; img-src 'self' data:; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Search privacy tech by problem: describe what you need | Privacy Tech Directory</title>
-<meta name="description" content="Describe a privacy problem in your own words and find the products, open-source libraries and startups that address it. The search runs in your browser: your question is not sent anywhere.">
+<title>Search privacy products, companies and solutions | Privacy Tech Directory</title>
+<meta name="description" content="Search the directory for a privacy product, company or technique by name, or describe a problem in your own words and find the products, open-source libraries and startups that address it. The search runs in your browser: what you type is not sent anywhere.">
 <link rel="canonical" href="https://privacytechdirectory.org/search.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
-<meta property="og:title" content="Search privacy tech by problem">
-<meta property="og:description" content="Describe a privacy problem in your own words and find the products, libraries and startups that address it.">
+<meta property="og:title" content="Search privacy products, companies and solutions">
+<meta property="og:description" content="Look up a privacy product or company by name, or describe a problem and find the products, libraries and startups that address it.">
 <meta property="og:url" content="https://privacytechdirectory.org/search.html">
 <meta property="og:image" content="https://privacytechdirectory.org/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -122,16 +122,19 @@ footer b{color:var(--ink);font-family:var(--head)}
 </div>
 
 <section class="hero">
-  <h1>What's your privacy <span class="mark">problem</span>?</h1>
-  <p>Describe it in your own words. The search matches the meaning of your question to the products, open-source libraries and startups in the directory.</p>
+  <h1>What are you <span class="mark">looking for</span>?</h1>
+  <p>Type the name of a product, a company or a technique, or describe a privacy problem in your own words. The search matches names and the meaning of what you write to the products, open-source libraries and startups in the directory.</p>
 </section>
 
 <section class="ask">
   <form id="form" role="search">
-    <textarea id="q" rows="2" maxlength="600" autocomplete="off" spellcheck="false" autocapitalize="sentences" aria-label="Describe your privacy problem" placeholder="For example: we want to analyse customer data together with a partner, but neither of us can share the raw records"></textarea>
+    <textarea id="q" rows="2" maxlength="600" autocomplete="off" spellcheck="false" autocapitalize="sentences" aria-label="Search for a product, a company or a problem" placeholder="A product or company name, or a problem: e.g. we want to analyse customer data with a partner, but neither of us can share the raw records"></textarea>
     <button type="submit">Find tools</button>
   </form>
-  <ul class="examples" id="examples" aria-label="Example questions">
+  <ul class="examples" id="examples" aria-label="Example searches">
+    <li><button type="button">Duality</button></li>
+    <li><button type="button">Google</button></li>
+    <li><button type="button">differential privacy library</button></li>
     <li><button type="button">Our developers test on copies of the production database full of real customer data</button></li>
     <li><button type="button">Employees paste customer details into ChatGPT</button></li>
     <li><button type="button">We need to publish statistics without exposing individuals</button></li>
@@ -139,7 +142,7 @@ footer b{color:var(--ink);font-family:var(--head)}
     <li><button type="button">Train a model on hospital data that cannot leave each hospital</button></li>
     <li><button type="button">My home address shows up on people-search sites</button></li>
   </ul>
-  <p class="private"><b>Private by design.</b> The search runs in your browser: your question is not sent to us or to anyone else, and this page is technically barred from connecting to any other site. We have no record of searches, and the site uses no cookies or analytics. The first question downloads a small language model from this site (about 34 MB, kept by your browser afterwards); our host sees that download like any page request, but not what you asked. Your question stays in this page's address after the # sign, which browsers keep to themselves, so you can bookmark it; clear the box to remove it.</p>
+  <p class="private"><b>Private by design.</b> The search runs in your browser: what you type is not sent to us or to anyone else, and this page is technically barred from connecting to any other site. We have no record of searches, and the site uses no cookies or analytics. The first search downloads a small language model from this site (about 34 MB, kept by your browser afterwards); our host sees that download like any page request, but not what you searched for. Your search stays in this page's address after the # sign, which browsers keep to themselves, so you can bookmark it; clear the box to remove it.</p>
 </section>
 
 <div class="status" id="status" aria-live="polite"></div>
@@ -147,7 +150,7 @@ footer b{color:var(--ink);font-family:var(--head)}
   <noscript><p>The question search needs JavaScript. You can <a href="topics/">browse by problem</a>, or open the <a href="products/">products</a> and <a href="directory.html">startups</a> lists.</p></noscript>
 </main>
 
-<footer><div class="in"><b>About.</b> Compiled by the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a>, Tel Aviv University. Results are ranked by similarity to your question, not by quality: read each entry and its sources before choosing.</div></footer>
+<footer><div class="in"><b>About.</b> Compiled by the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a>, Tel Aviv University. Results are ranked by similarity to your search, not by quality: read each entry and its sources before choosing.</div></footer>
 
 <script>
 // Question search. Data: search/index.json (records) and search/vectors.bin (one int8 embedding per record), both
@@ -169,10 +172,23 @@ function tokens(s){
   return (s || "").toLowerCase().split(/[^a-z0-9]+/).filter(t => t.length > 1 && !STOP.has(t)).map(t => SYN[t] || t)
     .map(t => t.length > 4 && t.endsWith("s") && !t.endsWith("ss") ? t.slice(0, -1) : t);
 }
+const norm = s => (s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+// A search that is (the start of) an entry's name or its vendor's name is a lookup: those entries go first.
+function nameBoost(q){
+  const n = norm(q), out = new Float32Array(DOCS.length);
+  if (n.length < 2 || n.split(" ").length > 5) return out;
+  DOCS.forEach((d, i) => {
+    if (d._n === n) out[i] = 2;
+    else if (n.length >= 3 && (d._n.startsWith(n + " ") || d._n.startsWith(n) && n.length >= 5)) out[i] = 1.2;
+    else if (d._v && d._v === n) out[i] = 0.8;
+  });
+  return out;
+}
 function prepare(){
   const df = new Map();
   DOCS.forEach(d => {
-    d._f = [[new Set(tokens(d.n)), 3], [new Set(tokens(d.w)), 2.2], [new Set(tokens(d.c)), 1.5], [new Set(tokens(d.d)), 1]];
+    d._n = norm(d.n); d._v = d.k === "product" ? norm(d.s.split(" · ")[0]) : "";
+    d._f = [[new Set(tokens(d.n)), 3], [new Set(tokens(d._v)), 2.6], [new Set(tokens(d.w)), 2.2], [new Set(tokens(d.c)), 1.5], [new Set(tokens(d.d)), 1]];
     const all = new Set(); d._f.forEach(([s]) => s.forEach(t => all.add(t)));
     all.forEach(t => df.set(t, (df.get(t) || 0) + 1));
   });
@@ -257,7 +273,8 @@ async function run(q){
   const id = ++lastRun;
   if (!q){ $("res").innerHTML = ""; $("status").textContent = ""; return; }
   shown = {...N};
-  const kw = keywordScores(q);
+  const kw = keywordScores(q), nb = nameBoost(q);
+  for (let i = 0; i < kw.length; i++) kw[i] = Math.min(1, kw[i]) + nb[i];
   if (!embedder){
     render(kw, false);
     if (modelFailed){ $("status").textContent = "Showing keyword matches: the language model could not be loaded in this browser."; return; }
@@ -267,9 +284,9 @@ async function run(q){
     const sem = await semanticScores(q);
     if (id !== lastRun) return;
     const mix = new Float32Array(DOCS.length);
-    for (let i = 0; i < mix.length; i++) mix[i] = sem[i] < 0.12 && kw[i] < 0.5 ? 0 : sem[i] + 0.22 * kw[i];
+    for (let i = 0; i < mix.length; i++) mix[i] = sem[i] < 0.12 && kw[i] < 0.5 ? 0 : sem[i] + 0.22 * Math.min(1, kw[i]) + nb[i];
     render(mix, true);
-    $("status").innerHTML = "Ranked by how closely each entry matches the meaning of your question. This is a starting list, not a recommendation.";
+    $("status").innerHTML = "Ranked by name match and by how closely each entry matches the meaning of what you wrote. This is a starting list, not a recommendation.";
   } catch (err) {
     if (id === lastRun) $("status").textContent = "Showing keyword matches: the language model could not be loaded in this browser.";
   }
