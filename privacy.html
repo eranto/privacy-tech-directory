@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy | Privacy Tech Directory</title>
-<meta name="description" content="The Privacy Tech Directory collects no personal information about visitors: no cookies, no analytics, no tracking. What other parties see when you visit, and how the in-browser search works.">
+<meta name="description" content="The Privacy Tech Directory has no cookies, accounts or tracking of individual visitors. It counts page views with a cookieless counter. What other parties see when you visit, and how the in-browser search works.">
 <link rel="canonical" href="https://privacytechdirectory.org/privacy.html">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacy Tech Directory">
 <meta property="og:title" content="Privacy policy | Privacy Tech Directory">
-<meta property="og:description" content="The Privacy Tech Directory collects no personal information about visitors: no cookies, no analytics, no tracking. What other parties see when you visit, and how the in-browser search works.">
+<meta property="og:description" content="The Privacy Tech Directory has no cookies, accounts or tracking of individual visitors. It counts page views with a cookieless counter. What other parties see when you visit, and how the in-browser search works.">
 <meta property="og:url" content="https://privacytechdirectory.org/privacy.html">
 <meta property="og:image" content="https://privacytechdirectory.org/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -23,6 +23,9 @@
 <link href="https://fonts.bunny.net/css?family=bricolage-grotesque:500,700,800|inter:400,500,600" rel="stylesheet">
 <link rel="stylesheet" href="page.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://privacytechdirectory.org/"}, {"@type": "ListItem", "position": 2, "name": "Privacy"}]}</script>
+<!-- GoatCounter: cookieless page counts (Eran, 2026-12-16); described in privacy.html. Not on search.html. -->
+<script data-goatcounter="https://privacytechdirectory.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="top">
@@ -39,10 +42,10 @@
 </div>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="">Home</a></li><li aria-current="page">Privacy</li></ol></nav>
 <main class="page">
-<div class="phead" style="background:var(--hi)"><h1>Privacy</h1><p class="lede">What this site collects about you: nothing. Here is what that means in practice.</p></div>
+<div class="phead" style="background:var(--hi)"><h1>Privacy</h1><p class="lede">No cookies, no accounts, no profiles of visitors. The site counts page views, and this page says exactly how.</p></div>
 <div class="pcontent body">
 <h2>In short</h2>
-<p>We do not collect personal information about visitors. The site has no accounts, no cookies, no analytics, no advertising and no tracking, and it stores nothing in your browser except the files your browser caches. It is a set of static pages.</p>
+<p>The site has no accounts, no cookies, no advertising and no tracking of individual visitors, and it stores nothing in your browser except the files your browser caches. It is a set of static pages. We count page views with a cookieless counter, GoatCounter, which tells us how many times each page was opened and which sites sent visitors, not who they were. Details are below.</p>
 
 <h2>Who runs this site</h2>
 <p>The Privacy Tech Directory is a research project of the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a> at Tel Aviv University, led by Prof. Eran Toch. Contact details are at the end of this page.</p>
@@ -53,11 +56,17 @@
 <li><b>GitHub Pages</b> hosts the site, so GitHub receives every page request. We do not receive visitor logs from GitHub. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</li>
 <li><b>Bunny Fonts</b> serves the two typefaces. We use it in place of Google Fonts. See <a href="https://bunny.net/privacy/" target="_blank" rel="noopener">Bunny's privacy policy</a>.</li>
 <li><b>DuckDuckGo's icon service</b> provides the small company logos on startup tiles and pages. Each logo request names the company's website, so the service can tell which logos your browser loaded. We use it in place of Google's icon service. See <a href="https://duckduckgo.com/privacy" target="_blank" rel="noopener">DuckDuckGo's privacy policy</a>. The search page does not load logos.</li>
+<li><b>GoatCounter</b> counts page views (see the next section). Its script is loaded from <code>gc.zgo.at</code> and the count is sent to <code>privacytechdirectory.goatcounter.com</code>.</li>
 </ul>
 <p>Nothing else is loaded from other sites: no social widgets, embedded media, tag managers or advertising scripts.</p>
 
+<h2>Page counts</h2>
+<p>To learn which pages are read and how people find the directory, we use <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>, an open-source counter that works without cookies. When you open a page, a small script sends GoatCounter the page's address and title, the address of the page that linked you here (the referrer, if your browser provides one) and your screen size. Like any server, GoatCounter also sees your IP address and browser details when it receives that request; it uses them to tell the browser, operating system and country, and to avoid counting a reload as a new visit.</p>
+<p>According to <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">GoatCounter's privacy policy</a>, it does not store IP addresses or any identifier for a visitor, places nothing in your browser, keeps the figures on servers in Finland and Germany, and shares them with no one. What we see are totals: views per page, referring sites, and counts by browser, system, screen size, language and country. We cannot see who visited or follow one visitor from page to page.</p>
+<p>The search page is not counted. Many ad and tracker blockers stop the counter, and the site works the same without it. The script comes from GoatCounter's server, so GoatCounter controls its contents; we will change this page if what it sends changes.</p>
+
 <h2>Search</h2>
-<p>The <a href="search.html">search page</a> runs entirely in your browser. What you type is not sent to us or to anyone else, and the page carries a browser-enforced rule (a Content Security Policy) that stops it from connecting to any site but this one. To understand questions it downloads a small language model from this site (about 34 MB) the first time you search; your browser keeps it in its cache, and clearing your browser's site data removes it. Our host sees that download like any other page request, but not what you searched for. Your search appears in the page's address after the # sign, a part of the address that browsers do not send to servers.</p>
+<p>The <a href="search.html">search page</a> runs entirely in your browser. What you type is not sent to us or to anyone else, and the page carries a browser-enforced rule (a Content Security Policy) that stops it from connecting to any site but this one (the fonts are the one exception). The page counter is not loaded there. To understand questions it downloads a small language model from this site (about 34 MB) the first time you search; your browser keeps it in its cache, and clearing your browser's site data removes it. Our host sees that download like any other page request, but not what you searched for. Your search appears in the page's address after the # sign, a part of the address that browsers do not send to servers.</p>
 
 <h2>Suggestions and corrections</h2>
 <p>The "Suggest" and "Suggest a correction" links open forms on GitHub. Using them requires a GitHub account, and what you submit, together with your GitHub username, is public on GitHub and covered by GitHub's privacy statement. Please do not include personal information you would not want published.</p>
@@ -72,7 +81,7 @@
 <p>The directory describes companies and products, using public sources that are listed on each entry. A few entries name founders or executives in their professional role, as reported in those sources. If an entry about you or your company is wrong, or you want a personal detail removed, use the "Suggest a correction" link on the entry or contact us.</p>
 
 <h2>Your rights</h2>
-<p>Because we hold no personal information about visitors, there is nothing for us to give access to, correct or delete. For data held by the parties listed above, their own policies apply. Depending on where you live, you may also have the right to complain to your data protection authority.</p>
+<p>We hold no information that identifies visitors, only the page totals described above, so there is nothing about you for us to give access to, correct or delete. For data held by the parties listed above, their own policies apply. Depending on where you live, you may also have the right to complain to your data protection authority.</p>
 
 <h2>Contact</h2>
 <p>Questions about this page or the directory: reach the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a> through its website, or <a href="https://github.com/eranto/privacy-tech-directory/issues/new/choose" target="_blank" rel="noopener">open an issue on GitHub</a> (public).</p>
