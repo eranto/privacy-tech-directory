@@ -63,6 +63,11 @@ h1,h2,h3{font-family:var(--head)}
 .doodle{position:absolute;pointer-events:none}
 .d-star{right:2%;bottom:6px;width:90px}
 @media (max-width:760px){.d-star{display:none}}
+.ask{display:flex;gap:8px;flex-wrap:wrap;max-width:760px;margin-top:22px}
+.ask input{flex:1;min-width:220px;font:inherit;font-size:16px;padding:11px 14px;border:2px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink)}
+.ask input:focus-visible{outline:3px solid var(--hi);outline-offset:1px}
+.ask button{font:700 15px var(--body);background:var(--ink);color:var(--bg);border:2px solid var(--ink);border-radius:14px;padding:0 18px;min-height:46px;cursor:pointer}
+.ask button:hover{background:var(--hi);color:#141414}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .stat{border:2px solid var(--line);border-radius:14px;padding:8px 14px;background:var(--panel);text-decoration:none}
 .stat b{font-family:var(--head);font-size:26px;font-weight:800;letter-spacing:-.02em;display:block;line-height:1.1}
@@ -117,6 +122,7 @@ footer b{color:var(--ink);font-family:var(--head)}
   <a class="brand" href="./"><img src="favicon.svg" alt="">Privacy Tech Directory</a>
   <nav class="nav">
     <a href="./" aria-current="page">Home</a>
+    <a href="search.html">Search</a>
     <a href="directory.html">Startups</a>
     <a href="products/">Products</a>
     <a href="stats.html">Statistics</a>
@@ -130,6 +136,10 @@ footer b{color:var(--ink);font-family:var(--head)}
   </svg>
   <h1>Who does <span class="mark">privacy</span>?</h1>
   <p>A living directory of the startups, companies and products that do privacy: compliance tools, encrypted computation, synthetic data, consumer apps and more. Below, a different handful each visit.</p>
+  <form class="ask" id="ask" action="search.html" role="search">
+    <input id="ask-q" type="search" maxlength="600" autocomplete="off" spellcheck="false" aria-label="Describe your privacy problem" placeholder="Describe your problem, e.g. sharing patient data with a partner">
+    <button type="submit">Find tools</button>
+  </form>
   <div class="stats" id="stats"></div>
 </section>
 
@@ -267,6 +277,12 @@ Promise.all([
   $("list-s").innerHTML = $("list-p").innerHTML = '<div class="loading">Could not load the data. <a href="directory.html">Open the directory</a>.</div>';
 });
 $("shuffle").addEventListener("click", render);
+// The question goes to search.html in the URL fragment, which browsers do not send to the server.
+$("ask").addEventListener("submit", ev => {
+  ev.preventDefault();
+  const q = $("ask-q").value.trim();
+  location.href = "search.html" + (q ? "#" + new URLSearchParams({q}).toString() : "");
+});
 </script>
 </body>
 </html>

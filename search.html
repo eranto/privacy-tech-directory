@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Enforces the page's promise: scripts here can load from and connect to this site only, so the question cannot be
+     sent anywhere. The only third party is Bunny Fonts (stylesheet and font files), which gets no referrer. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; connect-src 'self'; style-src 'unsafe-inline' https://fonts.bunny.net; font-src https://fonts.bunny.net; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Search privacy tech by problem: describe what you need | Privacy Tech Directory</title>
+<meta name="description" content="Describe a privacy problem in your own words and find the products, open-source libraries and startups that address it. The search runs in your browser: your question is not sent anywhere.">
+<link rel="canonical" href="https://privacytechdirectory.org/search.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Privacy Tech Directory">
+<meta property="og:title" content="Search privacy tech by problem">
+<meta property="og:description" content="Describe a privacy problem in your own words and find the products, libraries and startups that address it.">
+<meta property="og:url" content="https://privacytechdirectory.org/search.html">
+<meta property="og:image" content="https://privacytechdirectory.org/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Privacy Tech Directory: who does privacy?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Bunny Fonts: GDPR-friendly Google Fonts mirror (no visitor tracking) -->
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=bricolage-grotesque:500,700,800|inter:400,500,600" rel="stylesheet">
+<style>
+/* Tokens and shared components mirror index.html; keep them in step. */
+:root{
+  --bg:#fffdf7; --panel:#ffffff; --ink:#141414; --muted:#5f5d57; --line:#141414; --soft-line:#e6e2d8;
+  --hi:#ffe14d; --red:#ff5a4e; --chip:#f3f0e8;
+  --f-comply:#ffe48a; --f-datasec:#c4e4ff; --f-pets:#ddd4ff; --f-ai:#c3f1d7; --f-people:#ffcdbf; --f-other:#ebe8e1;
+  --head:"Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --body:"Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#131312; --panel:#1b1b1a; --ink:#f4f2ec; --muted:#a9a69d; --line:#f4f2ec; --soft-line:#34332f; --chip:#262523; }
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--body)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head)}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1280px;margin:0 auto;padding:18px 16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--head);font-weight:800;font-size:20px;letter-spacing:-.02em}
+.brand img{width:32px;height:32px}
+.nav{display:flex;align-items:center;gap:18px;font-weight:600;font-size:15px;flex-wrap:wrap}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.nav a[aria-current="page"]{background:var(--hi);color:#141414;border-radius:999px;padding:4px 11px;margin:0 -11px}
+.nav a[aria-current="page"]:hover{text-decoration:none}
+.pill-btn{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:var(--bg)!important;border-radius:999px;
+  padding:9px 16px;text-decoration:none!important;font-weight:600;border:2px solid var(--ink)}
+.pill-btn:hover{background:var(--hi);color:#141414!important}
+
+.hero{max-width:1280px;margin:0 auto;padding:30px 16px 8px}
+.hero h1{font-size:clamp(34px,6vw,64px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0;max-width:900px}
+.mark{background:linear-gradient(transparent 58%, var(--hi) 58%, var(--hi) 92%, transparent 92%);padding:0 .08em;color:inherit}
+.hero p{font-size:clamp(16px,2vw,18px);max-width:680px;color:var(--muted);margin:14px 0 0}
+
+.ask{max-width:1280px;margin:0 auto;padding:18px 16px 0}
+.ask form{display:flex;gap:10px;align-items:stretch;max-width:900px;flex-wrap:wrap}
+.ask textarea{flex:1;min-width:240px;font:inherit;font-size:17px;padding:12px 14px;border:2px solid var(--line);border-radius:16px;
+  background:var(--panel);color:var(--ink);resize:vertical;min-height:58px}
+.ask textarea:focus-visible{outline:3px solid var(--hi);outline-offset:1px}
+.ask button[type=submit]{font:700 16px var(--body);background:var(--ink);color:var(--bg);border:2px solid var(--ink);border-radius:16px;padding:0 22px;min-height:58px;cursor:pointer}
+.ask button[type=submit]:hover{background:var(--hi);color:#141414}
+.examples{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none;max-width:1000px}
+.examples button{font:500 13.5px var(--body);background:var(--chip);color:var(--ink);border:0;border-radius:999px;padding:6px 12px;cursor:pointer;text-align:left}
+.examples button:hover{background:var(--hi);color:#141414}
+.private{font-size:13px;color:var(--muted);margin:12px 0 0;max-width:820px}
+.private b{color:var(--ink)}
+.status{max-width:1280px;margin:0 auto;padding:16px 16px 0;font-size:14px;color:var(--muted);min-height:38px}
+.status b{color:var(--ink)}
+.bar{display:inline-block;vertical-align:middle;width:140px;height:8px;border:2px solid var(--line);border-radius:999px;overflow:hidden;margin-left:8px}
+.bar i{display:block;height:100%;background:var(--hi);width:0}
+
+.res{max-width:1280px;margin:0 auto;padding:0 16px 48px}
+.res h2{font-size:26px;letter-spacing:-.025em;font-weight:800;margin:26px 0 4px;border-bottom:2px solid var(--line);padding-bottom:8px}
+.res .note{font-size:13.5px;color:var(--muted);margin:8px 0 14px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.tcard{display:block;border:2px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:#141414}
+.tcard:hover{filter:saturate(1.4) brightness(.97)}
+.tcard b{font:700 18px/1.2 var(--head);letter-spacing:-.01em;display:block}
+.tcard span{display:block;font-size:13.5px;margin-top:6px}
+.tcard small{display:block;font-size:12.5px;margin-top:8px;opacity:.7;font-weight:600}
+.pair{display:grid;grid-template-columns:1.25fr 1fr;gap:28px}
+@media (max-width:900px){.pair{grid-template-columns:1fr}}
+.pair>section{min-width:0}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{display:grid;grid-template-columns:64px 1fr;border:2px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none;transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card:focus-visible,.tcard:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.art{display:flex;align-items:center;justify-content:center;border-right:2px solid var(--line)}
+.mono{font-family:var(--head);font-weight:800;font-size:24px;letter-spacing:-.04em;color:#141414;opacity:.88}
+.cbody{padding:10px 14px 12px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.where{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card h3{margin:0;font-size:18px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
+.card p{margin:2px 0 0;font-size:13.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.p{font:600 12px var(--body);padding:3px 9px;border-radius:999px;color:#141414;align-self:flex-start;margin-top:6px}
+.more{font:600 14px var(--body);background:var(--panel);color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:7px 16px;cursor:pointer;margin-top:14px}
+.more:hover{background:var(--hi);color:#141414}
+.empty{color:var(--muted);padding:8px 0}
+
+footer{border-top:2px solid var(--line);background:var(--panel)}
+footer .in{max-width:1280px;margin:0 auto;padding:22px 16px 36px;color:var(--muted);font-size:13.5px}
+footer b{color:var(--ink);font-family:var(--head)}
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="brand" href="./"><img src="favicon.svg" alt="">Privacy Tech Directory</a>
+  <nav class="nav">
+    <a href="./">Home</a>
+    <a href="search.html" aria-current="page">Search</a>
+    <a href="directory.html">Startups</a>
+    <a href="products/">Products</a>
+    <a href="stats.html">Statistics</a>
+    <a class="pill-btn" href="https://github.com/eranto/privacy-tech-directory/issues/new/choose" target="_blank" rel="noopener">+ Suggest a product or startup</a>
+  </nav>
+</div>
+
+<section class="hero">
+  <h1>What's your privacy <span class="mark">problem</span>?</h1>
+  <p>Describe it in your own words. The search matches the meaning of your question to the products, open-source libraries and startups in the directory.</p>
+</section>
+
+<section class="ask">
+  <form id="form" role="search">
+    <textarea id="q" rows="2" maxlength="600" autocomplete="off" spellcheck="false" autocapitalize="sentences" aria-label="Describe your privacy problem" placeholder="For example: we want to analyse customer data together with a partner, but neither of us can share the raw records"></textarea>
+    <button type="submit">Find tools</button>
+  </form>
+  <ul class="examples" id="examples" aria-label="Example questions">
+    <li><button type="button">Our developers test on copies of the production database full of real customer data</button></li>
+    <li><button type="button">Employees paste customer details into ChatGPT</button></li>
+    <li><button type="button">We need to publish statistics without exposing individuals</button></li>
+    <li><button type="button">Too many deletion and access requests to handle by hand</button></li>
+    <li><button type="button">Train a model on hospital data that cannot leave each hospital</button></li>
+    <li><button type="button">My home address shows up on people-search sites</button></li>
+  </ul>
+  <p class="private"><b>Private by design.</b> The search runs in your browser: your question is not sent to us or to anyone else, and this page is technically barred from connecting to any other site. We have no record of searches, and the site uses no cookies or analytics. The first question downloads a small language model from this site (about 34 MB, kept by your browser afterwards); our host sees that download like any page request, but not what you asked. Your question stays in this page's address after the # sign, which browsers keep to themselves, so you can bookmark it; clear the box to remove it.</p>
+</section>
+
+<div class="status" id="status" aria-live="polite"></div>
+<main class="res" id="res">
+  <noscript><p>The question search needs JavaScript. You can <a href="topics/">browse by problem</a>, or open the <a href="products/">products</a> and <a href="directory.html">startups</a> lists.</p></noscript>
+</main>
+
+<footer><div class="in"><b>About.</b> Compiled by the <a href="https://cip.sites.tau.ac.il/" target="_blank" rel="noopener">CIP Lab</a>, Tel Aviv University. Results are ranked by similarity to your question, not by quality: read each entry and its sources before choosing.</div></footer>
+
+<script>
+// Question search. Data: search/index.json (records) and search/vectors.bin (one int8 embedding per record), both
+// written by build_search.py. The question is embedded here, in the browser, by the same model that produced the
+// record vectors (search/models/, run by search/lib/transformers.min.js), and never leaves the device.
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const BASE = new URL(".", document.baseURI);
+const MODEL = "Xenova/all-MiniLM-L6-v2", MODEL_MB = 34;
+const N = {product: 10, startup: 6}, N_MORE = 30, TOPIC_MIN = 0.30, TOPIC_MAX = 3;
+let DOCS = null, VEC = null, DIM = 384, IDF = null, embedder = null, loading = null, modelFailed = false, shown = {}, lastRun = 0;
+
+// ---------- keyword side ----------
+const STOP = new Set("a an and are as at be but by can do does for from has have how i if in into is it its me my need needs of on or our so that the their them they this to us want we what when which who with without you your not no any some there about would should could will help helps problem product products tool tools software solution".split(" "));
+const SYN = {anonymise: "anonymize", anonymisation: "anonymization", pseudonymise: "pseudonymize", pseudonymisation: "pseudonymization",
+  tokenise: "tokenize", tokenisation: "tokenization", minimise: "minimize", chatgpt: "llm", gpt: "llm", copilot: "llm", llms: "llm",
+  cookies: "cookie", dsars: "dsar", enclaves: "enclave", tees: "tee", trackers: "tracker"};
+function tokens(s){
+  return (s || "").toLowerCase().split(/[^a-z0-9]+/).filter(t => t.length > 1 && !STOP.has(t)).map(t => SYN[t] || t)
+    .map(t => t.length > 4 && t.endsWith("s") && !t.endsWith("ss") ? t.slice(0, -1) : t);
+}
+function prepare(){
+  const df = new Map();
+  DOCS.forEach(d => {
+    d._f = [[new Set(tokens(d.n)), 3], [new Set(tokens(d.w)), 2.2], [new Set(tokens(d.c)), 1.5], [new Set(tokens(d.d)), 1]];
+    const all = new Set(); d._f.forEach(([s]) => s.forEach(t => all.add(t)));
+    all.forEach(t => df.set(t, (df.get(t) || 0) + 1));
+  });
+  IDF = t => Math.log(1 + DOCS.length / (1 + (df.get(t) || 0)));
+}
+function keywordScores(q){
+  const qt = [...new Set(tokens(q))], out = new Float32Array(DOCS.length);
+  if (!qt.length) return out;
+  let max = 0;
+  DOCS.forEach((d, i) => {
+    let s = 0;
+    for (const t of qt){ let w = 0; for (const [set, fw] of d._f) if (fw > w && set.has(t)) w = fw; s += w * IDF(t); }
+    out[i] = s; if (s > max) max = s;
+  });
+  if (max > 0) for (let i = 0; i < out.length; i++) out[i] /= max;
+  return out;
+}
+
+// ---------- semantic side ----------
+function loadModel(){
+  if (loading) return loading;
+  const seen = {};
+  loading = import(new URL("search/lib/transformers.min.js", BASE).href).then(({pipeline, env}) => {
+    env.allowRemoteModels = false; env.allowLocalModels = true;
+    env.localModelPath = new URL("search/models/", BASE).pathname;
+    env.backends.onnx.wasm.wasmPaths = new URL("search/lib/", BASE).href;
+    env.backends.onnx.wasm.numThreads = 1;
+    return pipeline("feature-extraction", MODEL, {quantized: true, progress_callback: p => {
+      if (p.status === "progress" && p.file && p.file.endsWith(".onnx")){ seen.pct = p.progress; progress(p.progress); }
+    }});
+  }).then(e => { embedder = e; return e; }).catch(err => { modelFailed = true; console.error(err); throw err; });
+  return loading;
+}
+function progress(pct){
+  $("status").innerHTML = `Keyword matches below. Loading the language model for a better answer (about ${MODEL_MB} MB, first time only)<span class="bar"><i style="width:${Math.round(pct || 0)}%"></i></span>`;
+}
+// The embedding model predates most AI product names: spell out what they are before embedding.
+const EXPAND = [[/\b(chatgpt|copilot|gemini|claude|gpt-?\d*|llms?)\b/i, "AI chatbot, large language model, prompts"],
+  [/\b(dsars?|sars?)\b/i, "data subject access requests"], [/\bgdpr\b/i, "EU data protection law"],
+  [/\b(hipaa|phi)\b/i, "health data, patient records"], [/\b(ccpa|cpra)\b/i, "California privacy law, opt-out, do not sell"]];
+function expand(q){
+  const extra = EXPAND.filter(([rx]) => rx.test(q)).map(([, s]) => s);
+  return extra.length ? `${q} (${extra.join("; ")})` : q;
+}
+async function semanticScores(q){
+  const e = embedder || await loadModel();
+  const out = await e(expand(q), {pooling: "mean", normalize: true}), v = out.data, s = new Float32Array(DOCS.length);
+  for (let i = 0, o = 0; i < DOCS.length; i++, o += DIM){
+    let dot = 0; for (let j = 0; j < DIM; j++) dot += VEC[o + j] * v[j];
+    s[i] = dot / 127;
+  }
+  return s;
+}
+
+// ---------- rendering ----------
+function initials(name){
+  const w = name.replace(/\(.*?\)/g, "").replace(/[^A-Za-z0-9 .]/g, " ").split(/[\s.]+/).filter(Boolean);
+  return ((w.length > 1 ? w[0][0] + w[1][0] : (w[0] || "?").slice(0, 2))).toUpperCase();
+}
+const card = d => `<a class="card" href="${esc(d.u)}"><div class="art" style="background:var(--f-${esc(d.f)})"><span class="mono">${esc(initials(d.n))}</span></div>
+  <div class="cbody"><div class="where">${esc(d.s)}</div><h3>${esc(d.n)}</h3><p>${esc(d.d)}</p>${d.c ? `<span class="p" style="background:var(--f-${esc(d.f)})">${esc(d.c)}</span>` : ""}</div></a>`;
+const tcard = d => `<a class="tcard" href="${esc(d.u)}" style="background:var(--f-${esc(d.f)})"><b>${esc(d.n)}</b><span>${esc(d.d)}</span><small>${esc(d.s)} →</small></a>`;
+
+function render(score, semantic){
+  const by = {topic: [], product: [], startup: []};
+  DOCS.forEach((d, i) => { if (score[i] > 0) by[d.k].push([score[i], d]); });
+  for (const k in by) by[k].sort((a, b) => b[0] - a[0]);
+  const topics = by.topic.filter(([s], i) => (semantic ? s >= TOPIC_MIN : s >= 0.5) && i < TOPIC_MAX);
+  const col = (k, title) => {
+    const rows = by[k].slice(0, shown[k]);
+    return `<section aria-label="${title}"><h2>${title}</h2><div class="list">${rows.map(([, d]) => card(d)).join("") || '<p class="empty">Nothing close enough. Try describing the problem differently.</p>'}</div>`
+      + (by[k].length > shown[k] && shown[k] < N_MORE ? `<button class="more" type="button" data-more="${k}">Show more</button>` : "") + "</section>";
+  };
+  $("res").innerHTML =
+    (topics.length ? `<h2>Approaches that fit</h2><p class="note">Each page explains when the approach is the right one and lists everything in the directory that does it.</p><div class="tgrid">${topics.map(([, d]) => tcard(d)).join("")}</div>` : "")
+    + `<div class="pair">${col("product", "Products and libraries")}${col("startup", "Startups")}</div>`;
+  $("res").querySelectorAll("[data-more]").forEach(b => b.addEventListener("click", () => { shown[b.dataset.more] = N_MORE; render(score, semantic); }));
+}
+
+async function run(q){
+  q = q.trim();
+  const id = ++lastRun;
+  if (!q){ $("res").innerHTML = ""; $("status").textContent = ""; return; }
+  shown = {...N};
+  const kw = keywordScores(q);
+  if (!embedder){
+    render(kw, false);
+    if (modelFailed){ $("status").textContent = "Showing keyword matches: the language model could not be loaded in this browser."; return; }
+    progress(0);
+  }
+  try {
+    const sem = await semanticScores(q);
+    if (id !== lastRun) return;
+    const mix = new Float32Array(DOCS.length);
+    for (let i = 0; i < mix.length; i++) mix[i] = sem[i] < 0.12 && kw[i] < 0.5 ? 0 : sem[i] + 0.22 * kw[i];
+    render(mix, true);
+    $("status").innerHTML = "Ranked by how closely each entry matches the meaning of your question. This is a starting list, not a recommendation.";
+  } catch (err) {
+    if (id === lastRun) $("status").textContent = "Showing keyword matches: the language model could not be loaded in this browser.";
+  }
+}
+
+function fromHash(){
+  const q = new URLSearchParams(location.hash.slice(1)).get("q") || "";
+  $("q").value = q;
+  if (DOCS) run(q);
+}
+function submit(q){
+  // the question goes in the URL fragment, which browsers do not send to the server
+  const h = q.trim() ? "#" + new URLSearchParams({q: q.trim()}).toString() : location.pathname;
+  history.replaceState(null, "", h);
+  run(q);
+}
+$("form").addEventListener("submit", ev => { ev.preventDefault(); submit($("q").value); });
+$("q").addEventListener("keydown", ev => { if (ev.key === "Enter" && !ev.shiftKey){ ev.preventDefault(); submit($("q").value); } });
+$("examples").addEventListener("click", ev => { if (ev.target.tagName === "BUTTON"){ $("q").value = ev.target.textContent; submit($("q").value); } });
+window.addEventListener("hashchange", fromHash);
+
+Promise.all([
+  fetch("search/index.json", {cache: "no-cache"}).then(r => r.json()),
+  fetch("search/vectors.bin", {cache: "no-cache"}).then(r => r.arrayBuffer())
+]).then(([idx, buf]) => {
+  DOCS = idx.docs; DIM = idx.dim; VEC = new Int8Array(buf);
+  if (VEC.length !== DOCS.length * DIM) throw new Error("index and vectors do not match");
+  prepare(); fromHash();
+}).catch(() => { $("status").innerHTML = 'Could not load the search data. You can <a href="topics/">browse by problem</a> instead.'; });
+</script>
+</body>
+</html>
